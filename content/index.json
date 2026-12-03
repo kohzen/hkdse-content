@@ -1,1 +1,12 @@
-
+{
+  "schemaVersion": 1,
+  "subjects": [
+    { "code": "PHY",  "name": "Physics",                          "file": "PHY.json",  "nodeCount": 1, "itemCount": 7 },
+    { "code": "CHEM", "name": "Chemistry",                        "file": "CHEM.json", "nodeCount": 0, "itemCount": 0 },
+    { "code": "BIO",  "name": "Biology",                          "file": "BIO.json",  "nodeCount": 0, "itemCount": 0 },
+    { "code": "M2",   "name": "Mathematics (Module 2)",           "file": "M2.json",   "nodeCount": 0, "itemCount": 0 },
+    { "code": "MATH", "name": "Mathematics (Compulsory)",         "file": "MATH.json", "nodeCount": 0, "itemCount": 0 },
+    { "code": "CHIN", "name": "Chinese Language",                 "file": "CHIN.json", "nodeCount": 0, "itemCount": 0 },
+    { "code": "CSD",  "name": "Citizenship and Social Development","file": "CSD.json", "nodeCount": 0, "itemCount": 0 }
+  ]
+}
