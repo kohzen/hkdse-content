@@ -1,1 +1,338 @@
-
+{
+"subject": "PHY",
+"schemaVersion": 1,
+"nodes": [
+{
+"nodeId": "PHY-MECH-01",
+"title": "Uniformly accelerated motion",
+"syllabusRef": "HKDSE Physics — Force and Motion (Kinematics)",
+"prerequisites": [],
+"estimatedMinutes": 35,
+"concept": {
+"summary": "Uniformly accelerated motion describes an object moving in a straight line with a constant acceleration, meaning its velocity changes by an equal amount in every equal time interval. In HKDSE Physics, this is analysed using the four equations of uniformly accelerated motion (suvat equations) and motion-time graphs (s-t, v-t, and a-t graphs). Free fall near the Earth's surface (ignoring air resistance) is a key application where objects experience a constant downward acceleration due to gravity, g = 9.81 m s^-2. Because displacement, velocity, and acceleration are vector quantities, assigning a consistent positive sign convention is essential for solving one-dimensional motion problems accurately.",
+"keyFormulas": [
+{
+"plain": "v = u + at",
+"latex": "v = u + at",
+"when": "Finding final velocity or time when displacement (s) is not known or needed; valid only for constant acceleration."
+},
+{
+"plain": "s = (u + v)t / 2",
+"latex": "s \(=\frac{1}{2}\)(u + v)t",
+"when": "Finding displacement using average velocity when acceleration (a) is unknown; valid only for constant acceleration."
+},
+{
+"plain": "s = ut + 0.5at^2",
+"latex": "s = ut \(+\frac{1}{2}at^{2}\)",
+"when": "Finding displacement or time when final velocity (v) is unknown; valid only for constant acceleration."
+},
+{
+"plain": "v^2 = u^2 + 2as",
+"latex": "v^2 = u^2 + 2as",
+"when": "Relating velocities, acceleration, and displacement when time (t) is unknown; valid only for constant acceleration."
+},
+{
+"plain": "v_avg = total displacement / total time",
+"latex": "\(v_{\text{avg}} = \frac{\Delta s}{\Delta t}\)",
+"when": "Always valid for any motion, whether acceleration is uniform or non-uniform."
+}
+],
+"pitfalls": [
+"Applying the four equations of motion when acceleration is non-uniform (e.g., curved v-t graph or falling with significant air resistance).",
+"Forgetting to define a positive direction, leading to sign errors when an object slows down (deceleration) or reverses direction (e.g., a ball thrown vertically upwards).",
+"Confusing distance travelled with magnitude of displacement when an object turns around (e.g., total distance for a ball thrown up to height H and caught at the same level is 2H, while displacement is 0).",
+"Assuming acceleration is zero at the highest point of vertical projection; velocity is instantaneously zero, but acceleration remains 9.81 m s^-2 downwards.",
+"Using g = 10 m s^-2 instead of the official HKDSE value g = 9.81 m s^-2 in calculations."
+],
+"examNotes": [
+"Paper 1A (MCQs) frequently tests the interpretation of s-t, v-t, and a-t graphs, especially identifying turning points, comparing areas under v-t graphs, and matching graphs of bouncing balls.",
+"Paper 1B (Structured Questions) often combines uniformly accelerated motion with Newton's Second Law (F = ma) or braking distance / reaction time scenarios.",
+"Always state your sign convention explicitly at the start of a long question (e.g., 'Take upwards as positive') to avoid losing method marks."
+],
+"glossary": [
+{
+"term": "Displacement (s)",
+"meaning": "The straight-line distance from the initial position to the final position in a specified direction. It is a vector quantity measured in metres (m)."
+},
+{
+"term": "Velocity (v)",
+"meaning": "The rate of change of displacement with respect to time. It is a vector quantity measured in m s^-1."
+},
+{
+"term": "Uniform acceleration (a)",
+"meaning": "Constant rate of change of velocity in a straight line. Measured in m s^-2."
+},
+{
+"term": "Free fall",
+"meaning": "Motion of an object under the sole influence of gravity (neglecting air resistance), resulting in a constant downward acceleration g = 9.81 m s^-2."
+},
+{
+"term": "Stopping distance",
+"meaning": "The sum of thinking distance (distance travelled at constant speed during the driver's reaction time) and braking distance (distance travelled while decelerating uniformly to rest)."
+}
+]
+},
+"workedExamples": [
+{
+"archetypeId": "PHY-MECH-01-A1",
+"question": "A car is travelling at 20 m s^-1 along a straight horizontal road. The driver sees an obstacle ahead and applies the brakes after a reaction time of 0.60 s. Once the brakes are applied, the car decelerates uniformly at 5.0 m s^-2 until it comes to rest. Calculate the total stopping distance of the car.",
+"steps": [
+"Calculate the thinking distance during the reaction time when the car moves at constant velocity: s_1 = u * t_reaction = 20 * 0.60 = 12 m.",
+"Set up variables for the braking phase taking the forward direction as positive: u = 20 m s^-1, v = 0 m s^-1, a = -5.0 m s^-2.",
+"Select the equation without time: v^2 = u^2 + 2as_2.",
+"Substitute values to find braking distance s_2: 0^2 = 20^2 + 2(-5.0)s_2 => 10s_2 = 400 => s_2 = 40 m.",
+"Sum the thinking distance and braking distance to find total stopping distance: s_total = 12 + 40 = 52 m."
+],
+"answer": "52 m",
+"pitfall": "Students often forget to include the thinking distance travelled at constant speed before the brakes are applied, or substitute a = +5.0 m s^-2 instead of -5.0 m s^-2."
+},
+{
+"archetypeId": "PHY-MECH-01-A2",
+"question": "A stone is thrown vertically upwards with an initial speed of 15 m s^-1 from the edge of a cliff 20 m above the sea. Neglecting air resistance, find the time taken for the stone to hit the sea. (Take g = 9.81 m s^-2)",
+"steps": [
+"Define the sign convention: Take upwards as positive (+).",
+"Identify known variables from launch to hitting the sea: u = +15 m s^-1, a = -9.81 m s^-2, s = -20 m (since the sea is 20 m below the launch point).",
+"Select the equation relating s, u, a, and t: s = ut + 0.5at^2.",
+"Substitute the values: -20 = 15t + 0.5(-9.81)t^2 => 4.905t^2 - 15t - 20 = 0.",
+"Solve the quadratic equation using the quadratic formula: t = [15 +/- sqrt((-15)^2 - 4(4.905)(-20))] / (2 * 4.905) = [15 +/- sqrt(225 + 392.4)] / 9.81 = [15 +/- 24.85] / 9.81.",
+"Reject the negative time root (t = -1.00 s) and accept the positive root: t = 39.85 / 9.81 = 4.06 s."
+],
+"answer": "4.06 s",
+"pitfall": "Students frequently substitute s = +20 m instead of s = -20 m, or split the motion unnecessarily and make sign errors during the downward leg."
+},
+{
+"archetypeId": "PHY-MECH-01-A3",
+"question": "A lift starts from rest at the ground floor, accelerates uniformly at 1.2 m s^-2 for 2.5 s, moves at a constant velocity for 6.0 s, and finally decelerates uniformly to rest at the top floor in 3.0 s. Calculate the total vertical displacement of the lift.",
+"steps": [
+"Find the maximum constant velocity reached after Stage 1 using v = u + at: v = 0 + (1.2)(2.5) = 3.0 m s^-1.",
+"Visualize the v-t graph as a trapezium with parallel sides t_top = 6.0 s and t_bottom = 2.5 + 6.0 + 3.0 = 11.5 s, and height v = 3.0 m s^-1.",
+"Calculate the area under the v-t graph using the trapezium area formula: Area = 0.5 * (t_top + t_bottom) * v = 0.5 * (6.0 + 11.5) * 3.0.",
+"Compute the numerical result: Area = 0.5 * 17.5 * 3.0 = 26.25 m (or 26.3 m to 3 sig. fig.)."
+],
+"answer": "26.3 m",
+"pitfall": "Using only one suvat equation across all three stages, which is invalid because acceleration changes between stages."
+},
+{
+"archetypeId": "PHY-MECH-01-A4",
+"question": "Two toy cars P and Q move along the same straight track. At t = 0, car P passes a fixed point O with a constant velocity of 4.0 m s^-1. At the same instant, car Q starts from rest at O and accelerates uniformly at 1.6 m s^-2 in the same direction. Find the time when car Q overtakes car P.",
+"steps": [
+"Write an expression for the displacement of car P at time t: s_P = u_P * t = 4.0t.",
+"Write an expression for the displacement of car Q at time t using s = ut + 0.5at^2: s_Q = 0 + 0.5(1.6)t^2 = 0.8t^2.",
+"Set the displacements equal at the instant of overtaking (s_Q = s_P): 0.8t^2 = 4.0t.",
+"Solve for t (where t > 0): 0.8t^2 - 4.0t = 0 => t(0.8t - 4.0) = 0 => t = 0 s (initial passing) or t = 4.0 / 0.8 = 5.0 s."
+],
+"answer": "5.0 s",
+"pitfall": "Equating the velocities of P and Q (v_Q = v_P) instead of their displacements; equal velocity gives the moment of maximum separation, not overtaking."
+}
+],
+"archetypes": [
+{
+"archetypeId": "PHY-MECH-01-A1",
+"label": "Horizontal Linear Motion & Stopping Distance",
+"skill": "apply",
+"examWeight": 2
+},
+{
+"archetypeId": "PHY-MECH-01-A2",
+"label": "Vertical Free Fall & Sign Conventions",
+"skill": "apply",
+"examWeight": 3
+},
+{
+"archetypeId": "PHY-MECH-01-A3",
+"label": "Graphical Analysis (s-t, v-t, a-t Graphs)",
+"skill": "analyse",
+"examWeight": 3
+},
+{
+"archetypeId": "PHY-MECH-01-A4",
+"label": "Two-Body Relative Motion & Ticker-Tape Analysis",
+"skill": "evaluate",
+"examWeight": 2
+}
+],
+"items": [
+{
+"itemId": "PHY-MECH-01-A1-Q01",
+"archetypeId": "PHY-MECH-01-A1",
+"type": "mc",
+"difficulty": 2,
+"stem": "A train accelerates uniformly from rest along a straight track. It covers a distance of 50 m in the first 5.0 s. What is the distance covered by the train in the next 5.0 s?",
+"options": [
+{ "key": "A", "text": "50 m" },
+{ "key": "B", "text": "100 m" },
+{ "key": "C", "text": "150 m" },
+{ "key": "D", "text": "200 m" }
+],
+"answer": "C",
+"explanation": "Since u = 0, s = 0.5at^2, meaning s is proportional to t^2. In the first 5.0 s, s_1 = 50 m. In the total 10.0 s (twice the time), total distance s_total = 4 * 50 = 200 m. Therefore, the distance covered in the next 5.0 s is 200 - 50 = 150 m. Option D gives the total distance over 10 s rather than the distance in the second 5 s interval.",
+"tags": ["suvat", "uniform-acceleration", "ratios"]
+},
+{
+"itemId": "PHY-MECH-01-A1-Q02",
+"archetypeId": "PHY-MECH-01-A1",
+"type": "mc",
+"difficulty": 3,
+"stem": "A car travelling at speed v requires a minimum braking distance d to come to a complete stop on a dry road. If the car travels at speed 2v on a wet road where the maximum deceleration is halved, what is the new minimum braking distance?",
+"options": [
+{ "key": "A", "text": "2d" },
+{ "key": "B", "text": "4d" },
+{ "key": "C", "text": "6d" },
+{ "key": "D", "text": "8d" }
+],
+"answer": "D",
+"explanation": "Using v_final^2 = u^2 + 2as with v_final = 0, we get 0 = v^2 - 2ad, so d = v^2 / (2a). When speed becomes 2v and deceleration becomes a/2, the new braking distance d' = (2v)^2 / [2(a/2)] = 4v^2 / a = 8 * [v^2 / (2a)] = 8d. Option B forgets that the deceleration is halved.",
+"tags": ["braking-distance", "proportionality", "deceleration"]
+},
+{
+"itemId": "PHY-MECH-01-A2-Q01",
+"archetypeId": "PHY-MECH-01-A2",
+"type": "mc",
+"difficulty": 2,
+"stem": "A ball is projected vertically upwards from the ground and returns to the same position. Neglecting air resistance, which of the following statements about the ball at its highest point is correct?",
+"options": [
+{ "key": "A", "text": "Both its velocity and acceleration are zero." },
+{ "key": "B", "text": "Its velocity is zero and its acceleration is 9.81 m s^-2 upwards." },
+{ "key": "C", "text": "Its velocity is zero and its acceleration is 9.81 m s^-2 downwards." },
+{ "key": "D", "text": "Its velocity is 9.81 m s^-1 downwards and its acceleration is zero." }
+],
+"answer": "C",
+"explanation": "At the highest point of its trajectory, the ball momentarily stops before reversing direction, so its instantaneous velocity is zero. However, gravity still acts downwards on the ball, so its acceleration remains constant at g = 9.81 m s^-2 downwards throughout the entire flight.",
+"tags": ["free-fall", "vertical-projection", "conceptual"]
+},
+{
+"itemId": "PHY-MECH-01-A2-Q02",
+"archetypeId": "PHY-MECH-01-A2",
+"type": "mc",
+"difficulty": 3,
+"stem": "A metal sphere is dropped from rest from the roof of a tall building. Neglecting air resistance, it passes a window of height 2.2 m in 0.20 s. How far is the top of the window below the roof? (Take g = 9.81 m s^-2)",
+"options": [
+{ "key": "A", "text": "4.9 m" },
+{ "key": "B", "text": "5.1 m" },
+{ "key": "C", "text": "6.2 m" },
+{ "key": "D", "text": "7.3 m" }
+],
+"answer": "B",
+"explanation": "Let u_w be the speed at the top of the window. Using s = u_w*t + 0.5gt^2 for passing the window: 2.2 = u_w(0.20) + 0.5(9.81)(0.20)^2 = 0.20u_w + 0.1962 => u_w = 2.0038 / 0.20 = 10.019 m s^-1. Now find the distance h fallen from the roof (u = 0) to reach speed u_w: u_w^2 = 0 + 2gh => h = (10.019)^2 / (2 * 9.81) = 100.38 / 19.62 = 5.12 m, which rounds to 5.1 m.",
+"tags": ["free-fall", "multi-stage", "suvat"]
+},
+{
+"itemId": "PHY-MECH-01-A3-Q01",
+"archetypeId": "PHY-MECH-01-A3",
+"type": "mc",
+"difficulty": 2,
+"stem": "An object moves along a straight line. Its velocity-time (v-t) graph shows a straight line starting at v = +12 m s^-1 at t = 0, passing through v = 0 at t = 4.0 s, and reaching v = -6.0 m s^-1 at t = 6.0 s. What is the total distance travelled by the object from t = 0 to t = 6.0 s?",
+"options": [
+{ "key": "A", "text": "18 m" },
+{ "key": "B", "text": "24 m" },
+{ "key": "C", "text": "30 m" },
+{ "key": "D", "text": "36 m" }
+],
+"answer": "C",
+"explanation": "From t = 0 to t = 4.0 s, the object moves forward with displacement s_1 = 0.5 * 4.0 * 12 = +24 m. From t = 4.0 s to t = 6.0 s, it moves backward with displacement s_2 = 0.5 * 2.0 * (-6.0) = -6.0 m. Total distance is the sum of magnitudes: |+24| + |-6.0| = 30 m. Option A calculates net displacement (24 - 6 = 18 m) instead of total distance.",
+"tags": ["v-t-graph", "distance-vs-displacement", "area-under-graph"]
+},
+{
+"itemId": "PHY-MECH-01-A3-Q02",
+"archetypeId": "PHY-MECH-01-A3",
+"type": "mc",
+"difficulty": 3,
+"stem": "A rubber ball is released from rest above a horizontal floor, bounces once, and rises to a lower maximum height. Taking the upward direction as positive and neglecting air resistance, which description correctly represents its velocity-time (v-t) graph?",
+"options": [
+{ "key": "A", "text": "Two parallel straight lines with negative slope, connected by a steep line of positive slope during contact with the floor." },
+{ "key": "B", "text": "Two parallel straight lines with positive slope, connected by a steep line of negative slope during contact with the floor." },
+{ "key": "C", "text": "A V-shaped graph that stays entirely above the time axis." },
+{ "key": "D", "text": "Two curved lines with decreasing gradient before and after the bounce." }
+],
+"answer": "A",
+"explanation": "With upwards defined as positive, acceleration during free fall (both falling down and rising up) is constant at -9.81 m s^-2. Therefore, both free-fall segments on the v-t graph must be straight lines with the same negative gradient (-9.81). During the brief bounce on the floor, velocity changes rapidly from negative (downwards) to positive (upwards), producing a steep line with a large positive slope.",
+"tags": ["v-t-graph", "bouncing-ball", "sign-convention"]
+},
+{
+"itemId": "PHY-MECH-01-A4-Q01",
+"archetypeId": "PHY-MECH-01-A4",
+"type": "mc",
+"difficulty": 2,
+"stem": "A trolley pulls a paper tape through a ticker-tape timer operating at a frequency of 50 Hz. On the tape, the distance between the 1st dot and the 6th dot is 4.0 cm, and the distance between the 6th dot and the 11th dot is 9.0 cm. Assuming uniform acceleration, what is the acceleration of the trolley?",
+"options": [
+{ "key": "A", "text": "0.50 m s^-2" },
+{ "key": "B", "text": "1.25 m s^-2" },
+{ "key": "C", "text": "5.00 m s^-2" },
+{ "key": "D", "text": "12.5 m s^-2" }
+],
+"answer": "C",
+"explanation": "Time per tick = 1 / 50 = 0.02 s. From the 1st to 6th dot is 5 intervals, so T = 5 * 0.02 = 0.10 s. Average speed in first interval v_1 = 0.040 m / 0.10 s = 0.40 m s^-1. Average speed in second interval v_2 = 0.090 m / 0.10 s = 0.90 m s^-1. Since acceleration is uniform, these are instantaneous speeds at the midpoints of each 0.10 s interval, separated by time T = 0.10 s. Thus a = (0.90 - 0.40) / 0.10 = 5.0 m s^-2.",
+"tags": ["ticker-tape", "experimental-physics", "uniform-acceleration"]
+},
+{
+"itemId": "PHY-MECH-01-A4-Q02",
+"archetypeId": "PHY-MECH-01-A4",
+"type": "mc",
+"difficulty": 3,
+"stem": "Car X and Car Y move in the same direction along a straight highway. At t = 0, Car X is 30 m ahead of Car Y and moves at a constant speed of 15 m s^-1. Car Y is moving at 25 m s^-1 at t = 0 and immediately decelerates uniformly at 2.0 m s^-2. Which statement is correct?",
+"options": [
+{ "key": "A", "text": "Car Y overtakes Car X at t = 5.0 s." },
+{ "key": "B", "text": "Car Y just touches Car X at t = 5.0 s without overtaking it." },
+{ "key": "C", "text": "The minimum distance between Car X and Car Y is 5.0 m." },
+{ "key": "D", "text": "Car Y comes to rest before reaching Car X." }
+],
+"answer": "C",
+"explanation": "Closest approach occurs when their velocities are equal: v_Y = v_X => 25 - 2.0t = 15 => t = 5.0 s. At t = 5.0 s, displacement of X is s_X = 15 * 5.0 = 75 m (so X is at position 30 + 75 = 105 m). Displacement of Y is s_Y = 25(5.0) + 0.5(-2.0)(5.0)^2 = 125 - 25 = 100 m. Since Y is at 100 m and X is at 105 m when their speeds match, Y never catches X, and the minimum separation is 105 - 100 = 5.0 m.",
+"tags": ["two-body-motion", "closest-approach", "kinematics"]
+},
+{
+"itemId": "PHY-MECH-01-A2-L01",
+"archetypeId": "PHY-MECH-01-A2",
+"type": "long",
+"difficulty": 3,
+"stem": "A student conducts an experiment using a drone equipped with a release mechanism. At time t = 0, the drone is ascending vertically at a constant speed of 4.0 m s^-1. When the drone is at a height of 45 m above the ground, it releases a small parcel. Air resistance acting on the parcel is negligible. (Take g = 9.81 m s^-2)",
+"parts": [
+{
+"part": "(a)",
+"marks": 2,
+"prompt": "State the initial velocity and acceleration of the parcel immediately after it is released from the drone.",
+"answer": "Initial velocity: 4.0 m s^-1 upwards; Acceleration: 9.81 m s^-2 downwards.",
+"markingPoints": [
+"1A for stating initial velocity is 4.0 m s^-1 upwards (direction must be specified or clear from sign convention)",
+"1A for stating acceleration is 9.81 m s^-2 downwards"
+]
+},
+{
+"part": "(b)",
+"marks": 2,
+"prompt": "Calculate the maximum height above the ground reached by the parcel.",
+"answer": "45.8 m",
+"markingPoints": [
+"1M for using v^2 = u^2 + 2as with v = 0, u = 4.0 m s^-1, and a = -9.81 m s^-2 to find extra height (0 = 4.0^2 + 2(-9.81)h => h = 0.815 m)",
+"1A for adding initial height to obtain 45.8 m (accept 45.82 m)"
+]
+},
+{
+"part": "(c)",
+"marks": 3,
+"prompt": "Calculate the time taken for the parcel to reach the ground after being released.",
+"answer": "3.46 s",
+"markingPoints": [
+"1M for setting s = -45 m (taking upwards as positive) in s = ut + 0.5at^2",
+"1M for substituting values correctly: -45 = 4.0t + 0.5(-9.81)t^2",
+"1A for solving the quadratic equation to get 3.46 s (rejecting negative root)"
+]
+},
+{
+"part": "(d)",
+"marks": 2,
+"prompt": "At the instant the parcel hits the ground, how far above the ground is the drone if it continues to ascend at a constant speed of 4.0 m s^-1?",
+"answer": "58.8 m",
+"markingPoints": [
+"1M for calculating the upward displacement of the drone in 3.46 s: s_drone = 4.0 * 3.46 = 13.84 m",
+"1A for total height above the ground: 45 + 13.84 = 58.8 m"
+]
+}
+],
+"totalMarks": 9,
+"explanation": "A classic HKDSE Paper 1B vertical motion problem testing whether students recognize that a released object inherits the upward velocity of the ascending carrier (u = +4.0 m s^-1, not 0). Always define upwards as positive and write s = -45 m for downward net displacement."
+}
+]
+}
+]
+}
