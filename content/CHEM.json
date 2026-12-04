@@ -1,1 +1,474 @@
+{
+"subject": "CHEM",
+"schemaVersion": 1,
+"nodes": [
+{
+"nodeId": "CHEM-ATOM-01",
+"title": "Atomic Structure and Isotopes",
+"syllabusRef": "HKDSE Chemistry — Microscopic World I",
+"prerequisites": [],
+"estimatedMinutes": 25,
+"concept": {
+"summary": "An atom consists of a tiny, positively charged nucleus containing protons and neutrons, surrounded by negatively charged electrons moving in shells. The atomic number (Z) equals the number of protons and uniquely identifies an element, whereas the mass number (A) is the sum of protons and neutrons. Isotopes are atoms of the same element with the same number of protons but different numbers of neutrons, resulting in identical chemical properties but different physical properties. Because naturally occurring elements consist of mixtures of isotopes, the relative atomic mass (RAM) is the weighted average of the isotopic masses relative to 1/12 of the mass of a carbon-12 atom.",
+"keyFormulas": [
+{
+"plain": "Mass number (A) = Number of protons (Z) + Number of neutrons",
+"latex": "",
+"when": "Finding the number of neutrons in a specific atom or ion."
+},
+{
+"plain": "Number of electrons in an ion = Number of protons - Charge on the ion",
+"latex": "",
+"when": "Determining subatomic particles in cations (+ve) or anions (-ve)."
+},
+{
+"plain": "Relative atomic mass = Sum of (Relative isotopic mass x Percentage abundance) / 100",
+"latex": "",
+"when": "Calculating the relative atomic mass of an element from its natural isotopic abundances."
+},
+{
+"plain": "Maximum number of electrons in shell n = 2n^2",
+"latex": "",
+"when": "Determining the electron capacity of the first four electron shells (n = 1 to 4)."
+}
+],
+"pitfalls": [
+"Confusing relative atomic mass (a weighted average with no units) with mass number (an integer equal to protons + neutrons).",
+"Forgetting to include '1/12 of the mass of a carbon-12 atom' when defining relative isotopic mass or relative atomic mass.",
+"Writing 'same number of electrons' instead of 'same electronic arrangement' when explaining why isotopes have the same chemical properties.",
+"Assuming the third electron shell holds 18 electrons before the fourth shell begins filling (for Z = 1 to 20, the third shell holds a maximum of 8 electrons before filling the fourth shell).",
+"Adding electrons instead of subtracting when calculating the electron count of a positively charged cation."
+],
+"examNotes": [
+"Paper 1A (MCQs) frequently tests subatomic particle counts in polyatomic ions (e.g., NH4+, OH-, SO4^2-) or compares isoelectronic species.",
+"Paper 1B (Structured Questions) regularly asks for the exact definition of 'isotopes' (1M) and 'relative atomic mass' (1M-2M), plus algebraic calculations to find unknown isotopic abundances.",
+"In Paper 1B, questions comparing physical vs. chemical properties of isotopes require explicit mention of 'same electronic arrangement' for chemical properties and 'different masses' for physical properties."
+],
+"glossary": [
+{
+"term": "Atomic number (Z)",
+"meaning": "The number of protons in the nucleus of an atom."
+},
+{
+"term": "Mass number (A)",
+"meaning": "The sum of the number of protons and the number of neutrons in the nucleus of an atom."
+},
+{
+"term": "Isotopes",
+"meaning": "Atoms of the same element which have the same number of protons (or atomic number) but different numbers of neutrons (or mass numbers)."
+},
+{
+"term": "Relative isotopic mass",
+"meaning": "The mass of one atom of an isotope on a scale where the mass of a carbon-12 atom is exactly 12.00 units (has no units)."
+},
+{
+"term": "Relative atomic mass",
+"meaning": "The weighted average of the relative isotopic masses of all the naturally occurring isotopes of an element on the carbon-12 scale (has no units)."
+},
+{
+"term": "Electronic arrangement",
+"meaning": "The distribution of electrons in the various electron shells of an atom or ion (e.g., 2,8,1 for sodium)."
+}
+]
+},
+"workedExamples": [
+{
+"archetypeId": "CHEM-ATOM-01-A1",
+"question": "Deduce the number of protons, neutrons, and electrons in a sulphide ion, 34S^2-, given that the atomic number of sulphur is 16.",
+"steps": [
+"Identify the number of protons directly from the atomic number (Z = 16): Number of protons = 16.",
+"Calculate the number of neutrons by subtracting the atomic number from the mass number (A = 34): Number of neutrons = 34 - 16 = 18.",
+"Calculate the number of electrons by accounting for the 2- charge (which means gaining 2 electrons): Number of electrons = 16 - (-2) = 18."
+],
+"answer": "16 protons, 18 neutrons, 18 electrons",
+"pitfall": "Students often subtract 2 electrons because they see a minus sign in 2-, forgetting that electrons are negatively charged."
+},
+{
+"archetypeId": "CHEM-ATOM-01-A2",
+"question": "Naturally occurring boron consists of two isotopes: 10B and 11B. Given that the relative atomic mass of boron is 10.81, calculate the percentage abundance of 10B.",
+"steps": [
+"Assign a variable x to the percentage abundance of 10B, so the percentage abundance of 11B is (100 - x).",
+"Set up the relative atomic mass weighted average equation: 10.81 = [10x + 11(100 - x)] / 100.",
+"Multiply both sides by 100 and expand the brackets: 1081 = 10x + 1100 - 11x.",
+"Rearrange the terms to solve for x: x = 1100 - 1081 = 19."
+],
+"answer": "19%",
+"pitfall": "Forgetting to express the second isotope's abundance as (100 - x) or substituting the atomic number (5) instead of the isotopic mass numbers (10 and 11)."
+},
+{
+"archetypeId": "CHEM-ATOM-01-A3",
+"question": "Explain why chlorine-35 (35Cl) and chlorine-37 (37Cl) have the same chemical properties, whereas their densities at room temperature and pressure are different.",
+"steps": [
+"State the subatomic similarity relevant to chemical reactions: Both 35Cl and 37Cl have the same number of protons (17) and therefore the same number of electrons (17) and the same electronic arrangement (2,8,7).",
+"Link electronic arrangement to chemical behavior: Chemical properties depend on the electronic arrangement (especially the outermost shell electrons), so they have identical chemical properties.",
+"State the subatomic difference relevant to physical properties: 37Cl has two more neutrons than 35Cl, giving 37Cl atoms a greater mass, which results in a higher density."
+],
+"answer": "They have the same electronic arrangement (2,8,7), so they have the same chemical properties. However, 37Cl has more neutrons and a greater atomic mass than 35Cl, leading to a higher density.",
+"pitfall": "Writing only 'they have the same number of protons' without linking it to having the same electronic arrangement."
+}
+],
+"archetypes": [
+{
+"archetypeId": "CHEM-ATOM-01-A1",
+"label": "Subatomic Particle Accounting in Atoms and Ions",
+"skill": "apply",
+"examWeight": 2
+},
+{
+"archetypeId": "CHEM-ATOM-01-A2",
+"label": "Isotopic Abundance and Relative Atomic Mass Calculations",
+"skill": "analyse",
+"examWeight": 2
+},
+{
+"archetypeId": "CHEM-ATOM-01-A3",
+"label": "Isotope Properties and Electronic Arrangement Explanation",
+"skill": "explain",
+"examWeight": 2
+},
+{
+"archetypeId": "CHEM-ATOM-01-A4",
+"label": "Deducing Unknown Elements from Electronic Structure",
+"skill": "analyse",
+"examWeight": 1
+}
+],
+"items": [
+{
+"itemId": "CHEM-ATOM-01-A1-Q01",
+"archetypeId": "CHEM-ATOM-01-A1",
+"type": "mc",
+"difficulty": 2,
+"stem": "An atom of element X has 20 neutrons and a mass number of 39. How many electrons are present in an X+ ion?",
+"options": [
+{
+"key": "A",
+"text": "18"
+},
+{
+"key": "B",
+"text": "19"
+},
+{
+"key": "C",
+"text": "20"
+},
+{
+"key": "D",
+"text": "21"
+}
+],
+"answer": "A",
+"explanation": "Number of protons = Mass number - Number of neutrons = 39 - 20 = 19. A neutral atom of X has 19 electrons. An X+ ion has lost 1 electron, so it contains 19 - 1 = 18 electrons. Option B is the number of electrons in a neutral atom; C is the number of neutrons; D incorrectly adds 1 electron to 20.",
+"tags": [
+"subatomic-particles",
+"ions",
+"mass-number"
+]
+},
+{
+"itemId": "CHEM-ATOM-01-A1-Q02",
+"archetypeId": "CHEM-ATOM-01-A1",
+"type": "mc",
+"difficulty": 3,
+"stem": "Which of the following species has the greatest number of neutrons?",
+"options": [
+{
+"key": "A",
+"text": "54Fe^2+ (Atomic number of Fe = 26)"
+},
+{
+"key": "B",
+"text": "56Fe^3+ (Atomic number of Fe = 26)"
+},
+{
+"key": "C",
+"text": "58Ni^2+ (Atomic number of Ni = 28)"
+},
+{
+"key": "D",
+"text": "59Co^2+ (Atomic number of Co = 27)"
+}
+],
+"answer": "D",
+"explanation": "Number of neutrons = Mass number - Atomic number (ionic charge does not affect neutron count). For A: 54 - 26 = 28. For B: 56 - 26 = 30. For C: 58 - 28 = 30. For D: 59 - 27 = 32. Therefore, 59Co^2+ has the greatest number of neutrons (32).",
+"tags": [
+"subatomic-particles",
+"neutrons",
+"transition-metal-ions"
+]
+},
+{
+"itemId": "CHEM-ATOM-01-A1-Q03",
+"archetypeId": "CHEM-ATOM-01-A1",
+"type": "mc",
+"difficulty": 3,
+"stem": "How many protons, neutrons, and electrons are there in one ammonium ion, 14N1H4+? (Atomic numbers: H = 1, N = 7)",
+"options": [
+{
+"key": "A",
+"text": "11 protons, 7 neutrons, 10 electrons"
+},
+{
+"key": "B",
+"text": "11 protons, 11 neutrons, 10 electrons"
+},
+{
+"key": "C",
+"text": "11 protons, 7 neutrons, 11 electrons"
+},
+{
+"key": "D",
+"text": "10 protons, 7 neutrons, 10 electrons"
+}
+],
+"answer": "A",
+"explanation": "Total protons = 7 (from N) + 4 x 1 (from four H atoms) = 11 protons. Total neutrons = (14 - 7) (from N) + 4 x (1 - 1) (from four 1H atoms) = 7 neutrons. Total electrons = 11 (neutral) - 1 (for the +1 charge) = 10 electrons. Option B mistakenly counts 1 neutron per 1H atom; C forgets the positive charge; D subtracts 1 from protons instead of electrons.",
+"tags": [
+"polyatomic-ions",
+"subatomic-particles"
+]
+},
+{
+"itemId": "CHEM-ATOM-01-A2-Q01",
+"archetypeId": "CHEM-ATOM-01-A2",
+"type": "mc",
+"difficulty": 2,
+"stem": "Element Y has three naturally occurring isotopes: 24Y (79.0%), 25Y (10.0%), and 26Y (11.0%). What is the relative atomic mass of Y?",
+"options": [
+{
+"key": "A",
+"text": "24.21"
+},
+{
+"key": "B",
+"text": "24.32"
+},
+{
+"key": "C",
+"text": "25.00"
+},
+{
+"key": "D",
+"text": "25.32"
+}
+],
+"answer": "B",
+"explanation": "Relative atomic mass = (24 x 79.0 + 25 x 10.0 + 26 x 11.0) / 100 = (1896 + 250 + 286) / 100 = 2432 / 100 = 24.32. Option C takes a simple unweighted average (24 + 25 + 26) / 3 = 25.00.",
+"tags": [
+"relative-atomic-mass",
+"isotopic-abundance"
+]
+},
+{
+"itemId": "CHEM-ATOM-01-A2-Q02",
+"archetypeId": "CHEM-ATOM-01-A2",
+"type": "mc",
+"difficulty": 3,
+"stem": "Bromine (relative atomic mass = 79.9) consists of two isotopes, 79Br and 81Br. What is the ratio of the number of 79Br atoms to 81Br atoms in a sample of naturally occurring bromine?",
+"options": [
+{
+"key": "A",
+"text": "1 : 1"
+},
+{
+"key": "B",
+"text": "9 : 11"
+},
+{
+"key": "C",
+"text": "11 : 9"
+},
+{
+"key": "D",
+"text": "79 : 81"
+}
+],
+"answer": "C",
+"explanation": "Let the percentage abundance of 79Br be x%. Then 79.9 = [79x + 81(100 - x)] / 100. Solving gives 7990 = 79x + 8100 - 81x, so 2x = 110 and x = 55%. Thus 79Br is 55% and 81Br is 45%. The ratio of 79Br to 81Br is 55 : 45 = 11 : 9. Option B reverses the ratio.",
+"tags": [
+"relative-atomic-mass",
+"isotopic-ratio"
+]
+},
+{
+"itemId": "CHEM-ATOM-01-A3-Q01",
+"archetypeId": "CHEM-ATOM-01-A3",
+"type": "mc",
+"difficulty": 2,
+"stem": "Which of the following statements about protium (1H) and deuterium (2H) is INCORRECT?",
+"options": [
+{
+"key": "A",
+"text": "They have the same atomic number."
+},
+{
+"key": "B",
+"text": "They react with oxygen at the exact same rate."
+},
+{
+"key": "C",
+"text": "They form oxides with the same chemical formula."
+},
+{
+"key": "D",
+"text": "Deuterium gas has a higher boiling point than protium gas."
+}
+],
+"answer": "B",
+"explanation": "Isotopes have the same chemical properties (so both form H2O / D2O with the same formula and undergo the same types of reactions), but because 2H is twice as heavy as 1H, reaction rates involving bond breaking differ slightly (kinetic isotope effect), and physical properties like density and boiling point differ. Thus B is incorrect.",
+"tags": [
+"isotopes",
+"physical-chemical-properties"
+]
+},
+{
+"itemId": "CHEM-ATOM-01-A3-Q02",
+"archetypeId": "CHEM-ATOM-01-A3",
+"type": "mc",
+"difficulty": 2,
+"stem": "Consider the following pairs of particles:\n(1) 12C and 14C\n(2) 40Ar and 40Ca\n(3) 35Cl- and 37Cl-\nWhich of the above pairs have the same electronic arrangement?",
+"options": [
+{
+"key": "A",
+"text": "(1) and (2) only"
+},
+{
+"key": "B",
+"text": "(1) and (3) only"
+},
+{
+"key": "C",
+"text": "(2) and (3) only"
+},
+{
+"key": "D",
+"text": "(1), (2) and (3)"
+}
+],
+"answer": "B",
+"explanation": "(1) 12C and 14C both have 6 electrons, so both have electronic arrangement 2,4. (2) 40Ar has 18 electrons (2,8,8), whereas neutral 40Ca has 20 electrons (2,8,8,2), so they do NOT have the same electronic arrangement. (3) 35Cl- and 37Cl- both have 17 + 1 = 18 electrons, so both have electronic arrangement 2,8,8.",
+"tags": [
+"electronic-arrangement",
+"isotopes"
+]
+},
+{
+"itemId": "CHEM-ATOM-01-A4-Q01",
+"archetypeId": "CHEM-ATOM-01-A4",
+"type": "mc",
+"difficulty": 2,
+"stem": "An atom of element Z has 3 occupied electron shells, and the number of electrons in its outermost shell is half the number of electrons in its second shell. What is the atomic number of Z?",
+"options": [
+{
+"key": "A",
+"text": "4"
+},
+{
+"key": "B",
+"text": "12"
+},
+{
+"key": "C",
+"text": "14"
+},
+{
+"key": "D",
+"text": "16"
+}
+],
+"answer": "C",
+"explanation": "Since Z has 3 occupied electron shells, its first and second shells must be completely filled: 2 electrons in the first shell and 8 electrons in the second shell. The outermost (third) shell has half of 8, which is 4 electrons. The electronic arrangement is 2,8,4, giving a total of 2 + 8 + 4 = 14 electrons (atomic number 14, silicon).",
+"tags": [
+"electronic-arrangement",
+"electron-shells"
+]
+},
+{
+"itemId": "CHEM-ATOM-01-A4-Q02",
+"archetypeId": "CHEM-ATOM-01-A4",
+"type": "mc",
+"difficulty": 3,
+"stem": "Ion M^3+ and ion X^2- both have the electronic arrangement 2,8,8. Which of the following statements about elements M and X is correct?",
+"options": [
+{
+"key": "A",
+"text": "M is in Period 3 and X is in Period 4 of the Periodic Table."
+},
+{
+"key": "B",
+"text": "The atomic number of M is 18 and that of X is 18."
+},
+{
+"key": "C",
+"text": "An atom of M has 21 protons and an atom of X has 16 protons."
+},
+{
+"key": "D",
+"text": "M is a non-metal while X is a metal."
+}
+],
+"answer": "C",
+"explanation": "Both ions have 2 + 8 + 8 = 18 electrons. Since M^3+ was formed by losing 3 electrons, a neutral M atom has 18 + 3 = 21 protons (electronic arrangement 2,8,9,2, Period 4 metal, scandium). Since X^2- was formed by gaining 2 electrons, a neutral X atom has 18 - 2 = 16 protons (electronic arrangement 2,8,6, Period 3 non-metal, sulphur).",
+"tags": [
+"isoelectronic",
+"electronic-arrangement",
+"periodic-table-link"
+]
+},
+{
+"itemId": "CHEM-ATOM-01-A2-L01",
+"archetypeId": "CHEM-ATOM-01-A2",
+"type": "long",
+"difficulty": 3,
+"stem": "Gallium (Ga, atomic number 31) is a soft metal used in semiconductors. Naturally occurring gallium consists of two isotopes: 69Ga and 71Ga.",
+"parts": [
+{
+"part": "(a)",
+"marks": 1,
+"prompt": "State the meaning of the term 'isotopes'.",
+"answer": "Isotopes are atoms of the same element which have the same number of protons (or atomic number) but different numbers of neutrons (or mass numbers).",
+"markingPoints": [
+"1A for stating atoms of the same element with the same number of protons but different numbers of neutrons (do not accept 'different relative atomic masses')."
+]
+},
+{
+"part": "(b)",
+"marks": 2,
+"prompt": "Complete the following table for a 71Ga^3+ ion:\nNumber of protons: ___\nNumber of neutrons: ___\nNumber of electrons: ___",
+"answer": "Number of protons: 31; Number of neutrons: 40; Number of electrons: 28.",
+"markingPoints": [
+"1A for 31 protons AND 40 neutrons (71 - 31 = 40).",
+"1A for 28 electrons (31 - 3 = 28)."
+]
+},
+{
+"part": "(c)",
+"marks": 2,
+"prompt": "The relative atomic mass of gallium is 69.72. Calculate the percentage abundance of 69Ga in naturally occurring gallium.",
+"answer": "64.0%",
+"markingPoints": [
+"1M for setting up the equation: 69.72 = [69x + 71(100 - x)] / 100 (where x is the percentage abundance of 69Ga).",
+"1A for x = 64.0% (or 64%)."
+]
+},
+{
+"part": "(d)",
+"marks": 2,
+"prompt": "Explain why 69Ga and 71Ga have the same chemical properties.",
+"answer": "Both 69Ga and 71Ga have the same number of electrons (31) and therefore the same electronic arrangement. Since chemical properties depend on the electronic arrangement of an atom, they have the same chemical properties.",
+"markingPoints": [
+"1A for stating they have the same electronic arrangement (or same number of outermost shell electrons).",
+"1A for linking chemical properties to the electronic arrangement."
+]
+}
+],
+"totalMarks": 7,
+"explanation": "A classic HKDSE Paper 1B structured question combining subatomic particle accounting, algebraic isotopic abundance calculation, and precise explanation of chemical properties. Students commonly lose marks in (a) by omitting 'atoms of the same element' and in (d) by saying 'same number of protons' without mentioning electronic arrangement."
+}
+]
+}
+]
+}
+
 
