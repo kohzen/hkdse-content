@@ -1,0 +1,860 @@
+{
+  "subjectId": "chem",
+  "subjectNameEn": "Chemistry (Form 4)",
+  "subjectNameZh": "Chemistry (Form 4)",
+  "topics": [
+    {
+      "topicId": "chem-1",
+      "titleEn": "Planet Earth",
+      "titleZh": "Planet Earth",
+      "notesEn": "Air is a mixture, not a compound: nitrogen is about 78% by volume, oxygen about 21%, and the remainder includes noble gases, carbon dioxide and variable water vapour. Its components retain their own properties. Liquid air is separated by fractional distillation. Air is filtered, dried to remove water vapour and carbon dioxide, then cooled under pressure and expanded to liquefy it. On gradual warming, nitrogen (lower boiling point, −196 °C) vaporises before oxygen (−183 °C); differences in boiling points permit separation. Electrolysis of concentrated sea water produces hydrogen at the cathode and chlorine at the anode; sodium hydroxide remains in solution. The gases must be collected separately because hydrogen and chlorine form an explosive mixture in light. Calcium carbonate decomposes on strong heating: CaCO₃(s) → CaO(s) + CO₂(g). Carbon dioxide turns limewater milky owing to insoluble calcium carbonate; excess carbon dioxide can clear the precipitate by forming soluble hydrogencarbonate. Water is tested with anhydrous cobalt(II) chloride (blue to pink) or anhydrous copper(II) sulfate (white to blue). Chloride ions give a white precipitate with acidified silver nitrate. Flame tests identify some metal ions: sodium yellow, potassium lilac, calcium brick-red, and copper(II) blue-green. Use clean wire loops to avoid contamination.",
+      "notesZh": "Air is a mixture, not a compound: nitrogen is about 78% by volume, oxygen about 21%, and the remainder includes noble gases, carbon dioxide and variable water vapour. Its components retain their own properties. Liquid air is separated by fractional distillation. Air is filtered, dried to remove water vapour and carbon dioxide, then cooled under pressure and expanded to liquefy it. On gradual warming, nitrogen (lower boiling point, −196 °C) vaporises before oxygen (−183 °C); differences in boiling points permit separation. Electrolysis of concentrated sea water produces hydrogen at the cathode and chlorine at the anode; sodium hydroxide remains in solution. The gases must be collected separately because hydrogen and chlorine form an explosive mixture in light. Calcium carbonate decomposes on strong heating: CaCO₃(s) → CaO(s) + CO₂(g). Carbon dioxide turns limewater milky owing to insoluble calcium carbonate; excess carbon dioxide can clear the precipitate by forming soluble hydrogencarbonate. Water is tested with anhydrous cobalt(II) chloride (blue to pink) or anhydrous copper(II) sulfate (white to blue). Chloride ions give a white precipitate with acidified silver nitrate. Flame tests identify some metal ions: sodium yellow, potassium lilac, calcium brick-red, and copper(II) blue-green. Use clean wire loops to avoid contamination.",
+      "formulas": [
+        {
+          "labelEn": "Thermal decomposition of calcium carbonate",
+          "labelZh": "Thermal decomposition of calcium carbonate",
+          "latex": "\\(\\text{CaCO}_3(s) \\rightarrow \\text{CaO}(s) + \\text{CO}_2(g)\\)"
+        },
+        {
+          "labelEn": "Electrolysis of brine (overall)",
+          "labelZh": "Electrolysis of brine (overall)",
+          "latex": "\\(2\\text{NaCl}(aq) + 2\\text{H}_2\\text{O}(l) \\rightarrow 2\\text{NaOH}(aq) + \\text{H}_2(g) + \\text{Cl}_2(g)\\)"
+        }
+      ],
+      "examTipsEn": [
+        "State that fractional distillation separates components by different boiling points, not by chemical reaction.",
+        "Acidify the sample with dilute nitric acid before adding silver nitrate for the chloride test.",
+        "A milky limewater result indicates carbon dioxide; excess carbon dioxide may dissolve the precipitate."
+      ],
+      "examTipsZh": [
+        "State that fractional distillation separates components by different boiling points, not by chemical reaction.",
+        "Acidify the sample with dilute nitric acid before adding silver nitrate for the chloride test.",
+        "A milky limewater result indicates carbon dioxide; excess carbon dioxide may dissolve the precipitate."
+      ],
+      "questions": [
+        {
+          "qId": "chem-1-q1",
+          "difficulty": "Easy",
+          "questionEn": "Which statement best describes the separation of nitrogen and oxygen from liquid air?",
+          "questionZh": "Which statement best describes the separation of nitrogen and oxygen from liquid air?",
+          "options": [
+            "They react at different rates with water.",
+            "They have different boiling points and vaporise at different temperatures.",
+            "A magnet attracts nitrogen but not oxygen.",
+            "Oxygen is insoluble in liquid nitrogen."
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Fractional distillation separates liquefied air by differences in boiling points. Nitrogen boils at a lower temperature and leaves first. The other choices describe neither the separation principle nor the behaviour of these gases.",
+          "solutionZh": "Fractional distillation separates liquefied air by differences in boiling points. Nitrogen boils at a lower temperature and leaves first. The other choices describe neither the separation principle nor the behaviour of these gases."
+        },
+        {
+          "qId": "chem-1-q2",
+          "difficulty": "Medium",
+          "questionEn": "A student adds dilute nitric acid followed by silver nitrate solution to an unknown solution. A white precipitate forms. Which ion is indicated?",
+          "questionZh": "A student adds dilute nitric acid followed by silver nitrate solution to an unknown solution. A white precipitate forms. Which ion is indicated?",
+          "options": [
+            "Cl⁻",
+            "Br⁻",
+            "I⁻",
+            "SO₄²⁻"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "Acidified silver nitrate gives a white silver chloride precipitate with chloride ions. Bromide gives a cream precipitate and iodide a yellow precipitate. Sulfate is not identified by this characteristic silver halide test.",
+          "solutionZh": "Acidified silver nitrate gives a white silver chloride precipitate with chloride ions. Bromide gives a cream precipitate and iodide a yellow precipitate. Sulfate is not identified by this characteristic silver halide test."
+        },
+        {
+          "qId": "chem-1-q3",
+          "difficulty": "Easy",
+          "questionEn": "What is observed when carbon dioxide is bubbled through limewater?",
+          "questionZh": "What is observed when carbon dioxide is bubbled through limewater?",
+          "options": [
+            "The solution turns blue.",
+            "A white precipitate forms.",
+            "A yellow gas is released.",
+            "The solution becomes pink."
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Carbon dioxide reacts with calcium hydroxide to form insoluble calcium carbonate, making limewater milky. The other observations are not the standard positive test.",
+          "solutionZh": "Carbon dioxide reacts with calcium hydroxide to form insoluble calcium carbonate, making limewater milky. The other observations are not the standard positive test."
+        },
+        {
+          "qId": "chem-1-q4",
+          "difficulty": "Medium",
+          "questionEn": "Which pair correctly describes the products at the electrodes during electrolysis of concentrated aqueous sodium chloride using inert electrodes?",
+          "questionZh": "Which pair correctly describes the products at the electrodes during electrolysis of concentrated aqueous sodium chloride using inert electrodes?",
+          "options": [
+            "Hydrogen at the anode; oxygen at the cathode",
+            "Chlorine at the cathode; sodium at the anode",
+            "Chlorine at the anode; hydrogen at the cathode",
+            "Sodium at the cathode; chlorine at the anode"
+          ],
+          "correctIndex": 2,
+          "solutionEn": "In concentrated brine, chloride ions are oxidised at the anode to chlorine, while water is reduced at the cathode to hydrogen. Aqueous sodium ions are not discharged as sodium metal.",
+          "solutionZh": "In concentrated brine, chloride ions are oxidised at the anode to chlorine, while water is reduced at the cathode to hydrogen. Aqueous sodium ions are not discharged as sodium metal."
+        },
+        {
+          "qId": "chem-1-q5",
+          "difficulty": "Easy",
+          "questionEn": "Which observation confirms water using anhydrous copper(II) sulfate?",
+          "questionZh": "Which observation confirms water using anhydrous copper(II) sulfate?",
+          "options": [
+            "Blue solid turns white",
+            "White solid turns blue",
+            "Blue solid turns pink",
+            "White solid turns yellow"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Anhydrous copper(II) sulfate is white and becomes blue when hydrated. The cobalt chloride test instead changes from blue to pink; the remaining options reverse or misstate the observation.",
+          "solutionZh": "Anhydrous copper(II) sulfate is white and becomes blue when hydrated. The cobalt chloride test instead changes from blue to pink; the remaining options reverse or misstate the observation."
+        }
+      ]
+    },
+    {
+      "topicId": "chem-2",
+      "titleEn": "Microscopic World I: Atomic Structure and Periodic Table",
+      "titleZh": "Microscopic World I: Atomic Structure and Periodic Table",
+      "notesEn": "An atom contains protons and neutrons in a tiny, dense nucleus and electrons in shells around it. A proton has relative charge +1 and relative mass 1; a neutron has charge 0 and mass 1; an electron has charge −1 and negligible relative mass (about 1/1840). The proton number (atomic number) identifies an element. In a neutral atom, proton number equals electron number. The nucleon number (mass number) is the total number of protons and neutrons; neutron number = nucleon number − proton number. Isotopes are atoms of the same element with the same proton number but different neutron numbers. Relative atomic mass, Ar, is the weighted mean mass of an element’s atoms relative to one-twelfth of a carbon-12 atom; calculate it using isotope masses multiplied by their fractional abundances. Electrons occupy shells: for the first 20 elements, use arrangements such as 2,8,1. Elements in the same group have the same number of outer-shell electrons and similar chemical properties. Group I metals form +1 ions; reactivity increases down the group as the outer electron is farther from the nucleus and more shielded. Group II metals form +2 ions. Group VII (17) elements form −1 ions; reactivity decreases down the group because gaining an electron becomes less easy. Group 0 (18) noble gases have full outer shells and are chemically unreactive. Across a period, proton number increases by one and electrons fill the same outer shell.",
+      "notesZh": "An atom contains protons and neutrons in a tiny, dense nucleus and electrons in shells around it. A proton has relative charge +1 and relative mass 1; a neutron has charge 0 and mass 1; an electron has charge −1 and negligible relative mass (about 1/1840). The proton number (atomic number) identifies an element. In a neutral atom, proton number equals electron number. The nucleon number (mass number) is the total number of protons and neutrons; neutron number = nucleon number − proton number. Isotopes are atoms of the same element with the same proton number but different neutron numbers. Relative atomic mass, Ar, is the weighted mean mass of an element’s atoms relative to one-twelfth of a carbon-12 atom; calculate it using isotope masses multiplied by their fractional abundances. Electrons occupy shells: for the first 20 elements, use arrangements such as 2,8,1. Elements in the same group have the same number of outer-shell electrons and similar chemical properties. Group I metals form +1 ions; reactivity increases down the group as the outer electron is farther from the nucleus and more shielded. Group II metals form +2 ions. Group VII (17) elements form −1 ions; reactivity decreases down the group because gaining an electron becomes less easy. Group 0 (18) noble gases have full outer shells and are chemically unreactive. Across a period, proton number increases by one and electrons fill the same outer shell.",
+      "formulas": [
+        {
+          "labelEn": "Neutron number",
+          "labelZh": "Neutron number",
+          "latex": "\\(\\text{neutron number} = \\text{nucleon number} - \\text{proton number}\\)"
+        },
+        {
+          "labelEn": "Weighted relative atomic mass",
+          "labelZh": "Weighted relative atomic mass",
+          "latex": "\\(A_r = \\frac{\\sum(\\text{isotopic mass} \\times \\text{fractional abundance})}{\\sum \\text{fractional abundance}}\\)"
+        }
+      ],
+      "examTipsEn": [
+        "For isotopes, quote identical proton number and different neutron number; electron number is also identical only for neutral atoms.",
+        "Check whether isotope abundance is given as a percentage or fraction before calculating the weighted mean.",
+        "Group trends concern ease of electron loss or gain, not a change in the number of outer-shell electrons within a group."
+      ],
+      "examTipsZh": [
+        "For isotopes, quote identical proton number and different neutron number; electron number is also identical only for neutral atoms.",
+        "Check whether isotope abundance is given as a percentage or fraction before calculating the weighted mean.",
+        "Group trends concern ease of electron loss or gain, not a change in the number of outer-shell electrons within a group."
+      ],
+      "questions": [
+        {
+          "qId": "chem-2-q1",
+          "difficulty": "Easy",
+          "questionEn": "How many neutrons are present in an atom of chlorine-37, whose proton number is 17?",
+          "questionZh": "How many neutrons are present in an atom of chlorine-37, whose proton number is 17?",
+          "options": [
+            "17",
+            "20",
+            "37",
+            "54"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Neutron number = nucleon number − proton number = 37 − 17 = 20. Seventeen is the proton number, 37 the nucleon number, and 54 is their sum.",
+          "solutionZh": "Neutron number = nucleon number − proton number = 37 − 17 = 20. Seventeen is the proton number, 37 the nucleon number, and 54 is their sum."
+        },
+        {
+          "qId": "chem-2-q2",
+          "difficulty": "Medium",
+          "questionEn": "Element X consists of 75% of isotope 35X and 25% of isotope 37X. What is its relative atomic mass?",
+          "questionZh": "Element X consists of 75% of isotope 35X and 25% of isotope 37X. What is its relative atomic mass?",
+          "options": [
+            "35.0",
+            "35.5",
+            "36.0",
+            "36.5"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "The weighted mean is (0.75 × 35) + (0.25 × 37) = 35.5. An unweighted mean would only be appropriate for equal abundances; 35 and 37 are isotope masses, not the answer.",
+          "solutionZh": "The weighted mean is (0.75 × 35) + (0.25 × 37) = 35.5. An unweighted mean would only be appropriate for equal abundances; 35 and 37 are isotope masses, not the answer."
+        },
+        {
+          "qId": "chem-2-q3",
+          "difficulty": "Easy",
+          "questionEn": "What is the electronic arrangement of a neutral aluminium atom with proton number 13?",
+          "questionZh": "What is the electronic arrangement of a neutral aluminium atom with proton number 13?",
+          "options": [
+            "2,8,3",
+            "2,7,4",
+            "2,8,2,1",
+            "2,10,1"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "A neutral atom has 13 electrons. Filling shells gives 2 in the first, 8 in the second and 3 in the third. The alternatives either misallocate electrons or use an unsuitable shell capacity.",
+          "solutionZh": "A neutral atom has 13 electrons. Filling shells gives 2 in the first, 8 in the second and 3 in the third. The alternatives either misallocate electrons or use an unsuitable shell capacity."
+        },
+        {
+          "qId": "chem-2-q4",
+          "difficulty": "Medium",
+          "questionEn": "Why does the reactivity of Group I metals generally increase down the group?",
+          "questionZh": "Why does the reactivity of Group I metals generally increase down the group?",
+          "options": [
+            "The atoms gain more outer electrons.",
+            "The outer electron is farther from the nucleus and more shielded.",
+            "The nuclear charge decreases down the group.",
+            "The atoms have fewer occupied shells."
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Down Group I, increased distance and electron shielding weaken attraction between the nucleus and the outer electron, so it is lost more readily. Nuclear charge does not decrease, and atoms have more shells, not fewer.",
+          "solutionZh": "Down Group I, increased distance and electron shielding weaken attraction between the nucleus and the outer electron, so it is lost more readily. Nuclear charge does not decrease, and atoms have more shells, not fewer."
+        },
+        {
+          "qId": "chem-2-q5",
+          "difficulty": "Medium",
+          "questionEn": "Which statement about Group VII elements is correct?",
+          "questionZh": "Which statement about Group VII elements is correct?",
+          "options": [
+            "Their atoms have full outer shells.",
+            "Their reactivity increases down the group because atomic radius increases.",
+            "They form 1− ions by gaining one electron.",
+            "They form 2+ ions by losing two electrons."
+          ],
+          "correctIndex": 2,
+          "solutionEn": "A Group VII atom has seven outer-shell electrons and gains one electron to form a 1− ion. Full outer shells describe Group 0. Halogen reactivity decreases, rather than increases, down the group.",
+          "solutionZh": "A Group VII atom has seven outer-shell electrons and gains one electron to form a 1− ion. Full outer shells describe Group 0. Halogen reactivity decreases, rather than increases, down the group."
+        }
+      ]
+    },
+    {
+      "topicId": "chem-3",
+      "titleEn": "Microscopic World I: Chemical Bonding",
+      "titleZh": "Microscopic World I: Chemical Bonding",
+      "notesEn": "Chemical bonding involves valence electrons. Ionic bonding is the strong electrostatic attraction between oppositely charged ions, formed by electron transfer, typically from a metal to a non-metal. For example, magnesium transfers two electrons to two chlorine atoms to form Mg²⁺ and 2Cl⁻; the formula MgCl₂ gives the simplest whole-number ratio and the compound is electrically neutral. A covalent bond is a shared pair of electrons between atoms, usually non-metals. In dot-and-cross diagrams, show only outer-shell electrons, distinguish the origin of electrons, and include all shared pairs and lone pairs. A dative covalent (coordinate) bond is a shared pair in which both electrons are donated by one atom, for example formation of NH₄⁺ when the lone pair on NH₃ is donated to H⁺. After formation, a dative bond has the same nature as an ordinary covalent bond; use an arrow from donor to acceptor when showing its origin. Metallic bonding consists of positive metal ions in a lattice attracted to delocalised electrons; it is not electron sharing between a fixed pair of atoms. Formula mass (Mr) is the sum of relative atomic masses in a formula unit, e.g. Mr(MgCl₂) = 24.3 + 2(35.5) = 95.3. Molecular mass is used for molecules and likewise sums Ar values. Do not confuse a molecular formula, which gives actual atom numbers in a molecule, with an empirical formula, which gives the simplest ratio.",
+      "notesZh": "Chemical bonding involves valence electrons. Ionic bonding is the strong electrostatic attraction between oppositely charged ions, formed by electron transfer, typically from a metal to a non-metal. For example, magnesium transfers two electrons to two chlorine atoms to form Mg²⁺ and 2Cl⁻; the formula MgCl₂ gives the simplest whole-number ratio and the compound is electrically neutral. A covalent bond is a shared pair of electrons between atoms, usually non-metals. In dot-and-cross diagrams, show only outer-shell electrons, distinguish the origin of electrons, and include all shared pairs and lone pairs. A dative covalent (coordinate) bond is a shared pair in which both electrons are donated by one atom, for example formation of NH₄⁺ when the lone pair on NH₃ is donated to H⁺. After formation, a dative bond has the same nature as an ordinary covalent bond; use an arrow from donor to acceptor when showing its origin. Metallic bonding consists of positive metal ions in a lattice attracted to delocalised electrons; it is not electron sharing between a fixed pair of atoms. Formula mass (Mr) is the sum of relative atomic masses in a formula unit, e.g. Mr(MgCl₂) = 24.3 + 2(35.5) = 95.3. Molecular mass is used for molecules and likewise sums Ar values. Do not confuse a molecular formula, which gives actual atom numbers in a molecule, with an empirical formula, which gives the simplest ratio.",
+      "formulas": [
+        {
+          "labelEn": "Formula mass of magnesium chloride",
+          "labelZh": "Formula mass of magnesium chloride",
+          "latex": "\\(M_r(\\text{MgCl}_2)=A_r(\\text{Mg})+2A_r(\\text{Cl})\\)"
+        },
+        {
+          "labelEn": "Ionic formula charge balance",
+          "labelZh": "Ionic formula charge balance",
+          "latex": "\\(\\sum \\text{positive charges} + \\sum \\text{negative charges} = 0\\)"
+        }
+      ],
+      "examTipsEn": [
+        "An ionic formula must have zero net charge and the simplest whole-number ion ratio.",
+        "In a dot-and-cross diagram, a coordinate bond has both bonding electrons contributed by the donor atom.",
+        "Use a correct state of charge and brackets for polyatomic ions; do not draw ionic compounds as discrete molecules."
+      ],
+      "examTipsZh": [
+        "An ionic formula must have zero net charge and the simplest whole-number ion ratio.",
+        "In a dot-and-cross diagram, a coordinate bond has both bonding electrons contributed by the donor atom.",
+        "Use a correct state of charge and brackets for polyatomic ions; do not draw ionic compounds as discrete molecules."
+      ],
+      "questions": [
+        {
+          "qId": "chem-3-q1",
+          "difficulty": "Easy",
+          "questionEn": "What is the formula of the ionic compound formed by Al³⁺ and O²⁻ ions?",
+          "questionZh": "What is the formula of the ionic compound formed by Al³⁺ and O²⁻ ions?",
+          "options": [
+            "AlO",
+            "Al₂O₃",
+            "Al₃O₂",
+            "AlO₂"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Two Al³⁺ ions give +6 and three O²⁻ ions give −6, so Al₂O₃ is neutral. The other ratios do not balance charge or are not the simplest neutral ratio.",
+          "solutionZh": "Two Al³⁺ ions give +6 and three O²⁻ ions give −6, so Al₂O₃ is neutral. The other ratios do not balance charge or are not the simplest neutral ratio."
+        },
+        {
+          "qId": "chem-3-q2",
+          "difficulty": "Medium",
+          "questionEn": "In the formation of an ammonium ion from NH₃ and H⁺, which particle supplies both electrons in the new N–H bond?",
+          "questionZh": "In the formation of an ammonium ion from NH₃ and H⁺, which particle supplies both electrons in the new N–H bond?",
+          "options": [
+            "The hydrogen ion",
+            "The nitrogen atom in NH₃",
+            "A chlorine atom",
+            "The electron shell of a metal"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Nitrogen donates its lone pair to H⁺, forming a dative covalent bond. H⁺ has no electrons to donate; chlorine and a metal are not involved.",
+          "solutionZh": "Nitrogen donates its lone pair to H⁺, forming a dative covalent bond. H⁺ has no electrons to donate; chlorine and a metal are not involved."
+        },
+        {
+          "qId": "chem-3-q3",
+          "difficulty": "Easy",
+          "questionEn": "How many shared pairs of electrons are present in one N₂ molecule?",
+          "questionZh": "How many shared pairs of electrons are present in one N₂ molecule?",
+          "options": [
+            "One",
+            "Two",
+            "Three",
+            "Four"
+          ],
+          "correctIndex": 2,
+          "solutionEn": "Each nitrogen atom shares three pairs to complete its outer shell, giving a triple covalent bond. One and two pairs do not complete the octets; four is too many for N₂.",
+          "solutionZh": "Each nitrogen atom shares three pairs to complete its outer shell, giving a triple covalent bond. One and two pairs do not complete the octets; four is too many for N₂."
+        },
+        {
+          "qId": "chem-3-q4",
+          "difficulty": "Medium",
+          "questionEn": "What is the relative formula mass of Ca(OH)₂? (Ar: Ca=40, O=16, H=1)",
+          "questionZh": "What is the relative formula mass of Ca(OH)₂? (Ar: Ca=40, O=16, H=1)",
+          "options": [
+            "57",
+            "58",
+            "74",
+            "90"
+          ],
+          "correctIndex": 2,
+          "solutionEn": "Mr = 40 + 2(16 + 1) = 74. The brackets mean there are two hydroxide groups. The other values omit or miscount atoms.",
+          "solutionZh": "Mr = 40 + 2(16 + 1) = 74. The brackets mean there are two hydroxide groups. The other values omit or miscount atoms."
+        },
+        {
+          "qId": "chem-3-q5",
+          "difficulty": "Easy",
+          "questionEn": "Which description matches metallic bonding?",
+          "questionZh": "Which description matches metallic bonding?",
+          "options": [
+            "Attraction between positive metal ions and delocalised electrons",
+            "Attraction between alternating positive and negative non-metal molecules",
+            "Sharing of one electron pair between every pair of metal atoms",
+            "Transfer of electrons from a metal to a noble gas"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "Metallic bonding is electrostatic attraction between lattice metal ions and delocalised electrons. Ionic bonding involves oppositely charged ions; covalent bonding involves shared pairs, and the final option is not a typical bonding process.",
+          "solutionZh": "Metallic bonding is electrostatic attraction between lattice metal ions and delocalised electrons. Ionic bonding involves oppositely charged ions; covalent bonding involves shared pairs, and the final option is not a typical bonding process."
+        }
+      ]
+    },
+    {
+      "topicId": "chem-4",
+      "titleEn": "Microscopic World I: Structures and Properties",
+      "titleZh": "Microscopic World I: Structures and Properties",
+      "notesEn": "Structure explains physical properties. A giant ionic lattice contains alternating positive and negative ions held by strong electrostatic attractions in all directions. A large amount of energy is needed to overcome these attractions, so ionic solids have high melting points. They are brittle: displacement of a layer can bring like-charged ions together, causing repulsion and fracture. Solid ionic compounds do not conduct because ions are fixed; molten compounds and aqueous solutions conduct because ions are mobile. Giant covalent structures contain many atoms linked by strong covalent bonds throughout. Diamond has four covalent bonds per carbon atom and is very hard; it has no mobile charged particles, so it does not conduct electricity. Graphite has three bonds per carbon atom in layers; each carbon contributes a delocalised electron, allowing electrical conduction along layers, while weak forces between layers allow them to slide. Quartz (silicon dioxide) is a giant covalent network with strong bonds and a high melting point. Simple molecular substances have strong covalent bonds within molecules but weak intermolecular forces between molecules. Their low melting and boiling points arise because little energy is needed to overcome intermolecular forces, not to break covalent bonds; they generally do not conduct electricity. Metals have a lattice of positive ions and delocalised electrons. Mobile electrons carry charge, and layers of ions can slide while metallic attraction persists, making metals conductive, malleable and ductile. When explaining a property, name the structural particles, the force or mobile carrier, and link it explicitly to the observation.",
+      "notesZh": "Structure explains physical properties. A giant ionic lattice contains alternating positive and negative ions held by strong electrostatic attractions in all directions. A large amount of energy is needed to overcome these attractions, so ionic solids have high melting points. They are brittle: displacement of a layer can bring like-charged ions together, causing repulsion and fracture. Solid ionic compounds do not conduct because ions are fixed; molten compounds and aqueous solutions conduct because ions are mobile. Giant covalent structures contain many atoms linked by strong covalent bonds throughout. Diamond has four covalent bonds per carbon atom and is very hard; it has no mobile charged particles, so it does not conduct electricity. Graphite has three bonds per carbon atom in layers; each carbon contributes a delocalised electron, allowing electrical conduction along layers, while weak forces between layers allow them to slide. Quartz (silicon dioxide) is a giant covalent network with strong bonds and a high melting point. Simple molecular substances have strong covalent bonds within molecules but weak intermolecular forces between molecules. Their low melting and boiling points arise because little energy is needed to overcome intermolecular forces, not to break covalent bonds; they generally do not conduct electricity. Metals have a lattice of positive ions and delocalised electrons. Mobile electrons carry charge, and layers of ions can slide while metallic attraction persists, making metals conductive, malleable and ductile. When explaining a property, name the structural particles, the force or mobile carrier, and link it explicitly to the observation.",
+      "formulas": [
+        {
+          "labelEn": "Graphite carbon coordination",
+          "labelZh": "Graphite carbon coordination",
+          "latex": "\\(\\text{Each C atom forms 3 covalent bonds; 1 electron per C is delocalised.}\\)"
+        },
+        {
+          "labelEn": "Ionic conduction condition",
+          "labelZh": "Ionic conduction condition",
+          "latex": "\\(\\text{mobile ions} \\Rightarrow \\text{electrical conduction}\\)"
+        }
+      ],
+      "examTipsEn": [
+        "For melting a simple molecular solid, say intermolecular forces are overcome; do not say covalent bonds are broken.",
+        "Ionic substances conduct only when molten or dissolved because their ions must be mobile.",
+        "Graphite conducts because it has delocalised electrons; diamond lacks mobile charged particles."
+      ],
+      "examTipsZh": [
+        "For melting a simple molecular solid, say intermolecular forces are overcome; do not say covalent bonds are broken.",
+        "Ionic substances conduct only when molten or dissolved because their ions must be mobile.",
+        "Graphite conducts because it has delocalised electrons; diamond lacks mobile charged particles."
+      ],
+      "questions": [
+        {
+          "qId": "chem-4-q1",
+          "difficulty": "Medium",
+          "questionEn": "Why does solid sodium chloride not conduct electricity, whereas molten sodium chloride does?",
+          "questionZh": "Why does solid sodium chloride not conduct electricity, whereas molten sodium chloride does?",
+          "options": [
+            "Solid sodium chloride has no ions.",
+            "Ions are fixed in the solid lattice but mobile in the molten liquid.",
+            "Electrons become delocalised only when sodium chloride melts.",
+            "Covalent bonds break to release protons."
+          ],
+          "correctIndex": 1,
+          "solutionEn": "In a solid ionic lattice, ions occupy fixed positions and cannot carry charge through the material. On melting, ions become mobile. The compound still contains ions; it does not acquire metallic electrons or release protons.",
+          "solutionZh": "In a solid ionic lattice, ions occupy fixed positions and cannot carry charge through the material. On melting, ions become mobile. The compound still contains ions; it does not acquire metallic electrons or release protons."
+        },
+        {
+          "qId": "chem-4-q2",
+          "difficulty": "Medium",
+          "questionEn": "Which feature explains why graphite conducts electricity?",
+          "questionZh": "Which feature explains why graphite conducts electricity?",
+          "options": [
+            "Each carbon atom forms four bonds and no electrons are mobile.",
+            "One electron per carbon atom is delocalised within the structure.",
+            "Graphite contains mobile positive carbon ions.",
+            "Weak forces between layers carry the current."
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Each carbon in graphite forms three covalent bonds, leaving one electron delocalised and able to carry charge. Graphite has neither positive carbon ions nor four bonds per carbon; weak interlayer forces explain softness, not conduction.",
+          "solutionZh": "Each carbon in graphite forms three covalent bonds, leaving one electron delocalised and able to carry charge. Graphite has neither positive carbon ions nor four bonds per carbon; weak interlayer forces explain softness, not conduction."
+        },
+        {
+          "qId": "chem-4-q3",
+          "difficulty": "Easy",
+          "questionEn": "Why does iodine, a simple molecular solid, have a relatively low melting point?",
+          "questionZh": "Why does iodine, a simple molecular solid, have a relatively low melting point?",
+          "options": [
+            "Its covalent bonds are weak.",
+            "Only weak intermolecular forces need to be overcome on melting.",
+            "Its molecules contain no covalent bonds.",
+            "It has mobile ions that escape on heating."
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Melting iodine requires overcoming weak forces between molecules, not breaking the strong covalent bonds within I₂ molecules. The other explanations misidentify the bonding or particles.",
+          "solutionZh": "Melting iodine requires overcoming weak forces between molecules, not breaking the strong covalent bonds within I₂ molecules. The other explanations misidentify the bonding or particles."
+        },
+        {
+          "qId": "chem-4-q4",
+          "difficulty": "Medium",
+          "questionEn": "What explains the brittleness of an ionic crystal when a layer is shifted?",
+          "questionZh": "What explains the brittleness of an ionic crystal when a layer is shifted?",
+          "options": [
+            "Delocalised electrons leave the crystal.",
+            "Like-charged ions become adjacent and repel.",
+            "Covalent molecules slide past one another.",
+            "The ions become neutral atoms."
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Shifting a layer can place ions of the same charge next to each other. Strong electrostatic repulsion causes the crystal to split. The other options do not describe the ionic lattice mechanism.",
+          "solutionZh": "Shifting a layer can place ions of the same charge next to each other. Strong electrostatic repulsion causes the crystal to split. The other options do not describe the ionic lattice mechanism."
+        },
+        {
+          "qId": "chem-4-q5",
+          "difficulty": "Easy",
+          "questionEn": "Which structure and property are correctly matched?",
+          "questionZh": "Which structure and property are correctly matched?",
+          "options": [
+            "Diamond — conducts electricity because it has delocalised electrons",
+            "Quartz — giant covalent structure with a high melting point",
+            "Copper — simple molecules with weak intermolecular forces",
+            "Graphite — giant ionic structure with mobile ions"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Quartz is a giant covalent network with many strong covalent bonds, giving it a high melting point. Diamond has no delocalised electrons, copper is metallic, and graphite is giant covalent, not ionic.",
+          "solutionZh": "Quartz is a giant covalent network with many strong covalent bonds, giving it a high melting point. Diamond has no delocalised electrons, copper is metallic, and graphite is giant covalent, not ionic."
+        }
+      ]
+    },
+    {
+      "topicId": "chem-5",
+      "titleEn": "Metals: Occurrence, Extraction and Reactivity",
+      "titleZh": "Metals: Occurrence, Extraction and Reactivity",
+      "notesEn": "Most metals occur as compounds in ores; very unreactive metals may occur native. The method of extraction depends on position in the reactivity series. Metals below carbon can often be extracted by heating their oxides with carbon or carbon monoxide, which removes oxygen; metals more reactive than carbon (such as aluminium) require electrolysis of molten compounds. A metal’s reaction with oxygen forms an oxide; with cold water, sufficiently reactive metals form a hydroxide and hydrogen, whereas some react with steam to form an oxide and hydrogen. Metals above hydrogen react with dilute hydrochloric or sulfuric acid to form a salt and hydrogen; those below hydrogen do not. In displacement, a more reactive metal loses electrons and displaces a less reactive metal from its aqueous salt. For example, Mg(s) + Cu²⁺(aq) → Mg²⁺(aq) + Cu(s). The ionic equation omits spectator ions and shows the species actually changing. A useful reactivity order is K, Na, Ca, Mg, Al, (C), Zn, Fe, (H), Cu, Ag, Au; brackets mark non-metals included as reference points. More reactive metals form positive ions more readily. When writing equations, balance atoms and charge, include state symbols where requested, and do not predict displacement by comparing formula masses. In acid reactions, the salt anion comes from the acid: hydrochloric acid gives chlorides and sulfuric acid gives sulfates. Aluminium may appear unreactive because of its protective oxide layer, despite its position in the series.",
+      "notesZh": "Most metals occur as compounds in ores; very unreactive metals may occur native. The method of extraction depends on position in the reactivity series. Metals below carbon can often be extracted by heating their oxides with carbon or carbon monoxide, which removes oxygen; metals more reactive than carbon (such as aluminium) require electrolysis of molten compounds. A metal’s reaction with oxygen forms an oxide; with cold water, sufficiently reactive metals form a hydroxide and hydrogen, whereas some react with steam to form an oxide and hydrogen. Metals above hydrogen react with dilute hydrochloric or sulfuric acid to form a salt and hydrogen; those below hydrogen do not. In displacement, a more reactive metal loses electrons and displaces a less reactive metal from its aqueous salt. For example, Mg(s) + Cu²⁺(aq) → Mg²⁺(aq) + Cu(s). The ionic equation omits spectator ions and shows the species actually changing. A useful reactivity order is K, Na, Ca, Mg, Al, (C), Zn, Fe, (H), Cu, Ag, Au; brackets mark non-metals included as reference points. More reactive metals form positive ions more readily. When writing equations, balance atoms and charge, include state symbols where requested, and do not predict displacement by comparing formula masses. In acid reactions, the salt anion comes from the acid: hydrochloric acid gives chlorides and sulfuric acid gives sulfates. Aluminium may appear unreactive because of its protective oxide layer, despite its position in the series.",
+      "formulas": [
+        {
+          "labelEn": "Magnesium displaces copper(II)",
+          "labelZh": "Magnesium displaces copper(II)",
+          "latex": "\\(\\text{Mg}(s)+\\text{Cu}^{2+}(aq)\\rightarrow\\text{Mg}^{2+}(aq)+\\text{Cu}(s)\\)"
+        },
+        {
+          "labelEn": "Metal and dilute acid",
+          "labelZh": "Metal and dilute acid",
+          "latex": "\\(\\text{metal} + 2\\text{H}^+(aq) \\rightarrow \\text{metal}^{2+}(aq) + \\text{H}_2(g)\\)"
+        }
+      ],
+      "examTipsEn": [
+        "Choose extraction method from reactivity relative to carbon; electrolysis is required for very reactive metals.",
+        "A displacement reaction occurs only if the added metal is more reactive than the metal ion in solution.",
+        "Balance ionic equations for both atoms and total charge; remove spectator ions."
+      ],
+      "examTipsZh": [
+        "Choose extraction method from reactivity relative to carbon; electrolysis is required for very reactive metals.",
+        "A displacement reaction occurs only if the added metal is more reactive than the metal ion in solution.",
+        "Balance ionic equations for both atoms and total charge; remove spectator ions."
+      ],
+      "questions": [
+        {
+          "qId": "chem-5-q1",
+          "difficulty": "Easy",
+          "questionEn": "Which extraction method is generally used to obtain aluminium from aluminium oxide?",
+          "questionZh": "Which extraction method is generally used to obtain aluminium from aluminium oxide?",
+          "options": [
+            "Reduction with carbon",
+            "Electrolysis of the molten compound",
+            "Displacement by copper",
+            "Heating in air"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Aluminium is more reactive than carbon, so carbon cannot reduce its oxide. Electrolysis of molten aluminium oxide (with suitable industrial conditions) is used. The other choices do not extract aluminium.",
+          "solutionZh": "Aluminium is more reactive than carbon, so carbon cannot reduce its oxide. Electrolysis of molten aluminium oxide (with suitable industrial conditions) is used. The other choices do not extract aluminium."
+        },
+        {
+          "qId": "chem-5-q2",
+          "difficulty": "Medium",
+          "questionEn": "What is observed when zinc is added to aqueous copper(II) sulfate?",
+          "questionZh": "What is observed when zinc is added to aqueous copper(II) sulfate?",
+          "options": [
+            "No change because zinc is less reactive than copper",
+            "Copper is deposited and zinc ions enter solution",
+            "Hydrogen is released and copper ions remain unchanged",
+            "Zinc is deposited on the copper(II) sulfate crystals"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Zinc is more reactive than copper and displaces Cu²⁺: Zn + Cu²⁺ → Zn²⁺ + Cu. Copper deposits, and the blue colour fades. Hydrogen is not the product of this displacement.",
+          "solutionZh": "Zinc is more reactive than copper and displaces Cu²⁺: Zn + Cu²⁺ → Zn²⁺ + Cu. Copper deposits, and the blue colour fades. Hydrogen is not the product of this displacement."
+        },
+        {
+          "qId": "chem-5-q3",
+          "difficulty": "Easy",
+          "questionEn": "Which products form when calcium reacts with cold water?",
+          "questionZh": "Which products form when calcium reacts with cold water?",
+          "options": [
+            "Calcium oxide and oxygen",
+            "Calcium hydroxide and hydrogen",
+            "Calcium chloride and hydrogen",
+            "Calcium hydride and oxygen"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Calcium reacts with water to form calcium hydroxide and hydrogen: Ca + 2H₂O → Ca(OH)₂ + H₂. The other products do not follow the metal–water reaction pattern.",
+          "solutionZh": "Calcium reacts with water to form calcium hydroxide and hydrogen: Ca + 2H₂O → Ca(OH)₂ + H₂. The other products do not follow the metal–water reaction pattern."
+        },
+        {
+          "qId": "chem-5-q4",
+          "difficulty": "Medium",
+          "questionEn": "Which metal does not normally produce hydrogen when placed in dilute hydrochloric acid?",
+          "questionZh": "Which metal does not normally produce hydrogen when placed in dilute hydrochloric acid?",
+          "options": [
+            "Magnesium",
+            "Zinc",
+            "Iron",
+            "Copper"
+          ],
+          "correctIndex": 3,
+          "solutionEn": "Copper is below hydrogen in the reactivity series and does not displace hydrogen from dilute hydrochloric acid. Magnesium, zinc and iron are above hydrogen and react to release H₂.",
+          "solutionZh": "Copper is below hydrogen in the reactivity series and does not displace hydrogen from dilute hydrochloric acid. Magnesium, zinc and iron are above hydrogen and react to release H₂."
+        },
+        {
+          "qId": "chem-5-q5",
+          "difficulty": "Medium",
+          "questionEn": "Which is the net ionic equation for iron reacting with copper(II) ions?",
+          "questionZh": "Which is the net ionic equation for iron reacting with copper(II) ions?",
+          "options": [
+            "Fe²⁺ + Cu → Fe + Cu²⁺",
+            "Fe + Cu²⁺ → Fe²⁺ + Cu",
+            "Fe + 2Cu²⁺ → Fe²⁺ + 2Cu⁺",
+            "Fe²⁺ + 2H⁺ → Fe + H₂"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Iron is more reactive than copper and is oxidised to Fe²⁺ while Cu²⁺ is reduced to copper. The equation conserves atoms and charge. The other equations reverse the process or represent unrelated chemistry.",
+          "solutionZh": "Iron is more reactive than copper and is oxidised to Fe²⁺ while Cu²⁺ is reduced to copper. The equation conserves atoms and charge. The other equations reverse the process or represent unrelated chemistry."
+        }
+      ]
+    },
+    {
+      "topicId": "chem-6",
+      "titleEn": "Metals: Reacting Masses and Corrosion",
+      "titleZh": "Metals: Reacting Masses and Corrosion",
+      "notesEn": "The mole is the amount of substance containing the Avogadro constant, 6.02 × 10²³ specified particles. Relative formula mass, Mr, has the same numerical value as molar mass in g mol⁻¹. Use n = m/M to convert mass m in grams and molar mass M to amount n in moles; use the balanced equation’s coefficients as mole ratios. For solutions, n = cV, with concentration c in mol dm⁻³ and volume V in dm³. Convert cm³ to dm³ by dividing by 1000. An empirical formula is the simplest whole-number ratio of atoms: convert each element’s mass or percentage to moles, divide by the smallest, then scale to whole numbers. A molecular formula is an integer multiple of the empirical formula; multiplier = molecular Mr / empirical formula mass. Percentage yield = actual yield / theoretical yield × 100%; losses can arise from incomplete reaction, side reactions or separation. Rust is hydrated iron(III) oxide, often represented as Fe₂O₃·xH₂O. Rusting requires both oxygen and water; salt or acid can accelerate it. Excluding either oxygen or water prevents rusting. Painting, oiling and plastic coating provide barriers; galvanising coats iron with zinc, which also offers sacrificial protection because zinc is more reactive and oxidises preferentially. A less reactive metal coating that is scratched may accelerate corrosion. Distinguish a protective barrier from sacrificial protection, and show units and sensible significant figures in calculations.",
+      "notesZh": "The mole is the amount of substance containing the Avogadro constant, 6.02 × 10²³ specified particles. Relative formula mass, Mr, has the same numerical value as molar mass in g mol⁻¹. Use n = m/M to convert mass m in grams and molar mass M to amount n in moles; use the balanced equation’s coefficients as mole ratios. For solutions, n = cV, with concentration c in mol dm⁻³ and volume V in dm³. Convert cm³ to dm³ by dividing by 1000. An empirical formula is the simplest whole-number ratio of atoms: convert each element’s mass or percentage to moles, divide by the smallest, then scale to whole numbers. A molecular formula is an integer multiple of the empirical formula; multiplier = molecular Mr / empirical formula mass. Percentage yield = actual yield / theoretical yield × 100%; losses can arise from incomplete reaction, side reactions or separation. Rust is hydrated iron(III) oxide, often represented as Fe₂O₃·xH₂O. Rusting requires both oxygen and water; salt or acid can accelerate it. Excluding either oxygen or water prevents rusting. Painting, oiling and plastic coating provide barriers; galvanising coats iron with zinc, which also offers sacrificial protection because zinc is more reactive and oxidises preferentially. A less reactive metal coating that is scratched may accelerate corrosion. Distinguish a protective barrier from sacrificial protection, and show units and sensible significant figures in calculations.",
+      "formulas": [
+        {
+          "labelEn": "Amount of substance",
+          "labelZh": "Amount of substance",
+          "latex": "\\(n=\\frac{m}{M}\\)"
+        },
+        {
+          "labelEn": "Percentage yield",
+          "labelZh": "Percentage yield",
+          "latex": "\\(\\%\\text{ yield}=\\frac{\\text{actual yield}}{\\text{theoretical yield}}\\times100\\%\\)"
+        },
+        {
+          "labelEn": "Moles in solution",
+          "labelZh": "Moles in solution",
+          "latex": "\\(n=cV\\quad(V\\text{ in dm}^3)\\)"
+        }
+      ],
+      "examTipsEn": [
+        "Use the balanced equation coefficients for mole ratios, not the subscripts in one reactant alone.",
+        "Convert cm³ to dm³ before using n=cV; 25.0 cm³ is 0.0250 dm³.",
+        "Rusting needs both oxygen and water; zinc can protect iron sacrificially even if the coating is scratched."
+      ],
+      "examTipsZh": [
+        "Use the balanced equation coefficients for mole ratios, not the subscripts in one reactant alone.",
+        "Convert cm³ to dm³ before using n=cV; 25.0 cm³ is 0.0250 dm³.",
+        "Rusting needs both oxygen and water; zinc can protect iron sacrificially even if the coating is scratched."
+      ],
+      "questions": [
+        {
+          "qId": "chem-6-q1",
+          "difficulty": "Easy",
+          "questionEn": "How many moles are present in 9.0 g of water? (Mr(H₂O)=18.0)",
+          "questionZh": "How many moles are present in 9.0 g of water? (Mr(H₂O)=18.0)",
+          "options": [
+            "0.25 mol",
+            "0.50 mol",
+            "2.0 mol",
+            "162 mol"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "n = m/M = 9.0/18.0 = 0.50 mol. The other values result from incorrect division, multiplication, or misplaced decimal points.",
+          "solutionZh": "n = m/M = 9.0/18.0 = 0.50 mol. The other values result from incorrect division, multiplication, or misplaced decimal points."
+        },
+        {
+          "qId": "chem-6-q2",
+          "difficulty": "Medium",
+          "questionEn": "A compound contains 40.0% carbon, 6.7% hydrogen and 53.3% oxygen by mass. What is its empirical formula? (Ar: C=12, H=1, O=16)",
+          "questionZh": "A compound contains 40.0% carbon, 6.7% hydrogen and 53.3% oxygen by mass. What is its empirical formula? (Ar: C=12, H=1, O=16)",
+          "options": [
+            "CHO",
+            "CH₂O",
+            "C₂H₄O",
+            "CH₄O"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Assume 100 g: C=40/12=3.33 mol, H=6.7/1=6.7 mol, O=53.3/16=3.33 mol. Divide by 3.33 for 1:2:1, giving CH₂O. C₂H₄O is not the simplest ratio.",
+          "solutionZh": "Assume 100 g: C=40/12=3.33 mol, H=6.7/1=6.7 mol, O=53.3/16=3.33 mol. Divide by 3.33 for 1:2:1, giving CH₂O. C₂H₄O is not the simplest ratio."
+        },
+        {
+          "qId": "chem-6-q3",
+          "difficulty": "Medium",
+          "questionEn": "A reaction has a theoretical product mass of 12.0 g and gives 9.0 g in practice. What is the percentage yield?",
+          "questionZh": "A reaction has a theoretical product mass of 12.0 g and gives 9.0 g in practice. What is the percentage yield?",
+          "options": [
+            "25%",
+            "50%",
+            "75%",
+            "133%"
+          ],
+          "correctIndex": 2,
+          "solutionEn": "Percentage yield = (9.0/12.0) × 100% = 75%. The yield cannot exceed 100% for these stated pure actual and theoretical masses; the other options miscalculate the ratio.",
+          "solutionZh": "Percentage yield = (9.0/12.0) × 100% = 75%. The yield cannot exceed 100% for these stated pure actual and theoretical masses; the other options miscalculate the ratio."
+        },
+        {
+          "qId": "chem-6-q4",
+          "difficulty": "Easy",
+          "questionEn": "Which conditions are both necessary for ordinary rusting of iron?",
+          "questionZh": "Which conditions are both necessary for ordinary rusting of iron?",
+          "options": [
+            "Carbon dioxide and light",
+            "Oxygen and water",
+            "Nitrogen and water",
+            "Oxygen and hydrogen"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Rusting requires oxygen and water. Carbon dioxide, light and nitrogen are not the pair of necessary conditions. Removing either oxygen or water prevents ordinary rusting.",
+          "solutionZh": "Rusting requires oxygen and water. Carbon dioxide, light and nitrogen are not the pair of necessary conditions. Removing either oxygen or water prevents ordinary rusting."
+        },
+        {
+          "qId": "chem-6-q5",
+          "difficulty": "Medium",
+          "questionEn": "Why can a zinc coating protect an iron object even after a small scratch exposes iron?",
+          "questionZh": "Why can a zinc coating protect an iron object even after a small scratch exposes iron?",
+          "options": [
+            "Zinc is less reactive and forms a waterproof seal only.",
+            "Zinc is more reactive and is oxidised preferentially.",
+            "Iron becomes a noble metal at the scratch.",
+            "Zinc converts rust back into iron by heating."
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Zinc is more reactive than iron, so it acts as a sacrificial metal and oxidises in preference to the exposed iron. This electrochemical protection persists near a scratch; it is not merely a barrier seal.",
+          "solutionZh": "Zinc is more reactive than iron, so it acts as a sacrificial metal and oxidises in preference to the exposed iron. This electrochemical protection persists near a scratch; it is not merely a barrier seal."
+        }
+      ]
+    },
+    {
+      "topicId": "chem-7",
+      "titleEn": "Acids and Alkalis: Properties, Strength and pH",
+      "titleZh": "Acids and Alkalis: Properties, Strength and pH",
+      "notesEn": "An acid produces hydrogen ions, H⁺(aq), only when dissolved in water; water enables ionisation and carries the ions. Dry hydrogen chloride gas does not turn dry blue litmus red because mobile H⁺(aq) ions are absent. Alkalis are soluble bases that produce hydroxide ions, OH⁻(aq), in water. Acids neutralise alkalis: H⁺(aq) + OH⁻(aq) → H₂O(l). Acids react with reactive metals to give a salt and hydrogen, and with carbonates to give a salt, water and carbon dioxide. Strength describes the extent of ionisation, not concentration. A strong acid ionises essentially completely in water; a weak acid ionises only partially. Likewise, strong and weak alkalis differ in extent of ionisation. Concentration is amount of solute per unit volume, commonly mol dm⁻³; a dilute strong acid may have fewer H⁺ ions per unit volume than a concentrated weak acid. At 25 °C, pH = −log₁₀[H⁺], with [H⁺] in mol dm⁻³; pH below 7 is acidic, 7 neutral, and above 7 alkaline. Each one-unit decrease in pH represents a tenfold increase in hydrogen-ion concentration. For example, [H⁺] = 1.0 × 10⁻³ mol dm⁻³ gives pH 3. For a strong monoprotic acid, [H⁺] is approximately its concentration; for a strong diprotic acid, it may be twice the acid concentration. Do not apply that assumption to a weak acid without equilibrium information.",
+      "notesZh": "An acid produces hydrogen ions, H⁺(aq), only when dissolved in water; water enables ionisation and carries the ions. Dry hydrogen chloride gas does not turn dry blue litmus red because mobile H⁺(aq) ions are absent. Alkalis are soluble bases that produce hydroxide ions, OH⁻(aq), in water. Acids neutralise alkalis: H⁺(aq) + OH⁻(aq) → H₂O(l). Acids react with reactive metals to give a salt and hydrogen, and with carbonates to give a salt, water and carbon dioxide. Strength describes the extent of ionisation, not concentration. A strong acid ionises essentially completely in water; a weak acid ionises only partially. Likewise, strong and weak alkalis differ in extent of ionisation. Concentration is amount of solute per unit volume, commonly mol dm⁻³; a dilute strong acid may have fewer H⁺ ions per unit volume than a concentrated weak acid. At 25 °C, pH = −log₁₀[H⁺], with [H⁺] in mol dm⁻³; pH below 7 is acidic, 7 neutral, and above 7 alkaline. Each one-unit decrease in pH represents a tenfold increase in hydrogen-ion concentration. For example, [H⁺] = 1.0 × 10⁻³ mol dm⁻³ gives pH 3. For a strong monoprotic acid, [H⁺] is approximately its concentration; for a strong diprotic acid, it may be twice the acid concentration. Do not apply that assumption to a weak acid without equilibrium information.",
+      "formulas": [
+        {
+          "labelEn": "pH definition",
+          "labelZh": "pH definition",
+          "latex": "\\(\\text{pH}=-\\log_{10}[\\text{H}^+]\\)"
+        },
+        {
+          "labelEn": "Neutralisation ionic equation",
+          "labelZh": "Neutralisation ionic equation",
+          "latex": "\\(\\text{H}^+(aq)+\\text{OH}^-(aq)\\rightarrow\\text{H}_2\\text{O}(l)\\)"
+        }
+      ],
+      "examTipsEn": [
+        "Strength is the degree of ionisation; concentration is the amount of solute per unit volume.",
+        "A dry acid does not show acidic behaviour without water to form mobile hydrogen ions.",
+        "A one-unit fall in pH means a tenfold rise in hydrogen-ion concentration."
+      ],
+      "examTipsZh": [
+        "Strength is the degree of ionisation; concentration is the amount of solute per unit volume.",
+        "A dry acid does not show acidic behaviour without water to form mobile hydrogen ions.",
+        "A one-unit fall in pH means a tenfold rise in hydrogen-ion concentration."
+      ],
+      "questions": [
+        {
+          "qId": "chem-7-q1",
+          "difficulty": "Easy",
+          "questionEn": "Why does dry hydrogen chloride gas not turn dry blue litmus paper red?",
+          "questionZh": "Why does dry hydrogen chloride gas not turn dry blue litmus paper red?",
+          "options": [
+            "It contains no chlorine atoms.",
+            "It has not ionised in water to produce H⁺(aq) ions.",
+            "It is an alkali when dry.",
+            "Litmus detects only oxygen gas."
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Acidic behaviour requires hydrogen ions in aqueous solution. Without water, HCl gas has not formed mobile H⁺(aq) ions. The other statements are chemically incorrect.",
+          "solutionZh": "Acidic behaviour requires hydrogen ions in aqueous solution. Without water, HCl gas has not formed mobile H⁺(aq) ions. The other statements are chemically incorrect."
+        },
+        {
+          "qId": "chem-7-q2",
+          "difficulty": "Medium",
+          "questionEn": "A solution has [H⁺] = 1.0 × 10⁻⁴ mol dm⁻³. What is its pH?",
+          "questionZh": "A solution has [H⁺] = 1.0 × 10⁻⁴ mol dm⁻³. What is its pH?",
+          "options": [
+            "2",
+            "3",
+            "4",
+            "10"
+          ],
+          "correctIndex": 2,
+          "solutionEn": "pH = −log₁₀(1.0 × 10⁻⁴) = 4. The exponent gives the pH for this power-of-ten concentration; pH 10 would be alkaline and the other values do not match.",
+          "solutionZh": "pH = −log₁₀(1.0 × 10⁻⁴) = 4. The exponent gives the pH for this power-of-ten concentration; pH 10 would be alkaline and the other values do not match."
+        },
+        {
+          "qId": "chem-7-q3",
+          "difficulty": "Medium",
+          "questionEn": "Which statement correctly compares a strong acid and a weak acid of the same concentration?",
+          "questionZh": "Which statement correctly compares a strong acid and a weak acid of the same concentration?",
+          "options": [
+            "The strong acid ionises to a greater extent in water.",
+            "The weak acid always has a lower pH.",
+            "The strong acid must be more concentrated.",
+            "Strength and concentration mean the same thing."
+          ],
+          "correctIndex": 0,
+          "solutionEn": "A strong acid ionises essentially completely, whereas a weak acid ionises partially. At equal concentration the strong acid normally has higher [H⁺] and lower pH. Strength is not concentration.",
+          "solutionZh": "A strong acid ionises essentially completely, whereas a weak acid ionises partially. At equal concentration the strong acid normally has higher [H⁺] and lower pH. Strength is not concentration."
+        },
+        {
+          "qId": "chem-7-q4",
+          "difficulty": "Easy",
+          "questionEn": "Which species is produced by an alkali in aqueous solution and is responsible for its alkaline properties?",
+          "questionZh": "Which species is produced by an alkali in aqueous solution and is responsible for its alkaline properties?",
+          "options": [
+            "H⁺(aq)",
+            "OH⁻(aq)",
+            "Cl⁻(aq)",
+            "O²⁻(s)"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Alkalis produce hydroxide ions, OH⁻(aq), in water. Hydrogen ions are characteristic of acids; chloride is a spectator ion in some solutions, and solid oxide ions are not the defining aqueous species.",
+          "solutionZh": "Alkalis produce hydroxide ions, OH⁻(aq), in water. Hydrogen ions are characteristic of acids; chloride is a spectator ion in some solutions, and solid oxide ions are not the defining aqueous species."
+        },
+        {
+          "qId": "chem-7-q5",
+          "difficulty": "Medium",
+          "questionEn": "At 25 °C, how does [H⁺] in a solution of pH 2 compare with that in a solution of pH 5?",
+          "questionZh": "At 25 °C, how does [H⁺] in a solution of pH 2 compare with that in a solution of pH 5?",
+          "options": [
+            "It is 3 times greater.",
+            "It is 100 times greater.",
+            "It is 1,000 times greater.",
+            "It is 1,000 times smaller."
+          ],
+          "correctIndex": 2,
+          "solutionEn": "A three-unit pH difference corresponds to 10³ = 1,000 difference in [H⁺]. The pH 2 solution has the greater concentration. The other options misapply the logarithmic scale.",
+          "solutionZh": "A three-unit pH difference corresponds to 10³ = 1,000 difference in [H⁺]. The pH 2 solution has the greater concentration. The other options misapply the logarithmic scale."
+        }
+      ]
+    },
+    {
+      "topicId": "chem-8",
+      "titleEn": "Acids and Alkalis: Salts and Volumetric Analysis",
+      "titleZh": "Acids and Alkalis: Salts and Volumetric Analysis",
+      "notesEn": "A soluble salt can be prepared by reacting a suitable acid with excess insoluble metal, metal oxide, hydroxide or carbonate, then filtering off excess solid, evaporating some water and crystallising the salt. Excess insoluble reactant ensures complete neutralisation without contaminating the solution with dissolved excess. A soluble salt from an acid and an alkali is prepared by titration because both reactants are soluble; use indicator to find the exact volumes, repeat without indicator, then evaporate and crystallise. An insoluble salt is made by precipitation: mix solutions providing its two ions, filter, wash the precipitate with distilled water and dry it. A standard solution has accurately known concentration. Rinse a burette with the solution it will deliver and a pipette with the solution it will transfer; rinse a conical flask with distilled water, not reactant, because residual water only dilutes the mixture without changing moles. Read burette levels at eye level and record initial and final readings. Methyl orange is red in acid and yellow in alkali; phenolphthalein is colourless in acid and pink in alkali. Choose an indicator whose transition range lies within the steep pH change at the equivalence point. In titration calculations, convert cm³ to dm³ and use the balanced equation mole ratio. For dilution, solute moles are conserved: c₁V₁ = c₂V₂, with consistent volume units. Concordant titres should agree closely; do not include a rough titre in the mean.",
+      "notesZh": "A soluble salt can be prepared by reacting a suitable acid with excess insoluble metal, metal oxide, hydroxide or carbonate, then filtering off excess solid, evaporating some water and crystallising the salt. Excess insoluble reactant ensures complete neutralisation without contaminating the solution with dissolved excess. A soluble salt from an acid and an alkali is prepared by titration because both reactants are soluble; use indicator to find the exact volumes, repeat without indicator, then evaporate and crystallise. An insoluble salt is made by precipitation: mix solutions providing its two ions, filter, wash the precipitate with distilled water and dry it. A standard solution has accurately known concentration. Rinse a burette with the solution it will deliver and a pipette with the solution it will transfer; rinse a conical flask with distilled water, not reactant, because residual water only dilutes the mixture without changing moles. Read burette levels at eye level and record initial and final readings. Methyl orange is red in acid and yellow in alkali; phenolphthalein is colourless in acid and pink in alkali. Choose an indicator whose transition range lies within the steep pH change at the equivalence point. In titration calculations, convert cm³ to dm³ and use the balanced equation mole ratio. For dilution, solute moles are conserved: c₁V₁ = c₂V₂, with consistent volume units. Concordant titres should agree closely; do not include a rough titre in the mean.",
+      "formulas": [
+        {
+          "labelEn": "Dilution equation",
+          "labelZh": "Dilution equation",
+          "latex": "\\(c_1V_1=c_2V_2\\)"
+        },
+        {
+          "labelEn": "Amount in solution",
+          "labelZh": "Amount in solution",
+          "latex": "\\(n=cV\\quad(V\\text{ in dm}^3)\\)"
+        }
+      ],
+      "examTipsEn": [
+        "Rinse the burette and pipette with their solutions; rinse the conical flask with distilled water.",
+        "For insoluble salts use precipitation; for a soluble salt from alkali and acid use titration.",
+        "Use the balanced equation ratio and convert cm³ to dm³ before calculating moles."
+      ],
+      "examTipsZh": [
+        "Rinse the burette and pipette with their solutions; rinse the conical flask with distilled water.",
+        "For insoluble salts use precipitation; for a soluble salt from alkali and acid use titration.",
+        "Use the balanced equation ratio and convert cm³ to dm³ before calculating moles."
+      ],
+      "questions": [
+        {
+          "qId": "chem-8-q1",
+          "difficulty": "Medium",
+          "questionEn": "Which method is most suitable for preparing pure, dry copper(II) sulfate crystals from dilute sulfuric acid?",
+          "questionZh": "Which method is most suitable for preparing pure, dry copper(II) sulfate crystals from dilute sulfuric acid?",
+          "options": [
+            "Add excess copper(II) oxide, filter, evaporate and crystallise.",
+            "Titrate sulfuric acid with copper metal using a burette, then filter.",
+            "Mix sodium sulfate and copper metal solutions, then distil.",
+            "Electrolyse sulfuric acid until crystals form."
+          ],
+          "correctIndex": 0,
+          "solutionEn": "Copper(II) oxide is an insoluble base: add it in excess to ensure neutralisation, filter off unreacted solid, then concentrate and crystallise the soluble salt. The alternatives do not give the standard preparation.",
+          "solutionZh": "Copper(II) oxide is an insoluble base: add it in excess to ensure neutralisation, filter off unreacted solid, then concentrate and crystallise the soluble salt. The alternatives do not give the standard preparation."
+        },
+        {
+          "qId": "chem-8-q2",
+          "difficulty": "Medium",
+          "questionEn": "Two aqueous solutions are mixed and an insoluble salt forms. Which sequence isolates the salt?",
+          "questionZh": "Two aqueous solutions are mixed and an insoluble salt forms. Which sequence isolates the salt?",
+          "options": [
+            "Evaporate to dryness, then decant.",
+            "Filter, wash the residue with distilled water, then dry it.",
+            "Use a burette to distil the precipitate.",
+            "Add excess acid until the precipitate dissolves."
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Precipitation produces a solid suspended in solution. Filtration collects it; washing removes soluble impurities, and drying gives the product. The other procedures do not properly isolate and purify an insoluble salt.",
+          "solutionZh": "Precipitation produces a solid suspended in solution. Filtration collects it; washing removes soluble impurities, and drying gives the product. The other procedures do not properly isolate and purify an insoluble salt."
+        },
+        {
+          "qId": "chem-8-q3",
+          "difficulty": "Easy",
+          "questionEn": "Before filling a burette for an acid titration, how should it be rinsed?",
+          "questionZh": "Before filling a burette for an acid titration, how should it be rinsed?",
+          "options": [
+            "With distilled water only",
+            "With the acid solution to be delivered",
+            "With the alkali in the conical flask",
+            "With the indicator"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Rinsing with the acid solution prevents residual water from diluting the titrant and changing its concentration. Distilled water alone leaves a dilution risk; the other liquids contaminate the burette.",
+          "solutionZh": "Rinsing with the acid solution prevents residual water from diluting the titrant and changing its concentration. Distilled water alone leaves a dilution risk; the other liquids contaminate the burette."
+        },
+        {
+          "qId": "chem-8-q4",
+          "difficulty": "Medium",
+          "questionEn": "What colour is phenolphthalein in an acidic solution?",
+          "questionZh": "What colour is phenolphthalein in an acidic solution?",
+          "options": [
+            "Pink",
+            "Colourless",
+            "Yellow",
+            "Blue"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Phenolphthalein is colourless in acidic solution and pink in alkaline solution. Yellow is associated with methyl orange in alkali; blue is not its standard colour.",
+          "solutionZh": "Phenolphthalein is colourless in acidic solution and pink in alkaline solution. Yellow is associated with methyl orange in alkali; blue is not its standard colour."
+        },
+        {
+          "qId": "chem-8-q5",
+          "difficulty": "Hard",
+          "questionEn": "25.0 cm³ of 0.100 mol dm⁻³ sulfuric acid exactly neutralises 20.0 cm³ of sodium hydroxide. What is the sodium hydroxide concentration? (H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O)",
+          "questionZh": "25.0 cm³ of 0.100 mol dm⁻³ sulfuric acid exactly neutralises 20.0 cm³ of sodium hydroxide. What is the sodium hydroxide concentration? (H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O)",
+          "options": [
+            "0.0625 mol dm⁻³",
+            "0.125 mol dm⁻³",
+            "0.250 mol dm⁻³",
+            "0.500 mol dm⁻³"
+          ],
+          "correctIndex": 2,
+          "solutionEn": "Moles H₂SO₄ = 0.100 × 0.0250 = 0.00250 mol. The 1:2 ratio gives 0.00500 mol NaOH in 0.0200 dm³, so c = 0.00500/0.0200 = 0.250 mol dm⁻³. The distractors omit or misapply the coefficient and volume.",
+          "solutionZh": "Moles H₂SO₄ = 0.100 × 0.0250 = 0.00250 mol. The 1:2 ratio gives 0.00500 mol NaOH in 0.0200 dm³, so c = 0.00500/0.0200 = 0.250 mol dm⁻³. The distractors omit or misapply the coefficient and volume."
+        }
+      ]
+    }
+  ]
+}
