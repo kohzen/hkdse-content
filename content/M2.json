@@ -1987,9 +1987,9 @@
             "(a+b)/2",
             "2b−a"
           ],
-          "correctIndex": 1,
-          "solutionEn": "For AP:PB=2:1, the position vector is (1a+2b)/(2+1)=(2a+b)/3.",
-          "solutionZh": "AP:PB=2:1，故位置向量為 (1a+2b)/(2+1)=(a+2b)/3."
+          "correctIndex": 0,
+          "solutionEn": "For AP:PB=2:1, P lies two-thirds of the way from A to B. Hence OP = (PB·OA + AP·OB)/(AP+PB) = (a + 2b)/3.",
+          "solutionZh": "AP:PB=2:1，故 P 的位置向量為 (PB·OA + AP·OB)/(AP+PB) = (a + 2b)/3。"
         },
         {
           "qId": "m2-12-q8",
