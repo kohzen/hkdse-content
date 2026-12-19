@@ -298,13 +298,13 @@
           "questionZh": "求 (1-2x)^5(1+x)^4 中 x^3 的係數。",
           "options": [
             "-92",
-            "92",
+            "24",
             "-68",
             "68"
           ],
-          "correctIndex": 0,
-          "solutionEn": "Add contributions with powers 0+3, 1+2, 2+1, and 3+0: 1×4 + (-10)×6 + 40×4 + (-80)×1 = -92.",
-          "solutionZh": "相加次方為 0+3、1+2、2+1 及 3+0 的貢獻：1×4 + (-10)×6 + 40×4 + (-80)×1 = -92。"
+          "correctIndex": 1,
+          "solutionEn": "For x^3, add the contributions 1·4 + (−10)·6 + 40·4 + (−80)·1 = 4 − 60 + 160 − 80 = 24.",
+          "solutionZh": "x^3 的係數為 1·4 + (−10)·6 + 40·4 + (−80)·1 = 4 − 60 + 160 − 80 = 24。"
         },
         {
           "qId": "m2-2-q7",
@@ -788,7 +788,7 @@
             "1+e^(π/3)",
             "−2+2e^(π/3)"
           ],
-          "correctIndex": 1,
+          "correctIndex": 0,
           "solutionEn": "y'=2cos(2x)+e^x. At x=π/3, this is 2cos(2π/3)+e^(π/3)=−1+e^(π/3).",
           "solutionZh": "y'=2cos(2x)+e^x。代入 x=π/3，得 2cos(2π/3)+e^(π/3)=−1+e^(π/3)。"
         },
