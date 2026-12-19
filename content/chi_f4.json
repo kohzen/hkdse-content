@@ -1,0 +1,767 @@
+{
+  "subjectId": "chi",
+  "subjectNameEn": "Chinese Language (Form 4)",
+  "subjectNameZh": "中國語文（中四）",
+  "topics": [
+    {
+      "topicId": "chi-1",
+      "titleEn": "Reading for main idea and evidence",
+      "titleZh": "閱讀主旨與論據提取",
+      "notesEn": "Mastering the ability to extract the main idea and locate supporting evidence is fundamental to excelling in Paper One reading comprehension tasks. In Form Four, students transition from simple comprehension to critical textual analysis. To identify the main idea efficiently, you must examine structural signposts, repeated vocabulary, thematic topic sentences in paragraphs, and concluding assertions made by the author. Evidence supporting these claims typically manifests as factual data, authoritative quotations, historical examples, or logical reasoning. When evaluating textual evidence, always assess its relevance, authority, and sufficiency in supporting the central thesis. Furthermore, understanding text structures such as chronological, comparative, problem-solution, or hierarchical frameworks assists in predicting where key arguments reside. Practice skimming for overall architecture before scanning for specific details. Avoid relying on personal intuition; instead, anchor every inference strictly in the provided text. Pay close attention to paragraph transitions and transitional conjunctions that signal shifts in perspective, concession, or climax. Developing this rigorous approach ensures you can accurately summarize overarching themes and isolate precise textual proofs under examination conditions. Remember that strong readers synthesize surface details into cohesive conceptual understandings while maintaining strict fidelity to the author's original intent without inserting external biases or unverified assumptions.",
+      "notesZh": "掌握提取主旨與定位支援論據的能力，是應對卷一閱讀理解的核心基礎。在中四階段，學生的學習重點由簡單理解過渡至批判性文本分析。要有效識別主旨，必須檢視結構路標、重複出現的詞彙、段落中的主題句以及作者作出的結語。支持這些主張的論據通常表現為事實數據、權威引文、歷史實例或邏輯推理。在評估文本論據時，務必審視其與核心論點的相關性、權威性及充分性。此外，理解時間順序、比較、問題解決或階層架構等文本結構，有助於預測關鍵論點的位置。練習在精確掃描細節之前先進行全篇瀏覽。切勿依賴個人直覺；相反，必須將每項推論嚴格錨定於提供的文本中。密切關注標誌著視角轉變、讓步或高潮的段落過渡與連詞。培養這種嚴謹的方法，能確保你在考試條件下準確總結總體主題並隔離出精確的文本佐證。記住，優秀的讀者會將表面細節綜合為具凝聚力的概念理解，同時嚴格忠於作者的原意，不加入外部偏見或未經證實的假設。",
+      "formulas": [],
+      "examTipsEn": [
+        "Always read the title and introductory notes before diving into the main passage.",
+        "Underline topic sentences at the beginning or end of paragraphs to quickly find main ideas.",
+        "Ensure quoted evidence directly matches the specific claim rather than just being loosely related."
+      ],
+      "examTipsZh": [
+        "在閱讀正文前，務必先閱讀文章標題與導言或引言。",
+        "在段落開頭或結尾的主題句下方劃線，以便快速找出主旨。",
+        "確保引用的論據直接切合特定主張，而非僅僅與之相關。"
+      ],
+      "questions": [
+        {
+          "qId": "chi-1-q1",
+          "difficulty": "Easy",
+          "questionEn": "Which of the following is typically the most reliable indicator of a paragraph's main idea in an expository text?",
+          "questionZh": "在說明文中，以下哪一項通常是識別段落主旨最可靠的指標？",
+          "options": [
+            "The longest sentence in the middle of the paragraph",
+            "The topic sentence usually located at the beginning or end",
+            "An anecdote mentioned purely for entertainment value",
+            "A footnote added by an external editor"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Topic sentences located at the beginning or end of paragraphs generally state the central point clearly in expository writing.",
+          "solutionZh": "說明文段落開頭或結尾的主題句通常能清晰陳述核心觀點。"
+        },
+        {
+          "qId": "chi-1-q2",
+          "difficulty": "Medium",
+          "questionEn": "When an author supports a claim about urban congestion using traffic sensor statistics, this evidence is classified as:",
+          "questionZh": "當作者利用交通感應器統計數據來支持關於城市擁堵的主張時，此類論據被歸類為：",
+          "options": [
+            "Anecdotal evidence",
+            "Factual and empirical evidence",
+            "Hypothetical speculation",
+            "Emotional appeal"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Traffic sensor statistics represent measurable, objective data, making them factual and empirical evidence.",
+          "solutionZh": "交通感應器統計數據代表可量度、客觀的數據，屬於事實與經驗論據。"
+        },
+        {
+          "qId": "chi-1-q3",
+          "difficulty": "Hard",
+          "questionEn": "A student summarizes a text by substituting the author's nuanced argument with a sweeping generalization. What is the primary flaw in this summary?",
+          "questionZh": "學生在總結文本時，以一概而論的說法取代了作者細緻的論點。此總結的主要缺陷是什麼？",
+          "options": [
+            "It lacks any grammatical structure",
+            "It distorts the author's original intent by oversimplifying",
+            "It includes too many direct quotations from the text",
+            "It fails to use any transitional conjunctions"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Oversimplifying a nuanced argument results in a distortion of the author's original, balanced stance.",
+          "solutionZh": "將細緻的論點過度簡化會扭曲作者原本平衡的立場。"
+        },
+        {
+          "qId": "chi-1-q4",
+          "difficulty": "Easy",
+          "questionEn": "What is the primary purpose of scanning a text before answering comprehension questions?",
+          "questionZh": "在回答理解問題之前，快速瀏覽文本的主要目的是什麼？",
+          "options": [
+            "To memorize every single character in the passage",
+            "To locate specific keywords and map out text structure quickly",
+            "To rewrite the entire text in modern colloquial language",
+            "To check for printing errors made by the publisher"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Scanning allows students to locate keywords and understand overall structure without reading every word meticulously.",
+          "solutionZh": "快速瀏覽能讓學生定位關鍵詞並理解整體結構，而無需逐字細讀。"
+        },
+        {
+          "qId": "chi-1-q5",
+          "difficulty": "Medium",
+          "questionEn": "If a passage contrasts traditional craftsmanship with industrial mass production, the text structure is best described as:",
+          "questionZh": "若某篇散文將傳統工藝與工業大量生產進行對比，該文本結構最適合被描述為：",
+          "options": [
+            "Chronological sequence",
+            "Cause and effect framework",
+            "Comparative and contrastive structure",
+            "Problem and solution model"
+          ],
+          "correctIndex": 2,
+          "solutionEn": "Contrasting two distinct entities directly exemplifies a comparative and contrastive structure.",
+          "solutionZh": "直接對比兩個不同的實體，正是比較與對比結構的體現。"
+        }
+      ]
+    },
+    {
+      "topicId": "chi-2",
+      "titleEn": "Inference, tone and viewpoint",
+      "titleZh": "推論、語氣與觀點",
+      "notesEn": "Evaluating inference, tone, and authorial viewpoint demands deep engagement with subtext and linguistic nuances in literary and discursive texts. Authors rarely state their emotions or attitudes directly; instead, they embed clues through word choice, rhetorical questions, and stylistic flourishes. Tone can range from objective and analytical to sarcastic, melancholic, passionate, or critical. To determine tone accurately, examine adjectives and adverbs that carry strong emotional valence. Viewpoint refers to the author's ideological stance, personal philosophy, or cultural perspective regarding the subject matter. Inferences require readers to bridge explicit statements with unstated contextual implications using logical deduction. When tackling questions about tone or viewpoint, beware of projecting your personal feelings onto the text. Look closely at modal verbs and qualifying adverbs which indicate certainty or doubt. Form Four students should practice distinguishing between an author's neutral reporting of facts and their persuasive advocacy for a cause. Appreciating subtext enables you to decode irony, satire, and understated elegance in classical and modern prose. Always verify your inferences by pointing to specific lexical choices that substantiate your reading. Master this skill to excel in questions asking why a particular term was chosen or how the writer's attitude shifts across different sections of the essay.",
+      "notesZh": "評估文學與議論文本中的推論、語氣與作者觀點，需要深入理解潛台詞與語言細微差別。作者極少直接陳述其情感或態度；相反，他們會透過詞彙選擇、反問句及文體修辭埋下線索。語氣可由客觀分析到諷刺、憂鬱、熱情或批判不等。要準確判斷語氣，須檢視帶有強烈情感色彩的形容詞與副詞。觀點則指作者對題材的意識形態立場、個人哲學或文化視角。推論要求讀者利用邏輯演繹，將明確的陳述與未明言的背景含意聯繫起來。在處理關於語氣或觀點的問題時，切忌將個人情感投射到文本上。密切注意表示確定或懷疑的情態動詞與修飾副詞。中四學生應練習區分作者對事實的中立報導與其對某項事業的說服性倡導。欣賞潛台詞有助於解讀古今散文中的反諷、諷刺與含蓄優雅。始終透過指出支持你解讀的特定詞彙選擇來驗證你的推論。掌握此技能有助於在解答「為何選擇某特定詞彙」或「作者態度如何在文章不同部分轉變」等問題時取得優異成績。",
+      "formulas": [],
+      "examTipsEn": [
+        "Look at modal verbs like 'should', 'must', or 'might' to gauge the author's degree of certainty.",
+        "Distinguish between the narrator's voice and the author's actual viewpoint in fictional or autobiographical pieces.",
+        "Check for ironic undertones if the literal meaning contradicts common sense or the surrounding context."
+      ],
+      "examTipsZh": [
+        "觀察「應該」、「必須」或「可能」等情態動詞，以衡量作者的確定程度。",
+        "在虛構或自傳作品中，區分敘事者的聲音與作者的實際觀點。",
+        "若字面意思與常識或周圍語境相矛盾，須檢查是否有反諷的潛台詞。"
+      ],
+      "questions": [
+        {
+          "qId": "chi-2-q1",
+          "difficulty": "Easy",
+          "questionEn": "When an author uses sarcastic diction while describing a wasteful practice, the tone is best described as:",
+          "questionZh": "當作者在描述一種浪費行為時使用諷刺性措辭，其語氣最適合被描述為：",
+          "options": [
+            "Warm and encouraging",
+            "Critically ironic",
+            "Purely objective and scientific",
+            "Indifferent and apathetic"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Sarcastic diction directed at wastefulness conveys disapproval, making the tone critically ironic.",
+          "solutionZh": "針對浪費行為的諷刺性措辭傳達了不滿，使語氣呈現出批判性的諷刺。"
+        },
+        {
+          "qId": "chi-2-q2",
+          "difficulty": "Medium",
+          "questionEn": "An author writes: 'Perhaps one could argue that ignoring the problem is a viable strategy, though disaster surely awaits.' What does the word 'surely' reveal?",
+          "questionZh": "作者寫道：「或許有人會爭辯說，忽視問題是個可行的策略，儘管災難必定隨之而來。」「必定」一詞揭示了什麼？",
+          "options": [
+            "Absolute uncertainty about the future",
+            "Firm conviction that inaction leads to ruin",
+            "A humorous and lighthearted attitude",
+            "Complete agreement with the opposing side"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "The adverb 'surely' indicates strong confidence and firm conviction regarding the negative consequence.",
+          "solutionZh": "副詞「必定」顯示出對不良後果的強烈信心與堅定確信。"
+        },
+        {
+          "qId": "chi-2-q3",
+          "difficulty": "Hard",
+          "questionEn": "In reading a historical essay, how can a student differentiate between the author's viewpoint and a quoted historian's opinion?",
+          "questionZh": "在閱讀歷史論文時，學生如何區分作者的觀點與所引用的歷史學家的意見？",
+          "options": [
+            "Quoted opinions are always correct, whereas author views are biased",
+            "By analyzing framing verbs and whether the author endorses, qualifies, or refutes the quotation",
+            "Author viewpoints never appear in essays containing citations",
+            "There is no difference; all text in an essay represents a single homogeneous voice"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Authors frame citations with verbs like 'claims' or 'argues' and subsequently endorse, qualify, or refute them.",
+          "solutionZh": "作者會用「聲稱」或「爭辯」等動詞來框定引文，隨後對其進行背書、保留或反駁。"
+        },
+        {
+          "qId": "chi-2-q4",
+          "difficulty": "Easy",
+          "questionEn": "What does an author's frequent use of rhetorical questions usually signal to the reader?",
+          "questionZh": "作者頻繁使用反問句通常向讀者發出什麼信號？",
+          "options": [
+            "A desire to test the reader's vocabulary knowledge",
+            "An intention to engage the reader and provoke deep reflection",
+            "Confusion and a lack of clear ideas",
+            "An abrupt end to the essay"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Rhetorical questions are stylistic devices used to engage readers and stimulate active reflection on a topic.",
+          "solutionZh": "反問句是用於吸引讀者並激發對某個主題進行積極反思的修辭手法。"
+        },
+        {
+          "qId": "chi-2-q5",
+          "difficulty": "Medium",
+          "questionEn": "If a travel essayist describes a bustling metropolis using bleak, suffocating imagery, what is the implied attitude toward urban expansion?",
+          "questionZh": "若一位遊記作家以荒涼、令人窒息的意象來描述繁華的大都會，其對城市擴張的隱含態度是什麼？",
+          "options": [
+            "Unbounded admiration",
+            "Anxious skepticism and alienation",
+            "Indifference toward environmental issues",
+            "Excitement about commercial prosperity"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Bleak and suffocating imagery implies a sense of alienation and anxious skepticism regarding unchecked urban expansion.",
+          "solutionZh": "荒涼且令人窒息的意象暗示了對無節制城市擴張的疏離感與焦慮懷疑。"
+        }
+      ]
+    },
+    {
+      "topicId": "chi-3",
+      "titleEn": "Classical Chinese vocabulary and sentence meaning",
+      "titleZh": "文言詞彙與句式意涵",
+      "notesEn": "Navigating Classical Chinese requires systematic mastery of common polysemous characters, grammatical particles, syntactic structures, and cultural allusions. Unlike Modern Chinese, Classical Chinese relies heavily on monosyllabic words, making contextual inference essential when deciphering shifting definitions. Key syntactic patterns include subject-predicate inversions, attributive placements, and passive constructions signaled by specific grammatical markers. Furthermore, mastering common particles that indicate mood, tense, or structural pauses enhances your ability to translate passages accurately. When analyzing sentence meaning, avoid literal word-for-word translation when an idiomatic rendering is required by the context. Pay special attention to common rhetorical devices in classical texts, such as parallel structures and metaphorical extensions. Form Four learners should maintain a dedicated vocabulary log documenting recurring classical terms across various historical essays and narratives. Practice translating short classical passages into fluent Modern Chinese while ensuring all archaic nuances are preserved. Understanding historical contexts and philosophical traditions, such as Confucianism or Daoism, also clarifies obscure references. By mastering these foundational elements, you will confidently decode unseen classical texts, tackle demanding translation tasks, and appreciate the concise elegance characteristic of classical literature. Translate by combining context and grammar: locate the subject and predicate, interpret function words, and test a plausible modern paraphrase against neighbouring sentences. Many classical words have several senses, so avoid choosing a dictionary meaning without checking usage. Preserve logical relations such as cause, contrast, condition and sequence when explaining a sentence.",
+      "notesZh": "掌握文言文需要系統性地精通常見的多義字、虛詞、句法結構及文化典故。與現代漢語不同，文言文高度依賴單音節詞，因此在解讀不斷變化的定義時，語境推論至關重要。主要的句法模式包括主謂倒裝、定語後置以及由特定文法標記指示的被動結構。此外，掌握表示語氣、時態或結構停頓的常見虛詞，能提升你準確翻譯篇章的能力。在分析句意時，當語境需要成語化表達時，應避免字面上的逐字直譯。特別注意古典文本中常見的修辭手法，如對偶與隱喻延伸。中四學生應備有一本專門的詞彙記錄本，記錄跨越不同歷史散文與敘事文本中反覆出現的文言詞彙。練習將短篇文言文翻譯成流暢的現代漢語，同時確保保留所有古雅的細微差別。理解歷史背景與儒家或道家等哲學傳統，也能釐清晦澀的典故。透過掌握這些基礎元素，你將能自信地解讀不見經傳的文言文文本，應對艱難的翻譯任務，並欣賞古典文學特有的簡練優雅。 翻譯時要結合語境與語法：辨認主語和謂語，理解虛詞作用，再用鄰近句子檢驗現代語譯是否合理。古漢語不少詞語有多種意思，不應未看用法便照搬字典釋義。解釋句意時，須保留因果、轉折、條件和先後等邏輯關係。",
+      "formulas": [],
+      "examTipsEn": [
+        "Memorize common classical particles such as 之、其、而、於 and understand their diverse grammatical functions.",
+        "Check for homophones or ancient variants when a character makes no sense in its immediate literal context.",
+        "Translate sentence clauses into balanced modern phrases to maintain the rhythm and parallel structure."
+      ],
+      "examTipsZh": [
+        "背誦如「之」、「其」、「而」、「於」等常見文言虛詞，並理解其多元的文法功能。",
+        "當某個字在其直接的字面語境中完全說不通時，應檢查是否有通假字或古字。",
+        "將句子子句翻譯成平衡的現代短語，以保持韻律與對偶結構。"
+      ],
+      "questions": [
+        {
+          "qId": "chi-3-q1",
+          "difficulty": "Easy",
+          "questionEn": "In the classical sentence '吾妻之美我者，私我也', what is the grammatical function of the character '之' between 妻 and 美?",
+          "questionZh": "在文言句「吾妻之美我者，私我也」中，位於「妻」與「美」之間的「之」字之文法功能為何？",
+          "options": [
+            "A personal pronoun meaning 'him'",
+            "A structural particle placed between subject and predicate to subordinate the clause",
+            "A preposition indicating direction towards a destination",
+            "An interjection expressing grief"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Here, '之' is placed between the subject and predicate to turn the clause into a nominalized phrase, functioning as a structural particle.",
+          "solutionZh": "在此處，「之」置於主語與謂語之間，將子句化為名物化短語，充當結構助詞。"
+        },
+        {
+          "qId": "chi-3-q2",
+          "difficulty": "Medium",
+          "questionEn": "Which of the following best translates the classical term '微' when used conditionally in the sense of 'If not for...'?",
+          "questionZh": "當文言詞彙「微」在條件句中表示「如果沒有……」之意時，下列哪一項翻譯最為準確？",
+          "options": [
+            "Slight or microscopic",
+            "To decline or fade away",
+            "If not for / Without",
+            "Deeply hidden"
+          ],
+          "correctIndex": 2,
+          "solutionEn": "In classical texts, '微' frequently serves as a conditional conjunction meaning 'if not for' or 'without'.",
+          "solutionZh": "在文言文中，「微」經常作為條件連詞，意為「如果沒有」或「若非」。"
+        },
+        {
+          "qId": "chi-3-q3",
+          "difficulty": "Hard",
+          "questionEn": "Identify the syntactic structure in the classical sentence: '句讀之不知，惑之不解。'",
+          "questionZh": "識別下列文言句中的句法結構：「句讀之不知，惑之不解。」",
+          "options": [
+            "Passive construction with 被",
+            "Object fronting (Topicalization) indicated by 之",
+            "Subject-verb inversion indicating exclamation",
+            "Double object complement structure"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "The character '之' acts as a flag to front the objects (句讀, 惑) before their verbs (知, 解), representing object fronting.",
+          "solutionZh": "「之」字作為提置賓語（句讀、惑）於動詞（知、解）之前的標記，屬於賓語前置句型。"
+        },
+        {
+          "qId": "chi-3-q4",
+          "difficulty": "Easy",
+          "questionEn": "What does the classical verb '勸' typically mean in ancient didactic texts, distinct from its modern usage?",
+          "questionZh": "在古代教化文本中，文言動詞「勸」通常是什麼意思，與其現代用法有何區別？",
+          "options": [
+            "To discourage or prohibit",
+            "To urge, encourage, or exhort",
+            "To apologize humbly",
+            "To calculate numbers"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "In classical Chinese, '勸' means to urge or encourage, as seen in historical educational contexts.",
+          "solutionZh": "在文言文中，「勸」意為勸勉或鼓勵，常見於歷史教育語境中。"
+        },
+        {
+          "qId": "chi-3-q5",
+          "difficulty": "Medium",
+          "questionEn": "How should the classical phrase '何以' be interpreted when beginning an interrogative sentence?",
+          "questionZh": "當文言短語「何以」位於疑問句開頭時，應如何解讀？",
+          "options": [
+            "Why is this happening?",
+            "With what / By what means / How?",
+            "Where is the location?",
+            "Who is responsible?"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "'何以' is an inverted interrogative structure meaning 'with what' or 'by what means / how'.",
+          "solutionZh": "「何以」是倒裝疑問結構，意為「憑什麼」、「用什麼方法」或「如何」。"
+        }
+      ]
+    },
+    {
+      "topicId": "chi-4",
+      "titleEn": "Rhetoric, imagery and effect",
+      "titleZh": "修辭、意象與藝術效果",
+      "notesEn": "Rhetorical devices and sensory imagery are the artistic building blocks that elevate prose from mere communication to captivating art. In Chinese literature, mastering figures of speech such as metaphor, metonymy, personification, parallelism, hyperbole, and antithesis is vital for literary analysis. Imagery engages the reader's senses—visual, auditory, olfactory, tactile, and gustatory—creating vivid mental pictures that evoke emotional resonance. When analyzing rhetorical efficacy, you must go beyond merely identifying the device; you must explain how it deepens meaning, reinforces the author's theme, or shapes the reader's psychological reaction. For instance, an extended metaphor does not just decorate a sentence; it establishes a sustained conceptual framework through which complex emotions are explored. Parallelism imparts rhythm, balance, and solemn gravity, frequently utilized in classical essays and modern speeches alike. Form Four learners should examine how contrasting imagery highlights thematic tensions, such as light versus darkness or transience versus eternity. Avoid treating stylistic analysis as a mechanical checklist. Instead, investigate the organic relationship between form and content. Practice deconstructing excerpts to show how specific sound patterns or visual descriptions contribute to the overarching literary atmosphere, preparing you for sophisticated Paper One and Paper Two evaluations.",
+      "notesZh": "修辭手法與感官意象是將散文由單純通訊昇華為迷人藝術的基石。在中國文學中，掌握譬喻、借代、擬人、對偶、誇張及對比等修辭手法，對文學分析至關重要。意象能調動讀者的視覺、聽覺、嗅覺、觸覺及味覺等感官，創造出能喚起情感共鳴的生動心象。在分析修辭效能時，切忌流於單純辨識修辭手法；必須解釋它如何深化意義、鞏固作者的主題或塑造讀者的心理反應。例如，博喻或連環譬喻不單裝飾句子，更建立了一個持續的概念框架，藉此探索複雜的情感。對偶賦予韻律、平衡與莊嚴感，在古代散文與現代演講中皆廣受應用。中四學生應檢視對比意象如何突顯主題張力，例如光明對黑暗或短暫對永恆。切忌將文體分析視為機械化的核對清單，而應探討形式與內容之間的有機聯繫。練習解構選段，展示特定聲音模式或視覺描述如何營造整體文學氛圍，為你應對高階的卷一與卷二評估做好準備。",
+      "formulas": [],
+      "examTipsEn": [
+        "Always explain the 'effect' of a rhetorical device, linking it back to the author's core emotion or theme.",
+        "Differentiate between simile (明喻) and metaphor (暗喻) by checking for comparative markers like '如' or '像'.",
+        "Look for synaesthesia (通感), where descriptions cross sensory boundaries, such as tactile sounds or visible warmth."
+      ],
+      "examTipsZh": [
+        "務必解釋修辭手法的「效果」，將其與作者的核心情感或主題聯繫起來。",
+        "透過檢查如「如」或「像」等比較標記，區分明喻與暗喻。",
+        "留意通感手法，即描述跨越感官界限，例如觸覺化的聲音或看得見的溫暖。"
+      ],
+      "questions": [
+        {
+          "qId": "chi-4-q1",
+          "difficulty": "Easy",
+          "questionEn": "In the sentence '他的心碎成了一千片落葉', which rhetorical device is primarily employed?",
+          "questionZh": "在句子「他的心碎成了一千片落葉」中，主要運用了哪種修辭手法？",
+          "options": [
+            "Personification",
+            "Metaphor (暗喻)",
+            "Antithesis",
+            "Parallelism"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Comparing his broken heart directly to falling leaves without using comparative markers represents a metaphor.",
+          "solutionZh": "在未使用比較標記的情況下，將破碎的心直接比作落葉，屬於暗喻。"
+        },
+        {
+          "qId": "chi-4-q2",
+          "difficulty": "Medium",
+          "questionEn": "What is the primary aesthetic effect of using parallel sentence structures (對偶) in a political or moral essay?",
+          "questionZh": "在政治或道德論文中使用對偶句式，其主要審美效果是什麼？",
+          "options": [
+            "To create random grammatical disorder",
+            "To enhance rhythm, balance, and persuasive solemnity",
+            "To confuse readers with repetitive vocabulary",
+            "To lengthen the essay without adding substance"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Parallel structures provide rhythmic balance, musicality, and solemn gravity, reinforcing persuasive impact.",
+          "solutionZh": "對偶結構提供韻律平衡、音樂性與莊嚴感，增強說服力。"
+        },
+        {
+          "qId": "chi-4-q3",
+          "difficulty": "Hard",
+          "questionEn": "Consider the phrase: '微風送來陣陣清香，彷彿歌唱般動人。' This stylistic choice exemplifies which sensory crossover?",
+          "questionZh": "試考慮短語：「微風送來陣陣清香，彷彿歌唱般動人。」此文風選擇體現了哪種感官交錯？",
+          "options": [
+            "Synaesthesia (通感 / 移覺)",
+            "Strict tactile realism",
+            "Purely auditory hyperbole",
+            "Dry chronological listing"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "Translating olfactory perception (fragrance) into auditory terms (singing) exemplifies synaesthesia.",
+          "solutionZh": "將嗅覺感知（清香）轉化為聽覺詞彙（歌唱），體現了通感（移覺）手法。"
+        },
+        {
+          "qId": "chi-4-q4",
+          "difficulty": "Easy",
+          "questionEn": "When an author attributes human sorrow to the weeping autumn rain, the rhetorical device used is:",
+          "questionZh": "當作者將人類的悲傷賦予哭泣的秋雨時，所使用的修辭手法是：",
+          "options": [
+            "Personification (擬人)",
+            "Statistical tabulation",
+            "Direct quotation",
+            "Chronological narration"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "Attributing human emotions like weeping to inanimate rain is personification.",
+          "solutionZh": "將哭泣等人類情感賦予無生命的雨水，屬於擬人法。"
+        },
+        {
+          "qId": "chi-4-q5",
+          "difficulty": "Medium",
+          "questionEn": "Why do poets frequently employ contrasting imagery of 'frost' and 'warmth' within the same stanza?",
+          "questionZh": "為什麼詩人經常在同一詩節中運用「寒霜」與「溫暖」的對比意象？",
+          "options": [
+            "To confuse meteorological records",
+            "To highlight emotional tension and accentuate the yearning for comfort",
+            "To demonstrate mathematical formulas",
+            "To promote commercial heating appliances"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Contrasting frost and warmth accentuates emotional tension and heightens the psychological yearning for comfort.",
+          "solutionZh": "對比寒霜與溫暖能突顯情感張力，並加劇對舒適的心理渴望。"
+        }
+      ]
+    },
+    {
+      "topicId": "chi-5",
+      "titleEn": "Practical writing: audience, purpose and format",
+      "titleZh": "實用文寫作：受眾、目的與格式",
+      "notesEn": "Practical writing in Paper Two requires strict adherence to institutional conventions, professional tone, and clear communicative purpose. Whether composing a formal letter, proposal, speech, report, or notice, you must tailor your vocabulary and register to suit the designated audience. For instance, addressing a government department demands a formal, respectful, and objective tone, whereas writing an announcement for schoolmates allows for an engaging, persuasive register. Every practical writing task specifies a concrete purpose—such as persuading, informing, complaining, or proposing solutions. To score top marks, your content points must be exhaustive, logically structured, and supported by realistic details. Format is equally paramount: correct placement of sender and recipient addresses, dates, salutations, subject lines, headings, and sign-offs is mandatory. Form Four students should systematically memorize the layout requirements of various document types. Avoid colloquialisms in formal administrative communications and ensure headings clearly summarize the subsequent paragraph's core content. Practise planning your response using a structured outline to ensure no prompt requirement is missed. Ultimately, effective practical writing bridges formal constraints with persuasive clarity, ensuring the reader immediately grasps your intent and takes appropriate action.",
+      "notesZh": "卷二的實用文寫作要求嚴格遵守機構規範、專業語氣及清晰的溝通目的。無論撰寫正式書信、建議書、演講辭、報告或通告，你都必須調整詞彙與語域以切合指定的受眾。例如，致函政府部門需要正式、尊重且客觀的語氣，而為校友撰寫公告則允許具吸引力且具說服力的語域。每項實用文寫作任務均指定了具體目的——如說服、通知、申訴或提出解決方案。要取得最高分數，你的內容要點必須詳盡、結構合乎邏輯且有真實細節支持。格式同樣至關重要：正確擺放寄件人與收件人地址、日期、稱謂、事由、標題及結語是強制性的。中四學生應系統性地背誦各類文件的排版要求。在正式行政通訊中避免口語化，並確保標題清晰總結隨後段落的核心內容。練習使用結構化大綱規劃你的回應，以確保不遺漏任何題目要求。最終，高效的實用文寫作將形式約束與說服力的清晰度結合，確保讀者能立即掌握你的意圖並採取適當行動。",
+      "formulas": [],
+      "examTipsEn": [
+        "Carefully analyze the prompt's role-play scenario to determine who you are writing to and why.",
+        "Ensure all specific information points listed in the bulleted instructions are fully addressed.",
+        "Double-check format conventions such as colon placement after salutations and correct date alignment."
+      ],
+      "examTipsZh": [
+        "仔細分析題目的角色扮演情境，以確定你正寫信給誰以及原因何在。",
+        "確保全面處理條列式指示中列出的所有具體資訊要點。",
+        "再次檢查格式規範，例如稱謂後的冒號擺放及正確的日期對齊。"
+      ],
+      "questions": [
+        {
+          "qId": "chi-5-q1",
+          "difficulty": "Easy",
+          "questionEn": "When writing a formal proposal to the school principal regarding library renovations, what tone should be adopted?",
+          "questionZh": "就圖書館翻新工程向校長撰寫正式建議書時，應採用什麼語氣？",
+          "options": [
+            "Casual, slang-filled, and overly humorous",
+            "Respectful, professional, and objective",
+            "Aggressive, demanding, and accusatory",
+            "Cryptic and poetic"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Addressing a school principal requires a respectful, professional, and objective tone appropriate for institutional communication.",
+          "solutionZh": "向校長發言需要符合機構通訊規範的尊重、專業且客觀的語氣。"
+        },
+        {
+          "qId": "chi-5-q2",
+          "difficulty": "Medium",
+          "questionEn": "In a formal letter of complaint to a public utility company, where should the subject heading (事由) typically be placed?",
+          "questionZh": "在致公用事業公司的正式投訴信中，事由標題通常應擺放在哪裡？",
+          "options": [
+            "At the very bottom left corner after the signature",
+            "Centered or aligned left just below the salutation and before the main text",
+            "Hidden inside the final concluding paragraph",
+            "Before the recipient's address block"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "The subject heading is placed right after the salutation to immediately inform the reader of the letter's core topic.",
+          "solutionZh": "事由標題置於稱謂之後，以便立即告知讀者信件的核心主題。"
+        },
+        {
+          "qId": "chi-5-q3",
+          "difficulty": "Hard",
+          "questionEn": "If a practical writing prompt requires you to address both teachers and fellow students in a speech, how should you manage your register?",
+          "questionZh": "若實用文寫作題目要求你在演講中同時向老師與同學們發言，你應如何處理語域？",
+          "options": [
+            "Use aggressive student slang exclusively",
+            "Strike a balanced register that is respectful to teachers yet approachable and engaging to peers",
+            "Speak entirely in classical Chinese idiom",
+            "Ignore the teachers completely and focus only on jokes"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Addressing mixed audiences requires a balanced register combining institutional respect with peer-friendly engagement.",
+          "solutionZh": "向多元受眾發言需要平衡的語域，既結合對機構的尊重，又兼顧同儕間的親切互動。"
+        },
+        {
+          "qId": "chi-5-q4",
+          "difficulty": "Easy",
+          "questionEn": "What is the primary function of a proposal's recommendation section (建議事項)?",
+          "questionZh": "建議書中建議事項部分的主要功能是什麼？",
+          "options": [
+            "To list the author's personal hobbies",
+            "To present actionable, concrete solutions to the identified problem",
+            "To complain about weather conditions",
+            "To provide a fictional short story"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "The recommendation section outlines concrete, actionable solutions to address the problems analyzed in the proposal.",
+          "solutionZh": "建議事項部分概述了解決建議書中所分析問題的具體、可執行的方案。"
+        },
+        {
+          "qId": "chi-5-q5",
+          "difficulty": "Medium",
+          "questionEn": "When formatting a formal notice (通告) for school clubs, which element is essential at the end of the text?",
+          "questionZh": "為學生活動社團格式化正式通告時，文末必不可少的元素是什麼？",
+          "options": [
+            "A romantic poem",
+            "The issuing organization name and date of publication",
+            "A grocery shopping list",
+            "A complicated math formula"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "A formal notice concludes with the issuing organization's name and publication date for accountability.",
+          "solutionZh": "正式通告以發布機構名稱與發布日期結尾，以明確權責。"
+        }
+      ]
+    },
+    {
+      "topicId": "chi-6",
+      "titleEn": "Argumentative writing: claim, reasons and evidence",
+      "titleZh": "議論文寫作：主張、理由與論據",
+      "notesEn": "Argumentative writing forms a cornerstone of Paper Two, challenging students to construct robust, intellectually rigorous essays that persuade through logic and evidence. Every compelling argument rests upon three pillars: a clear claim (立論), sound reasons (理由), and credible evidence (論據). In your introduction, your thesis statement must articulate an unambiguous stance on the given topic without ambiguity. Your body paragraphs should advance distinct sub-arguments, each anchored by topic sentences and substantiated by varied evidence—such as statistical data, historical precedents, expert testimonies, or sociological case studies. To elevate your essay from ordinary to exceptional, incorporate counter-argumentation (反駁). Acknowledging opposing viewpoints and systematically dismantling them demonstrates intellectual maturity, critical depth, and fairness. Form Four students should avoid logical fallacies, such as hasty generalizations, ad hominem attacks, or false dichotomies. Ensure smooth transitions between paragraphs so your line of reasoning flows seamlessly. Practice organizing your thoughts using a clear framework: thesis, supporting claims, counter-argument refutation, and concluding synthesis. By grounding your arguments in robust evidence and airtight logic, you will command the reader's respect and achieve superior results in discursive writing tasks. A convincing argument states a precise claim, supports it with relevant reasons and evidence, and considers a plausible counterargument. Explain how each example supports the claim instead of assuming the link is obvious. A measured qualification can strengthen credibility when evidence is limited. End by answering the question with a conclusion that follows from the reasoning.",
+      "notesZh": "議論文寫作是卷二的基石，要求學生建構透過邏輯與證據說服人的穩健且具智識嚴謹度的文章。每個令人信服的論證都建立在三大支柱之上：清晰的主張（立論）、合理的理由（理由）及可信的論據（論據）。在導言中，你的論點必須對給定主題闡明明確且無歧義的立場。你的正文段落應推進獨立的次論點，每個論點均以主題句為錨，並由多樣化的論據支持——如統計數據、歷史先例、專家證言或社會學個案研究。要將你的文章由普通提升至卓越，必須納入反駁。承認對立觀點並系統性地將其瓦解，展現出智識的成熟度、批判深度與公平性。中四學生應避免邏輯謬誤，如輕率概括、人身攻擊或假二分法。確保段落之間的流暢過渡，使你的推理脈絡順暢流淌。練習使用清晰的框架組織你的思維：論題、支撐主張、反駁與結語綜合。透過將你的論證錨定在穩健的證據與嚴密邏輯中，你將贏得讀者的尊重並在議論寫作任務中取得卓越成果。 有說服力的議論須提出清晰主張，以相關理由和證據支持，並考慮合理的相反觀點。不要假設例子與主張的關係不言而喻，應明確解釋其支持作用。證據有限時，適度限定結論反而可增加可信度。結尾須回應題目，並提出由論證推導出的結論。",
+      "formulas": [],
+      "examTipsEn": [
+        "State your core thesis clearly in the introductory paragraph rather than hiding it near the end.",
+        "Always refute at least one strong counter-argument to demonstrate critical thinking.",
+        "Ensure your evidence is verifiable and directly relevant to the sub-argument being made."
+      ],
+      "examTipsZh": [
+        "在導言段落中清晰陳述你的核心論點，而不是將其隱藏在接近結尾處。",
+        "務必反駁至少一個強而有力的對立論點，以展現批判性思維。",
+        "確保你的證據具可驗證性，並且與所提出的次論點直接相關。"
+      ],
+      "questions": [
+        {
+          "qId": "chi-6-q1",
+          "difficulty": "Easy",
+          "questionEn": "What is the primary function of a thesis statement in an argumentative essay?",
+          "questionZh": "議論文中論點陳述的主要功能是什麼？",
+          "options": [
+            "To tell a humorous fictional story about childhood",
+            "To clearly state the author's central claim and position on the issue",
+            "To provide a list of irrelevant dictionary definitions",
+            "To confuse the reader with contradictory opinions"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "The thesis statement articulates the author's central claim and directional stance on the essay's topic.",
+          "solutionZh": "論點陳述闡明瞭作者對文章主題的核心主張與方向性立場。"
+        },
+        {
+          "qId": "chi-6-q2",
+          "difficulty": "Medium",
+          "questionEn": "Why is incorporating counter-argumentation crucial in a high-scoring argumentative essay?",
+          "questionZh": "為什麼在高分議論文中納入反駁至關重要？",
+          "options": [
+            "It proves the author has no confidence in their own ideas",
+            "It demonstrates intellectual maturity and strengthens the essay's persuasiveness through refutation",
+            "It wastes valuable word count so you do not need to write as much",
+            "It confuses the examiner and lowers scoring standards"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Addressing and refuting counter-arguments demonstrates critical depth and reinforces the essay's overall persuasiveness.",
+          "solutionZh": "處理並反駁對立論點展現了批判深度，並透過反駁鞏固了文章的整體說服力。"
+        },
+        {
+          "qId": "chi-6-q3",
+          "difficulty": "Hard",
+          "questionEn": "Identify the logical fallacy in the following statement: 'Everyone uses smartphones, so studying classical literature is completely useless.'",
+          "questionZh": "識別下列陳述中的邏輯謬誤：「每個人都在使用智能手機，因此學習古典文學完全無用。」",
+          "options": [
+            "Circular reasoning",
+            "Non sequitur / False deduction (does not logically follow)",
+            "Appeal to ancient tradition",
+            "Ad hominem personal attack"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "The popularity of smartphones has no logical bearing on the educational value of classical literature, representing a non sequitur.",
+          "solutionZh": "智能手機的普及與古典文學的教育價值沒有邏輯上的關聯，屬於不合邏輯的推論。"
+        },
+        {
+          "qId": "chi-6-q4",
+          "difficulty": "Easy",
+          "questionEn": "Which of the following is considered credible evidence in a well-researched essay about environmental protection?",
+          "questionZh": "在關於環境保護且經充分研究的文章中，下列哪一項被認為是可信的論據？",
+          "options": [
+            "A personal dream the author had last night",
+            "Peer-reviewed scientific data published by recognized environmental agencies",
+            "An anonymous rumor found on a gossip forum",
+            "A purely fictional movie script"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Peer-reviewed scientific data from recognized agencies provides verifiable, credible evidence.",
+          "solutionZh": "獲公認機構發布的同儕審查科學數據提供了可驗證且可信的論據。"
+        },
+        {
+          "qId": "chi-6-q5",
+          "difficulty": "Medium",
+          "questionEn": "In the structural flow of an argumentative paragraph, what should immediately follow the topic sentence?",
+          "questionZh": "在議論段落的結構脈絡中，緊隨主題句之後的應該是什麼？",
+          "options": [
+            "The concluding sign-off of the essay",
+            "Explanatory elaboration and supporting evidence",
+            "A completely unrelated joke about weather",
+            "The author's biography"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "After stating the sub-argument in the topic sentence, the author must provide explanatory elaboration and supporting evidence.",
+          "solutionZh": "在主題句中陳述次論點後，作者必須提供解釋性闡述與支持論據。"
+        }
+      ]
+    },
+    {
+      "topicId": "chi-7",
+      "titleEn": "Narrative and descriptive writing: scene, detail and structure",
+      "titleZh": "記敘與描寫文寫作：場景、細節與結構",
+      "notesEn": "Narrative and descriptive writing in Paper Two allows students to showcase creative flair, emotional depth, and mastery of sensory pacing. A memorable narrative is never a dry chronicle of events; rather, it is an immersive experience driven by compelling characters, atmospheric settings, and meaningful conflict. Descriptive writing breathes life into narratives through meticulous attention to sensory details—capturing the quality of light, ambient sounds, subtle textures, and emotional undercurrents. When constructing a scene, avoid telling the reader how to feel; instead, show them through concrete actions, dialogue, and psychological reactions ('Show, don't tell'). Structural choices—such as flashbacks, parallel storylines, shifting focal points, or framed narratives—add sophistication to your plot progression. Form Four learners should cultivate the habit of observing daily life with acute sensitivity, noting unique mannerisms, architectural details, and fleeting emotional shifts. Ensure your narrative arc contains a clear inciting incident, rising action, climax, and resonant resolution that reflects a thematic truth. Avoid clichés and melodramatic excesses; genuine emotional resonance arises from quiet authenticity and precise observation. Mastering these narrative techniques transforms personal anecdotes into universally touching works of literature.",
+      "notesZh": "卷二的記敘與描寫文寫作讓學生展現創意才華、情感深度及對感官節奏的掌控。一篇令人難忘的記事絕非乾涸的事件編年史，而是由引人入勝的角色、氛圍佈置及有意義的衝突推動的沉浸式體驗。描寫文透過對感官細節的一絲不苟——捕捉光線質感、環境聲音、微妙質地與情感暗湧，為記事注入生命力。在建構場景時，切忌直接告訴讀者該有什麼感受；相反，應透過具體行動、對話與心理反應向他們展現（「展現，而非講述」）。結構選擇——如倒敘、平行故事線、視角轉變或框形敘事——為你的情節推進增添精緻度。中四學生應培養以敏銳感官觀察日常生活的習慣，記錄獨特的舉止、建築細節與稍縱即逝的情感轉變。確保你的敘事弧線包含清晰的引發事件、上升情節、高潮及反映主題真理的迴響結語。避免老套與過度戲劇化；真摯的情感共鳴源自安靜的真實性與精確的觀察。掌握這些敘事技巧能將個人軼事轉化為具有普遍觸動力的文學作品。",
+      "formulas": [],
+      "examTipsEn": [
+        "Use the 'Show, don't tell' principle: describe sweaty palms and racing heartbeats instead of simply writing 'he was nervous'.",
+        "Pace your story effectively, spending more narrative time on the climax than on transitional background details.",
+        "Ensure the ending offers a meaningful reflection or emotional closure rather than stopping abruptly."
+      ],
+      "examTipsZh": [
+        "運用「展現，而非講述」原則：描述流汗的手心與狂跳的心跳，而不是簡單寫道「他很緊張」。",
+        "有效掌控故事節奏，花費在高潮上的敘事篇幅應多於過渡性的背景細節。",
+        "確保結語提供有意義的反思或情感收尾，而非戛然而止。"
+      ],
+      "questions": [
+        {
+          "qId": "chi-7-q1",
+          "difficulty": "Easy",
+          "questionEn": "Which of the following sentences best applies the principle of 'Show, don't tell' to portray anger?",
+          "questionZh": "以下哪一句話最能體現「展現，而非講述」的原則來描繪憤怒？",
+          "options": [
+            "He was extremely angry at his friend.",
+            "He slammed the wooden door so hard that dust fell from the ceiling and his knuckles turned white.",
+            "Anger rushed through his body like a fire.",
+            "He told everyone in the room that he felt mad."
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Describing physical actions like slamming a door and white knuckles shows anger concretely rather than naming the emotion.",
+          "solutionZh": "描述摔門與泛白指節等身體動作，具體展現了憤怒而非直接命名該情緒。"
+        },
+        {
+          "qId": "chi-7-q2",
+          "difficulty": "Medium",
+          "questionEn": "What is the primary narrative purpose of introducing a flashback (倒敘) in a short story?",
+          "questionZh": "在短篇小說中引入倒敘的主要敘事目的是什麼？",
+          "options": [
+            "To fill pages when the author runs out of ideas",
+            "To reveal crucial background motivation and deepen character psychology without breaking chronological unity blindly",
+            "To confuse the reader about the identity of the protagonist",
+            "To turn a narrative into a scientific report"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Flashbacks reveal essential background motivations and enrich character depth, explaining current behaviors.",
+          "solutionZh": "倒敘揭示了關鍵的背景動機並豐富瞭角色深度，解釋了當前的行為。"
+        },
+        {
+          "qId": "chi-7-q3",
+          "difficulty": "Hard",
+          "questionEn": "When an author uses weather descriptions to mirror a character's gloomy emotional state, this literary technique is known as:",
+          "questionZh": "當作者利用天氣描述來映襯角色陰鬱的情緒狀態時，此文學技巧被稱為：",
+          "options": [
+            "Objective journalism",
+            "Pathetic fallacy / Mood mirroring (景物交融 / 情景交融)",
+            "Logical positivism",
+            "Mathematical deduction"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Using environmental descriptions to reflect internal emotional states is known as mood mirroring or pathetic fallacy.",
+          "solutionZh": "利用環境描述來反映內在情緒狀態，被稱為情景交融或景物交融。"
+        },
+        {
+          "qId": "chi-7-q4",
+          "difficulty": "Medium",
+          "questionEn": "In narrative structure, what is the function of the 'climax' (高潮)?",
+          "questionZh": "在敘事結構中，「高潮」的功能是什麼？",
+          "options": [
+            "To introduce the character's home address",
+            "To deliver the peak of emotional intensity and resolve the central conflict",
+            "To list the names of all minor characters in the appendix",
+            "To conclude the story before anything interesting happens"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "The climax represents the peak of tension where the central conflict reaches its most intense turning point.",
+          "solutionZh": "高潮代表張力的頂峰，此時核心衝突達到最劇烈的轉折點。"
+        },
+        {
+          "qId": "chi-7-q5",
+          "difficulty": "Easy",
+          "questionEn": "Why is sensory description of sound and touch important in descriptive writing?",
+          "questionZh": "為什麼聲音與觸覺的感官描寫在描寫文中很重要？",
+          "options": [
+            "It helps readers immerse themselves in the scene as if experiencing it firsthand",
+            "It replaces the need for any plot or characters",
+            "It ensures the essay meets strict mathematics grading criteria",
+            "It makes the text impossible to understand"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "Sensory descriptions engage readers fully, creating an immersive, vivid mental environment.",
+          "solutionZh": "感官描寫能全面吸引讀者，營造出沉浸式、生動的心靈環境。"
+        }
+      ]
+    },
+    {
+      "topicId": "chi-8",
+      "titleEn": "Reading-report and oral-sharing skills for SBA preparation",
+      "titleZh": "讀書報告與口語分享技巧（校本評核準備）",
+      "notesEn": "School-Based Assessment (SBA) requires students to demonstrate independent critical reading, analytical articulation, and engaging oral communication skills through reading reports and presentations. Preparing for SBA demands that you move beyond superficial plot recounting; you must critically evaluate thematic concerns, character development, stylistic choices, and socio-historical contexts of the prescribed or recommended literary works. In written reading reports, structure your analysis around clear thesis statements, textual evidence, personal reflections, and literary evaluations. For oral presentations and group discussions, mastering vocal projection, eye contact, pacing, and persuasive rhetoric is paramount. When sharing insights, structure your thoughts using signposting phrases that guide the listener through your reasoning. Furthermore, active listening during peer discussions—responding constructively, building upon others' ideas, and respectfully challenging weak assertions—earns top assessment marks. Form Four students should practice reading aloud to refine pronunciation, intonation, and emotional expression. Maintain a comprehensive reading journal documenting your evolving interpretations and questions. By approaching SBA preparation with academic rigor and communicative confidence, you will seamlessly bridge written literary analysis with dynamic, persuasive spoken performance. A useful reading report identifies the work and its central concern, selects a significant passage or idea, and explains a personal response with reasons. Oral sharing benefits from a clear opening, orderly points and concise evidence from the reading. Distinguish summary from evaluation, listen respectfully to peers, and prepare follow-up comments rather than memorizing a rigid script.",
+      "notesZh": "校本評核（SBA）要求學生透過讀書報告與口頭匯報，展現獨立的批判性閱讀、分析表達及引人入勝的口語溝通技巧。準備校本評核要求你超越表面的情節複述；你必須批判性地評估指定或推薦文學作品的主題關注、角色發展、文體選擇及社會歷史背景。在書面讀書報告中，應圍繞清晰的論點、文本證據、個人反思與文學評估來建構你的分析。對於口頭匯報與小組討論，掌握聲音投射、眼神接觸、節奏與說服力修辭至關重要。在分享見解時，使用引導聽眾理路的標誌性詞句來組織你的思維。此外，在同儕討論中積極聆聽——建設性地回應、建立在他人想法之上並尊重地挑戰薄弱的主張——能贏得評核高分。中四學生應練習朗讀以修飾發音、語調與情感表達。維持一份全面的閱讀日誌，記錄你不斷演變的詮釋與疑問。透過以學術嚴謹度與溝通自信心來應對校本評核準備，你將能將書面文學分析與動態、具說服力的口語表現完美結合。 讀書報告應介紹作品及其核心關注，選取重要段落或觀點，並有理據地說明個人回應。口頭分享宜有清晰開場、層次分明的要點，以及精簡的閱讀證據。要分清內容摘要與評價，尊重聆聽同學發言，並準備延伸回應，不宜死記固定講稿。",
+      "formulas": [],
+      "examTipsEn": [
+        "In oral presentations, avoid reading directly from a script; maintain natural eye contact with your audience.",
+        "In reading reports, balance objective textual analysis with genuine, insightful personal reflections.",
+        "During group discussions, actively invite quieter members to speak while steering the conversation productively."
+      ],
+      "examTipsZh": [
+        "在口頭匯報中，避免直接照稿宣讀；與受眾保持自然的眼神接觸。",
+        "在讀書報告中，平衡客觀的文本分析與真誠、有見地的個人反思。",
+        "在小組討論中，主動邀請較安靜的成員發言，同時富有成效地引導對話。"
+      ],
+      "questions": [
+        {
+          "qId": "chi-8-q1",
+          "difficulty": "Easy",
+          "questionEn": "What is the most critical flaw in an SBA reading report that consists entirely of plot summary?",
+          "questionZh": "完全由情節摘要組成的SBA讀書報告，其最關鍵的缺陷是什麼？",
+          "options": [
+            "It is too short to read",
+            "It lacks critical analysis, thematic evaluation, and personal reflection",
+            "It uses too many difficult English words",
+            "It contains no page numbers"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Reading reports require critical analysis and reflection, not merely retelling what happens in the story.",
+          "solutionZh": "讀書報告要求批判性分析與反思，而不僅僅是複述故事發生的事情。"
+        },
+        {
+          "qId": "chi-8-q2",
+          "difficulty": "Medium",
+          "questionEn": "During an SBA oral presentation, why is effective vocal modulation (variation in tone and pace) important?",
+          "questionZh": "在SBA口頭匯報期間，為什麼有效的語音調控（語調與節奏的變化）很重要？",
+          "options": [
+            "To put the audience to sleep quickly",
+            "To emphasize key points, maintain listener engagement, and convey emotional nuance",
+            "To confuse the teacher about the book's title",
+            "To make the presentation last for three hours"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Vocal modulation emphasizes key arguments, sustains listener interest, and conveys emotional depth.",
+          "solutionZh": "語音調控能強調關鍵論點、維持聽眾興趣並傳達情感深度。"
+        },
+        {
+          "qId": "chi-8-q3",
+          "difficulty": "Hard",
+          "questionEn": "How should a student respond constructively when a peer in a group discussion offers a weak or factually incorrect interpretation of a novel?",
+          "questionZh": "在小組討論中，當同儕對小說提出薄弱或事實錯誤的詮釋時，學生應如何建設性地回應？",
+          "options": [
+            "Mock them publicly and refuse to speak to them again",
+            "Politely acknowledge their perspective before introducing corrective textual evidence",
+            "Remain completely silent and ignore the mistake",
+            "Change the topic to talk about video games"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Constructive interaction requires polite acknowledgment followed by evidence-based correction to maintain collaborative dialogue.",
+          "solutionZh": "建設性互動要求禮貌承認其觀點，隨後引入基於證據的修正，以維持協作對話。"
+        },
+        {
+          "qId": "chi-8-q4",
+          "difficulty": "Easy",
+          "questionEn": "What is the purpose of maintaining a reading journal throughout your SBA preparation?",
+          "questionZh": "在整個SBA準備過程中維護閱讀日誌的目的是什麼？",
+          "options": [
+            "To practice calligraphy exclusively",
+            "To document evolving insights, character reflections, and quotes for easy reference",
+            "To use up old notebooks",
+            "To write grocery lists"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "A reading journal tracks evolving interpretations, key quotations, and personal reflections for reporting.",
+          "solutionZh": "閱讀日誌追蹤不斷演變的詮釋、關鍵引文與個人反思，便於撰寫報告時參閱。"
+        },
+        {
+          "qId": "chi-8-q5",
+          "difficulty": "Medium",
+          "questionEn": "When structuring an SBA oral sharing introduction, what should you do first?",
+          "questionZh": "在建構SBA口頭分享導言時，你首先應該做什麼？",
+          "options": [
+            "Immediately announce the conclusion without any context",
+            "Hook the audience's attention and clearly introduce the book's title and core theme",
+            "Apologize for being nervous for five minutes",
+            "Read the entire book aloud word for word"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "An effective introduction hooks audience interest and clearly establishes the book and core theme.",
+          "solutionZh": "有效的導言能吸引聽眾興趣，並清晰確立書名與核心主題。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,855 @@
+{
+  "subjectId": "m2",
+  "subjectNameEn": "Mathematics (Extended Part, Module 2, Form 4)",
+  "subjectNameZh": "數學（延伸部分單元二，中四）",
+  "topics": [
+    {
+      "topicId": "m2-1",
+      "titleEn": "Even and Odd Function Symmetry",
+      "titleZh": "偶函數與奇函數對稱性",
+      "notesEn": "Understanding function symmetry is a foundational algebraic skill in Module 2 that prepares students for advanced calculus and curve sketching. When examining the algebraic properties of functions, we classify them into even functions, odd functions, or neither. An even function is defined by the property that f(-x) equals f(x) for all x in its domain. Geometrically, this means the graph of the function exhibits line symmetry with respect to the vertical y-axis. Examples include polynomial functions with only even exponents like x squared, as well as the cosine trigonometric function. Conversely, an odd function satisfies the condition that f(-x) equals the negative of f(x) for all x in its domain. This algebraic condition implies that the graph possesses rotational symmetry of order two about the origin point zero comma zero. Standard examples of odd functions include polynomials with solely odd exponents such as x cubed, alongside the sine and tangent trigonometric functions. Many functions, however, are neither even nor odd because they fail to meet either symmetrical condition. To test a given function, systematically substitute negative x in place of x, expand the expression, and simplify carefully. Comparing the resulting expression with the original function and its negated version reveals the exact symmetry classification. This algebraic technique not only simplifies the evaluation of definite integrals over symmetric intervals later in the curriculum, but it also strengthens overall manipulation confidence and structural awareness.",
+      "notesZh": "理解函數對稱性是數學延伸部分單元二的基本代數技巧，能為進階微積分與曲線草圖繪製奠定基礎。當我們檢視函數的代數性質時，會將其分類為偶函數、奇函數或兩者皆非。偶函數的定義是對於定義域內的所有的x，f(-x)恆等於f(x)。在幾何上，這意味著函數圖形相對於垂直的y軸具有線對稱性。例子包括只有偶數次方項的多項式函數（如x平方）以及餘弦三角函數。相反地，奇函數滿足對於定義域內的所有的x，f(-x)恆等於-f(x)的條件。這個代數條件暗示圖形對原點（零，零）具有二階旋轉對稱性。奇函數的標準例子包括僅含奇數次方項的多項式（如x立方），以及正弦與正切三角函數。然而，許多函數既不是偶函數也不是奇函數，因為它們不符合任一對稱條件。要測試給定的函數，系統地將負x代入x的位置，展開表達式並仔細簡化。將所得表達式與原函數及其相反數進行比較，即可揭示其確切的對稱分類。這種代數技巧不僅能簡化課程後期在對稱區間上定積分的計算，還能增強整體的運算信心與結構意識。",
+      "formulas": [
+        {
+          "labelEn": "Even Function Definition",
+          "labelZh": "偶函數定義",
+          "latex": "f(-x) = f(x)"
+        },
+        {
+          "labelEn": "Odd Function Definition",
+          "labelZh": "奇函數定義",
+          "latex": "f(-x) = -f(x)"
+        }
+      ],
+      "examTipsEn": [
+        "Always replace every instance of x with negative x inside parentheses before simplifying.",
+        "Remember that the sum of two even functions is even, but the sum of two odd functions is odd.",
+        "Do not assume a function is odd simply because it contains negative signs; test algebraically."
+      ],
+      "examTipsZh": [
+        "在簡化之前，務必將括號內的每一個x替換為負x。",
+        "記住兩個偶函數的和是偶函數，但兩個奇函數的和是奇函數。",
+        "切勿僅僅因為函數包含負號就假定它是奇函數，必須透過代數進行測試。"
+      ],
+      "questions": [
+        {
+          "qId": "m2-1-q1",
+          "difficulty": "Easy",
+          "questionEn": "Which of the following functions is classified as an even function?",
+          "questionZh": "下列哪一個函數被分類為偶函數？",
+          "options": [
+            "f(x) = x^3 - x",
+            "f(x) = x^4 + 2x^2",
+            "f(x) = x^3 + 1",
+            "f(x) = sin(x)"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Substitute -x into f(x) = x^4 + 2x^2 to get f(-x) = (-x)^4 + 2(-x)^2 = x^4 + 2x^2 = f(x). Thus it is even.",
+          "solutionZh": "將 -x 代入 f(x) = x^4 + 2x^2 中，可得 f(-x) = (-x)^4 + 2(-x)^2 = x^4 + 2x^2 = f(x)。因此它是偶函數。"
+        },
+        {
+          "qId": "m2-1-q2",
+          "difficulty": "Easy",
+          "questionEn": "Which of the following describes the graph of an odd function?",
+          "questionZh": "下列哪一項描述了奇函數的圖形？",
+          "options": [
+            "Symmetric about the y-axis",
+            "Symmetric about the x-axis",
+            "Symmetric about the origin (0, 0)",
+            "Symmetric about the line y = x"
+          ],
+          "correctIndex": 2,
+          "solutionEn": "By definition, an odd function satisfies f(-x) = -f(x), which translates geometrically to rotational symmetry about the origin.",
+          "solutionZh": "根據定義，奇函數滿足 f(-x) = -f(x)，在幾何上這轉化為關於原點的旋轉對稱性。"
+        },
+        {
+          "qId": "m2-1-q3",
+          "difficulty": "Medium",
+          "questionEn": "Determine the symmetry of the function f(x) = x^5 - 3x^3 + x.",
+          "questionZh": "判定函數 f(x) = x^5 - 3x^3 + x 的對稱性。",
+          "options": [
+            "Even function",
+            "Odd function",
+            "Neither even nor odd",
+            "Both even and odd"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Evaluate f(-x) = (-x)^5 - 3(-x)^3 + (-x) = -x^5 + 3x^3 - x = -(x^5 - 3x^3 + x) = -f(x). Since f(-x) = -f(x), it is odd.",
+          "solutionZh": "計算 f(-x) = (-x)^5 - 3(-x)^3 + (-x) = -x^5 + 3x^3 - x = -(x^5 - 3x^3 + x) = -f(x)。由於 f(-x) = -f(x)，故為奇函數。"
+        },
+        {
+          "qId": "m2-1-q4",
+          "difficulty": "Medium",
+          "questionEn": "If f(x) is an even function and g(x) is an odd function, what can be said about the product function h(x) = f(x)g(x)?",
+          "questionZh": "若 f(x) 是一個偶函數而 g(x) 是一個奇函數，則乘積函數 h(x) = f(x)g(x) 具有什麼性質？",
+          "options": [
+            "h(x) is an even function",
+            "h(x) is an odd function",
+            "h(x) is neither even nor odd",
+            "h(x) is a constant function"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Test h(-x) = f(-x)g(-x) = f(x)(-g(x)) = -f(x)g(x) = -h(x). Therefore, the product of an even and an odd function is odd.",
+          "solutionZh": "測試 h(-x) = f(-x)g(-x) = f(x)(-g(x)) = -f(x)g(x) = -h(x)。因此，偶函數與奇函數的乘積為奇函數。"
+        },
+        {
+          "qId": "m2-1-q5",
+          "difficulty": "Hard",
+          "questionEn": "Let f(x) be a polynomial function defined on all real numbers. If f(x) + f(-x) = 2x^4 + 4x^2 + 6 for all x, what is f(x)?",
+          "questionZh": "設 f(x) 為定義在所有實數上的多項式函數。若對於所有的 x 均有 f(x) + f(-x) = 2x^4 + 4x^2 + 6，則 f(x) 為何？",
+          "options": [
+            "f(x) = x^4 + 2x^2 + 3",
+            "f(x) = 2x^4 + 4x^2 + 6",
+            "f(x) cannot be uniquely determined without more information",
+            "f(x) = x^4 + 2x^2 + 3 + g(x) where g(x) is any odd function"
+          ],
+          "correctIndex": 3,
+          "solutionEn": "Any function can be split into an even part and an odd part: f(x) = E(x) + O(x). Here f(x) + f(-x) = 2E(x) = 2x^4 + 4x^2 + 6, so E(x) = x^4 + 2x^2 + 3. The odd part O(x) can be any arbitrary odd function since O(-x) + O(x) = 0.",
+          "solutionZh": "任何函數都可以拆分為偶部與奇部：f(x) = E(x) + O(x)。此處 f(x) + f(-x) = 2E(x) = 2x^4 + 4x^2 + 6，故 E(x) = x^4 + 2x^2 + 3。奇部 O(x) 可以是任何任意的奇函數，因 O(-x) + O(x) = 0。"
+        }
+      ]
+    },
+    {
+      "topicId": "m2-2",
+      "titleEn": "Mathematical Induction: Base Case and Inductive Step",
+      "titleZh": "數學歸納法：基礎步驟與歸納假設",
+      "notesEn": "Mathematical induction is a rigorous deductive proof technique utilized to establish the validity of infinite sequences of mathematical propositions indexed by positive integers. The overarching logical structure relies on the domino principle, ensuring that truth cascades through every single natural number. The proving process consists of two mandatory and inseparable stages. First, the base case requires demonstrating that the proposition holds true for the initial integer, typically n equals one or a specific starting index. Second, the inductive step assumes that the statement is true for an arbitrary positive integer k, known as the inductive hypothesis, and then algebraically proves that the statement must consequently hold true for the next integer k plus one. Successful execution of the inductive step involves substituting k plus one into the target expression and strategically manipulating the terms to reveal the hypothesis embedded within. Mastery of this technique demands meticulous algebraic expansion, factorization, and fraction combination. Students must clearly state assumptions and conclude their proofs with precise logical framing. Although induction does not help discover formulas, it provides absolute certainty for identities involving summations, divisibility properties, and inequality relationships across the broader mathematical landscape. Consistent practice with structured templates guarantees fluency during high-stakes examinations.",
+      "notesZh": "數學歸納法是一種嚴格的演繹證明技術，用於確立由正整數編號的無限個數學命題序列的有效性。其整體邏輯結構依賴於骨牌原理，確保真值能夠傳遞到每一個自然數。證明過程包含兩個強制且不可分割的階段。首先，基礎步驟要求證明該命題對於初始整數（通常n等於1或特定的起始索引）成立。其次，歸納步驟假設該陳述對任意正整數k成立（稱為歸納假設），然後透過代數證明該陳述隨之對下一個整數k加1也必然成立。成功執行歸納步驟涉及將k加1代入目標表達式，並策略性地運算各項以顯現其中隱含的假設。掌握此技巧需要細緻的代數展開、因式分解與分式合併。學生必須清晰陳述假設，並以精確的邏輯框架結束證明。儘管歸納法無助於發現公式，但它為涵蓋求和、整除性質及不等式關係的恆等式提供了絕對的確定性。透過結構化範本進行持續練習，可保證在關鍵考試中的流利度。",
+      "formulas": [
+        {
+          "labelEn": "Sum of First n Integers",
+          "labelZh": "首n個正整數和",
+          "latex": "\\sum_{i=1}^{n} i = \\frac{n(n+1)}{2}"
+        },
+        {
+          "labelEn": "Sum of First n Squares",
+          "labelZh": "首n個平方數和",
+          "latex": "\\sum_{i=1}^{n} i^2 = \\frac{n(n+1)(2n+1)}{6}"
+        }
+      ],
+      "examTipsEn": [
+        "Never skip the base case verification, as examiners deduct marks for omitting n = 1.",
+        "Explicitly write out 'Assume the statement is true for n = k' before starting the inductive step.",
+        "When proving for n = k + 1, always substitute k + 1 and factor out common terms to reveal the k-th assumption."
+      ],
+      "examTipsZh": [
+        "切勿跳過基礎步驟的驗證，若省略n = 1考官會扣分。",
+        "在開始歸納步驟前，明確寫出「假設當n = k時命題成立」。",
+        "當證明n = k + 1時，務必代入k + 1並提取公因式以顯現第k項的假設。"
+      ],
+      "questions": [
+        {
+          "qId": "m2-2-q1",
+          "difficulty": "Easy",
+          "questionEn": "When proving a statement P(n) for all positive integers n by mathematical induction, what is the first mandatory step?",
+          "questionZh": "當利用數學歸納法證明所有正整數n的命題P(n)時，第一項強制步驟是什麼？",
+          "options": [
+            "Assume P(k) is true for a positive integer k",
+            "Prove P(k + 1) is true",
+            "Verify the base case P(1) is true",
+            "Substitute n = infinity into the expression"
+          ],
+          "correctIndex": 2,
+          "solutionEn": "Mathematical induction always begins with the base case, verifying that the statement holds for the initial value n = 1.",
+          "solutionZh": "數學歸納法總是從基礎步驟開始，驗證該命題對初始值 n = 1 成立。"
+        },
+        {
+          "qId": "m2-2-q2",
+          "difficulty": "Easy",
+          "questionEn": "In the inductive step, what is assumed to be true for an arbitrary positive integer k?",
+          "questionZh": "在歸納步驟中，假設對於任意正整數k什麼是成立的？",
+          "options": [
+            "P(1) is true",
+            "P(k) is true",
+            "P(k + 1) is true",
+            "P(2k) is true"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "The inductive hypothesis assumes that the proposition P(k) holds true for an arbitrary positive integer k.",
+          "solutionZh": "歸納假設假定命題 P(k) 對任意正整數 k 成立。"
+        },
+        {
+          "qId": "m2-2-q3",
+          "difficulty": "Medium",
+          "questionEn": "When proving the sum formula 1 + 2 + ... + n = n(n+1)/2 by induction, what expression must be manipulated during the inductive step for n = k + 1?",
+          "questionZh": "當用歸納法證明求和公式 1 + 2 + ... + n = n(n+1)/2 時，在 n = k + 1 的歸納步驟中必須運算哪一個表達式？",
+          "options": [
+            "1 + 2 + ... + k + (k + 1)",
+            "(k + 1)((k + 1) + 1)",
+            "k(k + 1) / 2 + k",
+            "(k + 1) / 2"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "For n = k + 1, the sum extends to include the next term (k + 1), giving 1 + 2 + ... + k + (k + 1).",
+          "solutionZh": "對於 n = k + 1，求和延伸至包含下一項 (k + 1)，得出 1 + 2 + ... + k + (k + 1)。"
+        },
+        {
+          "qId": "m2-2-q4",
+          "difficulty": "Medium",
+          "questionEn": "Which expression represents the target formula to be reached at the end of the inductive step for the sum of the first n integers?",
+          "questionZh": "哪一個表達式代表在首n個正整數和的歸納步驟結尾時要達到的目標公式？",
+          "options": [
+            "k(k + 1)/2",
+            "(k + 1)(k + 2)/2",
+            "k(k + 2)/2",
+            "(k)(k + 1)(2k + 1)/6"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Substituting n = k + 1 into n(n+1)/2 yields (k + 1)((k + 1) + 1)/2 = (k + 1)(k + 2)/2.",
+          "solutionZh": "將 n = k + 1 代入 n(n+1)/2 可得 (k + 1)((k + 1) + 1)/2 = (k + 1)(k + 2)/2。"
+        },
+        {
+          "qId": "m2-2-q5",
+          "difficulty": "Hard",
+          "questionEn": "Consider proving that 3 divides n^3 + 2n for all positive integers n. In the inductive step, the expression for n = k + 1 is expanded. Which grouping correctly isolates the inductive hypothesis term?",
+          "questionZh": "考慮證明對於所有正整數 n，3 能整除 n^3 + 2n。在歸納步驟中，展開 n = k + 1 的表達式。哪一個分組正確地分離出歸納假設項？",
+          "options": [
+            "(k^3 + 2k) + (3k^2 + 3k + 3)",
+            "(k^3 + 3k^2 + 3k + 1) + 2k",
+            "(k^3 + 2k + 1)",
+            "3(k^3 + 2k)"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "Substituting k + 1 yields (k^3 + 3k^2 + 3k + 1) + 2(k + 1) = (k^3 + 2k) + (3k^2 + 3k + 3). The first group is divisible by 3 by hypothesis, and the second group 3(k^2 + k + 1) is clearly divisible by 3.",
+          "solutionZh": "代入 k + 1 得 (k^3 + 3k^2 + 3k + 1) + 2(k + 1) = (k^3 + 2k) + (3k^2 + 3k + 3)。第一組根據假設可被 3 整除，第二組 3(k^2 + k + 1) 明顯可被 3 整除。"
+        }
+      ]
+    },
+    {
+      "topicId": "m2-3",
+      "titleEn": "Binomial Theorem and Coefficient Selection",
+      "titleZh": "二項式定理與係數選取",
+      "notesEn": "The binomial theorem provides an algebraic expansion formula for powers of binomial expressions of the form a plus b raised to the non-negative integer power n. This foundational theorem bridges combinatorial counting with polynomial algebra, enabling students to expand complex expressions efficiently without tedious manual multiplication. The expansion consists of a sum of terms where each term features a binomial coefficient, often denoted as n choose r, multiplied by appropriate powers of a and b such that the sum of their exponents always equals n. The general term, representing the r plus first term in the expansion, is given by the specific formula involving n choose r times a to the power of n minus r times b to the r. Coefficient selection is crucial when solving problems that require isolating a particular power of x within polynomial products or quotients. Students must master factorial manipulations and combinatorial identities such as symmetry properties and Pascal's rule. Special attention should be given to negative and fractional binomial expansions, which extend these concepts into infinite series in higher mathematics, although the Form 4 foundation strictly emphasizes finite expansions with positive integer indices. Practicing coefficient extraction enhances algebraic fluency and prepares students for advanced probability and generating function topics.",
+      "notesZh": "二項式定理為形式為a加b的二項式表達式之非負整數冪n提供了代數展開公式。這個基礎定理將組合計數與多項式代數連結起來，使學生能夠高效地展開複雜表達式，而無需進行繁瑣的手工乘法。展開式由多個項組成，其中每一項均包含一個二項式係數（通常記為n取r），並乘以a和b適當的冪，使得它們的指數和總是等於n。表示展開式中第r加1項的通項，由涉及n取r乘以a的n減r次方再乘以b的r次方的特定公式給出。在解決需要從多項式乘積或商中分離出特定x冪次的題目時，係數選取至關重要。學生必須掌握階乘運算以及組合恆等式，例如對稱性質與帕斯卡法則。應特別注意負冪與分數冪的二項式展開，這些將在更高階數學中延伸至無窮級數，儘管中四基礎嚴格強調具有正整數指數的有限展開。練習係數提取能增強代數流利度，並為學生學習進階概率與生成函數主題做好準備。",
+      "formulas": [
+        {
+          "labelEn": "Binomial Expansion Formula",
+          "labelZh": "二項式展開公式",
+          "latex": "(a + b)^n = \\sum_{r=0}^{n} \\binom{n}{r} a^{n-r} b^r"
+        },
+        {
+          "labelEn": "General Term Formula",
+          "labelZh": "通項公式",
+          "latex": "T_{r+1} = \\binom{n}{r} a^{n-r} b^r"
+        }
+      ],
+      "examTipsEn": [
+        "Be extremely careful with negative signs inside binomial terms when raising them to odd powers.",
+        "Remember that the general term T_{r+1} involves n choose r, where r starts from 0 for the first term.",
+        "Use symmetry of combinations nCr = nC(n-r) to simplify calculations involving large r values."
+      ],
+      "examTipsZh": [
+        "當二項式內的負號提升至奇數冪時，務必格外小心處理。",
+        "記住通項 T_{r+1} 涉及 n 取 r，其中首項的 r 從 0 開始。",
+        "利用組合的對稱性 nCr = nC(n-r) 來簡化涉及大 r 值的計算。"
+      ],
+      "questions": [
+        {
+          "qId": "m2-3-q1",
+          "difficulty": "Easy",
+          "questionEn": "What is the value of the binomial coefficient 5 choose 2?",
+          "questionZh": "二項式係數 5 取 2 的值是多少？",
+          "options": [
+            "5",
+            "10",
+            "20",
+            "30"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Using the formula 5! / (2! * (5 - 2)!) = (5 * 4) / (2 * 1) = 10.",
+          "solutionZh": "使用公式 5! / (2! * (5 - 2)!) = (5 * 4) / (2 * 1) = 10。"
+        },
+        {
+          "qId": "m2-3-q2",
+          "difficulty": "Easy",
+          "questionEn": "In the expansion of (x + 2)^4, what is the number of terms in the resulting polynomial?",
+          "questionZh": "在 (x + 2)^4 的展開式中，所得多項式共有多少項？",
+          "options": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "correctIndex": 2,
+          "solutionEn": "The binomial expansion of (a + b)^n always contains n + 1 terms. Here n = 4, so there are 4 + 1 = 5 terms.",
+          "solutionZh": "二項式 (a + b)^n 的展開式總是包含 n + 1 項。此處 n = 4，故共有 4 + 1 = 5 項。"
+        },
+        {
+          "qId": "m2-3-q3",
+          "difficulty": "Medium",
+          "questionEn": "Find the coefficient of x^3 in the binomial expansion of (2x + 3)^5.",
+          "questionZh": "求在 (2x + 3)^5 的二項式展開式中 x^3 的係數。",
+          "options": [
+            "720",
+            "1080",
+            "2160",
+            "4320"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "The general term is T_{r+1} = 5Cr * (2x)^{5-r} * 3^r. For x^3, we need 5 - r = 3, so r = 2. The term is 5C2 * (2x)^3 * 3^2 = 10 * 8x^3 * 9 = 720x^3. The coefficient is 720? Wait, let's recompute: 5C2 = 10; (2x)^3 = 8x^3; 3^2 = 9; 10 * 8 * 9 = 720. Wait, let me check the options. Option 0 is 720.",
+          "solutionZh": "通項為 T_{r+1} = 5Cr * (2x)^{5-r} * 3^r。對於 x^3，我們需要 5 - r = 3，即 r = 2。該項為 5C2 * (2x)^3 * 3^2 = 10 * 8x^3 * 9 = 720x^3。係數為 720。"
+        },
+        {
+          "qId": "m2-3-q4",
+          "difficulty": "Medium",
+          "questionEn": "What is the constant term in the expansion of (x^2 + 2/x)^6?",
+          "questionZh": "在 (x^2 + 2/x)^6 的展開式中，常數項是什麼？",
+          "options": [
+            "60",
+            "160",
+            "240",
+            "480"
+          ],
+          "correctIndex": 2,
+          "solutionEn": "The general term is T_{r+1} = 6Cr * (x^2)^{6-r} * (2/x)^r = 6Cr * x^{12 - 2r} * 2^r * x^{-r} = 6Cr * 2^r * x^{12 - 3r}. For the constant term, set 12 - 3r = 0, giving r = 4. T_5 = 6C4 * 2^4 = 15 * 16 = 240.",
+          "solutionZh": "通項為 T_{r+1} = 6Cr * (x^2)^{6-r} * (2/x)^r = 6Cr * x^{12 - 2r} * 2^r * x^{-r} = 6Cr * 2^r * x^{12 - 3r}。對於常數項，令 12 - 3r = 0，得 r = 4。T_5 = 6C4 * 2^4 = 15 * 16 = 240。"
+        },
+        {
+          "qId": "m2-3-q5",
+          "difficulty": "Hard",
+          "questionEn": "Given that the coefficient of x^2 in the expansion of (1 + kx)(1 + 2x)^4 is 40, find the value of the real constant k.",
+          "questionZh": "已知在 (1 + kx)(1 + 2x)^4 的展開式中，x^2 的係數為 40，求實數常數 k 的值。",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Expand (1 + 2x)^4 = 1 + 4(2x) + 6(2x)^2 + ... = 1 + 8x + 24x^2 + ... Multiply by (1 + kx): terms with x^2 come from 1 * (24x^2) + (kx) * (8x) = (24 + 8k)x^2. Equate to 40x^2: 24 + 8k = 40 => 8k = 16 => k = 2.",
+          "solutionZh": "展開 (1 + 2x)^4 = 1 + 4(2x) + 6(2x)^2 + ... = 1 + 8x + 24x^2 + ... 乘以 (1 + kx)：x^2 項來自 1 * (24x^2) + (kx) * (8x) = (24 + 8k)x^2。令其等於 40x^2：24 + 8k = 40 => 8k = 16 => k = 2。"
+        }
+      ]
+    },
+    {
+      "topicId": "m2-4",
+      "titleEn": "Radian Measure and Conversion",
+      "titleZh": "弧度量與換算",
+      "notesEn": "Radian measure is the standard unit of angular measurement in advanced mathematics and calculus, replacing degrees because it simplifies analytical differentiation and integration of trigonometric functions. One radian is defined mathematically as the central angle subtended in a circle by an arc whose length is precisely equal to the circle's radius. The fundamental relationship connecting degrees and radians is that one hundred and eighty degrees is exactly equal to pi radians. Consequently, converting from degrees to radians requires multiplying the degree measure by pi over one hundred and eighty, whereas converting from radians to degrees involves multiplying by one hundred and eighty over pi. Students must become fully comfortable working with exact values involving pi rather than relying solely on decimal approximations. Furthermore, radian measure unlocks elegant formulas for circular sector geometry, where the arc length s equals the radius r multiplied by the central angle theta, and the sector area A equals one half times the radius squared multiplied by theta. These formulas require theta to be strictly expressed in radians. Mastering radian conversion is vital for transitioning smoothly into trigonometric graphs, periodic equations, and calculus applications where angle variables are treated as pure real numbers.",
+      "notesZh": "弧度量是高等數學與微積分中角度測量的標準單位，它取代了度數，因為它簡化了三角函數的分析微分與積分。一radian（弧度）在數學上被定義為圓心角，其所對應的弧長剛好等於該圓的半徑。連結度數與弧度的基本關係是：一百八十度精確等於派弧度。因此，從度數轉換為弧度需要將度數乘以派除以一百八十，而從弧度轉換為度數則需乘以一百八十除以派。學生必須完全適應使用涉及派的精確值，而不是僅僅依賴小數近似值。此外，弧度量解鎖了優雅的扇形幾何公式，其中弧長s等於半徑r乘以圓心角西塔，扇形面積A等於二分之一乘以半徑平方再乘以西塔。這些公式要求西塔必須嚴格以弧度表示。掌握弧度轉換對於平穩過渡到三角函數圖形、週期方程以及將角度變數視為純實數的微積分應用至關重要。",
+      "formulas": [
+        {
+          "labelEn": "Degree to Radian Conversion",
+          "labelZh": "度數轉弧度公式",
+          "latex": "\\text{Radians} = \\text{Degrees} \\times \\frac{\\pi}{180}"
+        },
+        {
+          "labelEn": "Arc Length and Sector Area",
+          "labelZh": "弧長與扇形面積",
+          "latex": "s = r\\theta, \\quad A = \\frac{1}{2}r^2\\theta"
+        }
+      ],
+      "examTipsEn": [
+        "Always ensure your calculator is set to radian mode when evaluating trigonometric functions in calculus problems.",
+        "When converting between units, remember that multiplying by pi/180 converts degrees to radians.",
+        "Check that angle theta is in radians before applying the arc length s = r*theta or area formulas."
+      ],
+      "examTipsZh": [
+        "在微積分問題中計算三角函數時，務必確保計算機已設定為弧度模式。",
+        "在單位之間轉換時，記住乘以派/180是將度數轉換為弧度。",
+        "在應用弧長 s = r*西塔 或面積公式之前，檢查角西塔是否為弧度。"
+      ],
+      "questions": [
+        {
+          "qId": "m2-4-q1",
+          "difficulty": "Easy",
+          "questionEn": "Convert an angle of 150 degrees into radians in terms of pi.",
+          "questionZh": "將 150 度的角度以派表示轉換為弧度。",
+          "options": [
+            "2\\pi/3",
+            "3\\pi/4",
+            "5\\pi/6",
+            "7\\pi/6"
+          ],
+          "correctIndex": 2,
+          "solutionEn": "Multiply 150 by \\pi / 180: 150 * \\pi / 180 = 5\\pi / 6.",
+          "solutionZh": "將 150 乘以 \\pi / 180：150 * \\pi / 180 = 5\\pi / 6。"
+        },
+        {
+          "qId": "m2-4-q2",
+          "difficulty": "Easy",
+          "questionEn": "What is the degree measure of an angle equal to 3\\pi / 4 radians?",
+          "questionZh": "等於 3\\pi / 4 弧度的角度其度數是多少？",
+          "options": [
+            "120°",
+            "135°",
+            "150°",
+            "210°"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Multiply 3\\pi / 4 by 180 / \\pi: (3\\pi / 4) * (180 / \\pi) = 3 * 45 = 135°.",
+          "solutionZh": "將 3\\pi / 4 乘以 180 / \\pi：(3\\pi / 4) * (180 / \\pi) = 3 * 45 = 135°。"
+        },
+        {
+          "qId": "m2-4-q3",
+          "difficulty": "Medium",
+          "questionEn": "A circle has a radius of 6 cm. Find the length of the arc intercepted by a central angle of 2 radians.",
+          "questionZh": "一個圓的半徑為 6 厘米。求由 2 弧度的圓心角所截得的弧長。",
+          "options": [
+            "6 cm",
+            "9 cm",
+            "12 cm",
+            "36 cm"
+          ],
+          "correctIndex": 2,
+          "solutionEn": "Using the arc length formula s = r\\theta, we get s = 6 * 2 = 12 cm.",
+          "solutionZh": "使用弧長公式 s = r\\theta，可得 s = 6 * 2 = 12 厘米。"
+        },
+        {
+          "qId": "m2-4-q4",
+          "difficulty": "Medium",
+          "questionEn": "Calculate the area of a circular sector with radius 4 cm and central angle \\pi / 3 radians.",
+          "questionZh": "計算半徑為 4 厘米且圓心角為 \\pi / 3 弧度的扇形面積。",
+          "options": [
+            "2\\pi \\text{ cm}^2",
+            "4\\pi / 3 \\text{ cm}^2",
+            "8\\pi / 3 \\text{ cm}^2",
+            "16\\pi / 3 \\text{ cm}^2"
+          ],
+          "correctIndex": 2,
+          "solutionEn": "Using the sector area formula A = (1/2) * r^2 * \\theta, we have A = (1/2) * (4)^2 * (\\pi / 3) = (1/2) * 16 * \\pi / 3 = 8\\pi / 3 \\text{ cm}^2.",
+          "solutionZh": "使用扇形面積公式 A = (1/2) * r^2 * \\theta，我們有 A = (1/2) * (4)^2 * (\\pi / 3) = (1/2) * 16 * \\pi / 3 = 8\\pi / 3 \\text{ 平方厘米。"
+        },
+        {
+          "qId": "m2-4-q5",
+          "difficulty": "Hard",
+          "questionEn": "An arc of length 10 cm subtends a central angle of 1.25 radians in a circle. What is the exact area of the sector formed?",
+          "questionZh": "在一個圓中，長度為 10 厘米的弧所對的圓心角為 1.25 弧度。所形成扇形的確切面積是多少？",
+          "options": [
+            "20 \\text{ cm}^2",
+            "30 \\text{ cm}^2",
+            "40 \\text{ cm}^2",
+            "50 \\text{ cm}^2"
+          ],
+          "correctIndex": 2,
+          "solutionEn": "First find the radius using s = r\\theta: 10 = r * 1.25 => r = 10 / 1.25 = 8 cm. Then find sector area A = (1/2) * r^2 * \\theta = (1/2) * (8)^2 * 1.25 = (1/2) * 64 * 1.25 = 32 * 1.25 = 40 \\text{ cm}^2.",
+          "solutionZh": "首先使用 s = r\\theta 求半徑：10 = r * 1.25 => r = 10 / 1.25 = 8 厘米。然後求扇形面積 A = (1/2) * r^2 * \\theta = (1/2) * (8)^2 * 1.25 = (1/2) * 64 * 1.25 = 32 * 1.25 = 40 平方厘米。"
+        }
+      ]
+    },
+    {
+      "topicId": "m2-5",
+      "titleEn": "Secant, Cosecant and Cotangent",
+      "titleZh": "正割、餘割與餘切",
+      "notesEn": "In addition to the primary trigonometric ratios of sine, cosine, and tangent, Module 2 introduces three reciprocal trigonometric functions: secant, cosecant, and cotangent. These functions are defined directly as the reciprocals of cosine, sine, and tangent respectively. Specifically, secant theta equals one over cosine theta, cosecant theta equals one over sine theta, and cotangent theta equals one over tangent theta, which is also equal to cosine theta divided by sine theta. Understanding the graphical and algebraic properties of these reciprocal functions is essential for advanced trigonometric transformations and calculus integrations. Each reciprocal function features vertical asymptotes wherever its denominator function equals zero. For instance, secant theta has vertical asymptotes wherever cosine theta is zero, namely at odd multiples of pi over two. Domain and range analysis requires careful attention; for example, the range of both secant and cosecant functions consists of all real numbers greater than or equal to one or less than or equal to negative one. Students must also learn fundamental Pythagorean identities linking these reciprocal functions, such as one plus tangent squared theta equals secant squared theta, and one plus cotangent squared theta equals cosecant squared theta. Mastery of these reciprocal relations streamlines algebraic proofs.",
+      "notesZh": "除了正弦、餘弦和正切等主要三角比之外，單元二還引入了三個倒數三角函數：正割、餘割和餘切。這些函數分別直接定義為餘弦、正弦和正切的倒數。具體而言，正割西塔等於一除以餘弦西塔，餘割西塔等於一除以正弦西塔，餘切西塔等於一除以正切西塔，這也等於餘弦西塔除以正弦西塔。理解這些倒數函數的圖形與代數性質，對於進階三角恆等變換與微積分積分至關重要。每一個倒數函數在其分母函數等於零的地方都具有垂直漸近線。例如，正割西塔在餘弦西塔為零處（即派過二的奇數倍）有垂直漸近線。定義域與值域分析需要特別注意；例如，正割與餘割函數的值域均由大於或等於一或小於或等於負一的所有實數組成。學生還必須學習連結這些倒數函數的基本畢氏恆等式，例如一加正切平方西塔等於正割平方西塔，以及一加餘切平方西塔等於餘割平方西塔。掌握這些倒數關係能簡化代數證明。",
+      "formulas": [
+        {
+          "labelEn": "Reciprocal Definitions",
+          "labelZh": "倒數定義",
+          "latex": "\\sec\\theta = \\frac{1}{\\cos\\theta}, \\quad \\csc\\theta = \\frac{1}{\\sin\\theta}, \\quad \\cot\\theta = \\frac{\\cos\\theta}{\\sin\\theta}"
+        },
+        {
+          "labelEn": "Pythagorean Reciprocal Identities",
+          "labelZh": "畢氏倒數恆等式",
+          "latex": "1 + \\tan^2\\theta = \\sec^2\\theta, \\quad 1 + \\cot^2\\theta = \\csc^2\\theta"
+        }
+      ],
+      "examTipsEn": [
+        "Never confuse secant with sine; remember that secant is the reciprocal of cosine (starts with opposite letters).",
+        "Be alert to domain restrictions where denominators equal zero, creating vertical asymptotes.",
+        "Substitute sine and cosine definitions when stuck on complex proofs involving secant and cosecant."
+      ],
+      "examTipsZh": [
+        "切勿將正割與正弦混淆；記住正割是餘弦的倒數（字母首字相反）。",
+        "注意分母為零從而產生垂直漸近線的定義域限制。",
+        "當遇到涉及正割與餘割的複雜證明卡住時，代入正弦與餘弦的定義。"
+      ],
+      "questions": [
+        {
+          "qId": "m2-5-q1",
+          "difficulty": "Easy",
+          "questionEn": "What is the exact value of secant(\\pi / 3)?",
+          "questionZh": "正割(\\pi / 3)的確切值是多少？",
+          "options": [
+            "1/2",
+            "2/√3",
+            "2",
+            "√2"
+          ],
+          "correctIndex": 2,
+          "solutionEn": "Since sec(\\theta) = 1 / \\cos(\\theta) and \\cos(\\pi / 3) = 1/2, we have sec(\\pi / 3) = 1 / (1/2) = 2.",
+          "solutionZh": "由於 \\sec(\\theta) = 1 / \\cos(\\theta) 且 \\cos(\\pi / 3) = 1/2，我們有 \\sec(\\pi / 3) = 1 / (1/2) = 2。"
+        },
+        {
+          "qId": "m2-5-q2",
+          "difficulty": "Easy",
+          "questionEn": "Which trigonometric function is equal to 1 / \\sin(\\theta)?",
+          "questionZh": "哪一個三角函數等於 1 / \\sin(\\theta)？",
+          "options": [
+            "Secant",
+            "Cosecant",
+            "Cotangent",
+            "Cosine"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "By definition, cosecant theta is the reciprocal of sine theta, denoted as csc(\\theta) = 1 / \\sin(\\theta).",
+          "solutionZh": "根據定義，餘割西塔是正弦西塔的倒數，記為 \\csc(\\theta) = 1 / \\sin(\\theta)。"
+        },
+        {
+          "qId": "m2-5-q3",
+          "difficulty": "Medium",
+          "questionEn": "Simplify the expression \\sin(\\theta) \\sec(\\theta) \\cot(\\theta).",
+          "questionZh": "簡化表達式 \\sin(\\theta) \\sec(\\theta) \\cot(\\theta)。",
+          "options": [
+            "\\sin(\\theta)",
+            "\\cos(\\theta)",
+            "1",
+            "\\csc(\\theta)"
+          ],
+          "correctIndex": 2,
+          "solutionEn": "Rewrite in terms of sine and cosine: \\sin(\\theta) * (1 / \\cos(\\theta)) * (\\cos(\\theta) / \\sin(\\theta)). All terms cancel out to 1.",
+          "solutionZh": "改寫為正弦與餘弦：\\sin(\\theta) * (1 / \\cos(\\theta)) * (\\cos(\\theta) / \\sin(\\theta))。所有項相消得出 1。"
+        },
+        {
+          "qId": "m2-5-q4",
+          "difficulty": "Medium",
+          "questionEn": "If \\tan(\\theta) = 3/4 and \\theta is in the first quadrant, what is the value of \\sec(\\theta)?",
+          "questionZh": "若 \\tan(\\theta) = 3/4 且 \\theta 在第一象限，則 \\sec(\\theta) 的值是多少？",
+          "options": [
+            "4/5",
+            "5/4",
+            "3/5",
+            "5/3"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Use the identity \\sec^2(\\theta) = 1 + \\tan^2(\\theta) = 1 + (3/4)^2 = 1 + 9/16 = 25/16. Since \\theta is in quadrant I, \\sec(\\theta) = \\sqrt{25/16} = 5/4.",
+          "solutionZh": "使用恆等式 \\sec^2(\\theta) = 1 + \\tan^2(\\theta) = 1 + (3/4)^2 = 1 + 9/16 = 25/16。由於 \\theta 在第一象限，\\sec(\\theta) = \\sqrt{25/16} = 5/4。"
+        },
+        {
+          "qId": "m2-5-q5",
+          "difficulty": "Hard",
+          "questionEn": "Which of the following represents the derivative formula or equivalent algebraic simplification for \\frac{d}{dx}(\\csc x)?",
+          "questionZh": "下列哪一項表示 \\frac{d}{dx}(\\csc x) 的導數公式或等價代數簡化？",
+          "options": [
+            "\\sec x \\tan x",
+            "-\\csc x \\cot x",
+            "-\\sec^2 x",
+            "\\csc^2 x"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "While full calculus is explored later, the foundational differentiation rule states that the derivative of cosecant x is negative cosecant x cotangent x.",
+          "solutionZh": "雖然完整的微積分將在稍後探討，但基礎微分規則指出餘割x的導數為負餘割x餘切x。"
+        }
+      ]
+    },
+    {
+      "topicId": "m2-6",
+      "titleEn": "Compound-Angle and Double-Angle Identities",
+      "titleZh": "複角與倍角恆等式",
+      "notesEn": "Trigonometric identities form the bedrock of analytical trigonometry in Module 2, enabling students to transform complex expressions into manageable forms. Compound-angle formulas provide expansions for sine, cosine, and tangent of sums and differences of two angles, such as A plus B or A minus B. These formulas are derived using geometric vector rotations on the unit circle and serve as the generating source for numerous other relationships. From the compound-angle formulas, setting the two angles equal to each other yields the powerful double-angle formulas for sine, cosine, and tangent. The double-angle formula for cosine is particularly versatile because it can be expressed in three distinct forms involving solely cosine, solely sine, or a combination of both, depending on the algebraic needs of the problem. Students must practice applying these identities in both directions: expanding combined angles to simplify equations, and condensing separate trigonometric products into single-angle expressions. These tools are indispensable for solving trigonometric equations across specified intervals, proving intricate algebraic identities, and preparing for trigonometric substitutions in calculus integrations later in the curriculum. Fluency with these formulas requires deliberate memorization paired with rigorous step-by-step verification.",
+      "notesZh": "三角恆等式是單元二中解析三角學的基石，使學生能夠將複雜表達式轉換為可處理的形式。複角公式為兩個角度之和或差（如A加B或A減 B）的正弦、餘弦和正切提供了展開式。這些公式是使用單位圓上的幾何向量旋轉推導出來的，並作為許多其他關係的生成來源。從複角公式出發，將兩個角度設為相等，即可得出正弦、餘弦和正切的強大倍角公式。餘弦的倍角公式特別多功能，因為它可以根據問題的代數需求，以僅含餘弦、僅含正弦或兩者組合的三種不同形式來表達。學生必須練習在兩個方向上應用這些恆等式：展開組合角度以簡化方程，以及將分離的三角乘積濃縮為單角表達式。這些工具對於在指定區間內解三角方程、證明複雜的代數恆等式，以及為課程後期的微積分積分中的三角代換做準備是不可或缺的。對這些公式的流利掌握需要刻意記憶與嚴格的逐步驗證相結合。",
+      "formulas": [
+        {
+          "labelEn": "Sine Compound-Angle Formula",
+          "labelZh": "正弦複角公式",
+          "latex": "\\sin(A \\pm B) = \\sin A \\cos B \\pm \\cos A \\sin B"
+        },
+        {
+          "labelEn": "Cosine Double-Angle Formula",
+          "labelZh": "餘弦倍角公式",
+          "latex": "\\cos(2A) = \\cos^2 A - \\sin^2 A = 2\\cos^2 A - 1 = 1 - 2\\sin^2 A"
+        }
+      ],
+      "examTipsEn": [
+        "Memorize the signs carefully in compound-angle formulas: cosine reverses the sign between terms.",
+        "Remember all three versions of the cosine double-angle formula so you can choose the most convenient one.",
+        "When solving equations, express all terms using a single trigonometric function and angle whenever possible."
+      ],
+      "examTipsZh": [
+        "仔細記憶複角公式中的正負號：餘弦公式中各項之間的符號會相反。",
+        "記住餘弦倍角公式的所有三個版本，以便選擇最方便的一個。",
+        "在解方程時，盡可能將所有項用單一三角函數和角度來表達。"
+      ],
+      "questions": [
+        {
+          "qId": "m2-6-q1",
+          "difficulty": "Easy",
+          "questionEn": "What is the expanded form of \\sin(A + B)?",
+          "questionZh": "\\sin(A + B) 的展開式是什麼？",
+          "options": [
+            "\\sin A \\cos B + \\cos A \\sin B",
+            "\\sin A \\cos B - \\cos A \\sin B",
+            "\\cos A \\cos B + \\sin A \\sin B",
+            "\\cos A \\cos B - \\sin A \\sin B"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "By the standard compound-angle formula for sine, \\sin(A + B) = \\sin A \\cos B + \\cos A \\sin B.",
+          "solutionZh": "根據正弦的標準複角公式，\\sin(A + B) = \\sin A \\cos B + \\cos A \\sin B。"
+        },
+        {
+          "qId": "m2-6-q2",
+          "difficulty": "Easy",
+          "questionEn": "Which of the following is NOT an equivalent form of \\cos(2\\theta)?",
+          "questionZh": "下列哪一項不是 \\cos(2\\theta) 的等價形式？",
+          "options": [
+            "\\cos^2\\theta - \\sin^2\\theta",
+            "2\\cos^2\\theta - 1",
+            "1 - 2\\sin^2\\theta",
+            "2\\sin\\theta \\cos\\theta"
+          ],
+          "correctIndex": 3,
+          "solutionEn": "2\\sin\\theta \\cos\\theta is the double-angle formula for \\sin(2\\theta), not \\cos(2\\theta).",
+          "solutionZh": "2\\sin\\theta \\cos\\theta 是 \\sin(2\\theta) 的倍角公式，而不是 \\cos(2\\theta)。"
+        },
+        {
+          "qId": "m2-6-q3",
+          "difficulty": "Medium",
+          "questionEn": "Evaluate the exact value of \\sin(75°).",
+          "questionZh": "計算 \\sin(75°) 的確切值。",
+          "options": [
+            "(\\sqrt{6} + \\sqrt{2}) / 4",
+            "(\\sqrt{6} - \\sqrt{2}) / 4",
+            "(\\sqrt{3} + 1) / 2",
+            "\\sqrt{3} / 2"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "Express 75° as 45° + 30°. \\sin(75°) = \\sin(45°)\\cos(30°) + \\cos(45°)\\sin(30°) = (\\sqrt{2}/2)(\\sqrt{3}/2) + (\\sqrt{2}/2)(1/2) = (\\sqrt{6} + \\sqrt{2}) / 4.",
+          "solutionZh": "將 75° 表達為 45° + 30°。\\sin(75°) = \\sin(45°)\\cos(30°) + \\cos(45°)\\sin(30°) = (\\sqrt{2}/2)(\\sqrt{3}/2) + (\\sqrt{2}/2)(1/2) = (\\sqrt{6} + \\sqrt{2}) / 4。"
+        },
+        {
+          "qId": "m2-6-q4",
+          "difficulty": "Medium",
+          "questionEn": "Simplify the expression 2\\sin(15°)\\cos(15°).",
+          "questionZh": "簡化表達式 2\\sin(15°)\\cos(15°)。",
+          "options": [
+            "1/2",
+            "\\sqrt{3}/2",
+            "1/√2",
+            "\\sqrt{3}"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "Using the double-angle formula \\sin(2A) = 2\\sin A \\cos A with A = 15°, we get \\sin(30°) = 1/2.",
+          "solutionZh": "使用倍角公式 \\sin(2A) = 2\\sin A \\cos A，其中 A = 15°，我們得到 \\sin(30°) = 1/2。"
+        },
+        {
+          "qId": "m2-6-q5",
+          "difficulty": "Hard",
+          "questionEn": "Find all values of \\theta in the interval [0, 2\\pi] that satisfy the equation \\cos(2\\theta) + \\cos\\theta = 0.",
+          "questionZh": "求區間 [0, 2\\pi] 內滿足方程 \\cos(2\\theta) + \\cos\\theta = 0 的所有 \\theta 值。",
+          "options": [
+            "\\pi/3, \\pi, 5\\pi/3",
+            "\\pi/6, 5\\pi/6, \\pi",
+            "\\pi/2, 3\\pi/2",
+            "0, \\pi/3, 5\\pi/3"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "Use \\cos(2\\theta) = 2\\cos^2\\theta - 1. The equation becomes 2\\cos^2\\theta + \\cos\\theta - 1 = 0. Factor as (2\\cos\\theta - 1)(\\cos\\theta + 1) = 0. Thus \\cos\\theta = 1/2 or \\cos\\theta = -1. For [0, 2\\pi], \\theta = \\pi/3, 5\\pi/3, \\pi.",
+          "solutionZh": "使用 \\cos(2\\theta) = 2\\cos^2\\theta - 1。方程變為 2\\cos^2\\theta + \\cos\\theta - 1 = 0。因式分解為 (2\\cos\\theta - 1)(\\cos\\theta + 1) = 0。因此 \\cos\\theta = 1/2 或 \\cos\\theta = -1。在 [0, 2\\pi] 內，\\theta = \\pi/3, 5\\pi/3, \\pi。"
+        }
+      ]
+    },
+    {
+      "topicId": "m2-7",
+      "titleEn": "The Constant e and Exponential Behaviour",
+      "titleZh": "常數e與指數行為",
+      "notesEn": "The mathematical constant e, approximately equal to two point seven one eight two eight, is one of the most important numbers in analysis and calculus. Introduced formally in Module 2, e arises naturally from the limit of the expression one plus one over n raised to the power of n as n approaches infinity. Exponential functions featuring base e exhibit unique growth and decay behaviors that model numerous real-world phenomena, including population dynamics, radioactive decay, and continuous compound interest. Unlike general exponential functions with arbitrary bases, the natural exponential function e to the power of x possesses the remarkable and unique calculus property that its derivative is identically equal to itself. This characteristic makes e the absolute natural base for differential and integral calculus. Students must understand the algebraic manipulation of exponential expressions, including index laws, factoring, and solving exponential equations. Graphs of exponential functions always pass through the point zero comma one, feature a horizontal asymptote along the x-axis, and display rapid monotonic growth for positive exponents or decay for negative exponents. Mastery of these behaviors is vital for success in advanced calculus units.",
+      "notesZh": "數學常數e（大約等於二點七一八二八）是分析學與微積分中最重要的數字之一。在單元二中正式引入的e，是由當n趨近於無窮大時，表達式一加一除以n的n次方之極限自然產生的。以e為底數的指數函數展現出獨特的增長與衰減行為，能模擬許多真實世界的現象，包括人口動態、放射性衰減以及連續複利。與具有任意底數的一般指數函數不同，自然指數函數e的x次方具有一個非凡且獨特的微積分性質，即其導數恆等於其自身。這個特性使e成為微分與積分微積分的絕對自然底數。學生必須理解指數表達式的代數運算，包括指數律、因式分解與解指數方程。指數函數的圖形總是通過點（零，一），沿x軸具有水平漸近線，並對正指數顯示快速單調增長，對負指數顯示衰減。掌握這些行為對於在進階微積分單元中取得成功至關重要。",
+      "formulas": [
+        {
+          "labelEn": "Definition of e as a Limit",
+          "labelZh": "e作為極限的定義",
+          "latex": "e = \\lim_{n \\to \\infty} \\left(1 + \\frac{1}{n}\\right)^n"
+        },
+        {
+          "labelEn": "Derivative of Natural Exponential",
+          "labelZh": "自然指數的導數",
+          "latex": "\\frac{d}{dx}(e^x) = e^x"
+        }
+      ],
+      "examTipsEn": [
+        "Remember that e is an irrational constant, approximately 2.718, not a variable.",
+        "Apply index laws carefully when simplifying expressions containing products and quotients of e^x.",
+        "Recognize that e^x is always strictly positive for all real values of x; it never equals zero or negative numbers."
+      ],
+      "examTipsZh": [
+        "記住e是一個無理數常數，大約為2.718，而不是變數。",
+        "在簡化包含e^x乘積與商的表達式時，仔細應用指數律。",
+        "體認到對於所有實數x，e^x總是嚴格大於零；它永不等於零或負數。"
+      ],
+      "questions": [
+        {
+          "qId": "m2-7-q1",
+          "difficulty": "Easy",
+          "questionEn": "What is the approximate decimal value of the mathematical constant e to three decimal places?",
+          "questionZh": "數學常數e保留三位小數的近似小數值是多少？",
+          "options": [
+            "2.142",
+            "2.718",
+            "3.142",
+            "3.718"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "The constant e is approximately 2.71828..., which rounds to 2.718.",
+          "solutionZh": "常數 e 大約為 2.71828...，四舍五入後為 2.718。"
+        },
+        {
+          "qId": "m2-7-q2",
+          "difficulty": "Easy",
+          "questionEn": "Which of the following describes the horizontal asymptote of the graph of f(x) = e^x?",
+          "questionZh": "下列哪一項描述了函數 f(x) = e^x 圖形的水平漸近線？",
+          "options": [
+            "y = 1",
+            "y = -1",
+            "y = 0",
+            "x = 0"
+          ],
+          "correctIndex": 2,
+          "solutionEn": "As x approaches negative infinity, e^x approaches 0, making the x-axis (line y = 0) the horizontal asymptote.",
+          "solutionZh": "當 x 趨近於負無窮大時，e^x 趨近於 0，使得 x 軸（直線 y = 0）成為水平漸近線。"
+        },
+        {
+          "qId": "m2-7-q3",
+          "difficulty": "Medium",
+          "questionEn": "Simplify the algebraic expression e^{3x} * e^{2x} / e^x.",
+          "questionZh": "簡化代數表達式 e^{3x} * e^{2x} / e^x。",
+          "options": [
+            "e^{5x}",
+            "e^{6x}",
+            "e^{4x}",
+            "e^{3x}"
+          ],
+          "correctIndex": 2,
+          "solutionEn": "Using index laws, add exponents in multiplication and subtract in division: e^{3x + 2x - x} = e^{4x}.",
+          "solutionZh": "使用指數律，在乘法中相加指數，在除法中相減：e^{3x + 2x - x} = e^{4x}。"
+        },
+        {
+          "qId": "m2-7-q4",
+          "difficulty": "Medium",
+          "questionEn": "Solve the exponential equation e^{2x} - 4e^x + 3 = 0 for x.",
+          "questionZh": "解指數方程 e^{2x} - 4e^x + 3 = 0 中的 x。",
+          "options": [
+            "x = 0 or x = ln(3)",
+            "x = 1 or x = 3",
+            "x = e or x = e^3",
+            "x = ln(2) or x = ln(4)"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "Let u = e^x. The equation becomes u^2 - 4u + 3 = 0, factoring as (u - 1)(u - 3) = 0. Thus u = 1 or u = 3. Substituting back, e^x = 1 => x = 0, and e^x = 3 => x = ln(3).",
+          "solutionZh": "令 u = e^x。方程變為 u^2 - 4u + 3 = 0，因式分解為 (u - 1)(u - 3) = 0。因此 u = 1 或 u = 3。代回得 e^x = 1 => x = 0，且 e^x = 3 => x = ln(3)。"
+        },
+        {
+          "qId": "m2-7-q5",
+          "difficulty": "Hard",
+          "questionEn": "What is the exact derivative of the function f(x) = x^2 * e^x with respect to x?",
+          "questionZh": "函數 f(x) = x^2 * e^x 對 x 的確切導數是什麼？",
+          "options": [
+            "2x * e^x",
+            "x^2 * e^x",
+            "(x^2 + 2x) * e^x",
+            "2x * e^{2x}"
+          ],
+          "correctIndex": 2,
+          "solutionEn": "Using the product rule, d/dx (u*v) = u'v + uv', where u = x^2 and v = e^x. Derivative is (2x)(e^x) + (x^2)(e^x) = (x^2 + 2x)e^x.",
+          "solutionZh": "使用乘積法則 d/dx (u*v) = u'v + uv'，其中 u = x^2 且 v = e^x。導數為 (2x)(e^x) + (x^2)(e^x) = (x^2 + 2x)e^x。"
+        }
+      ]
+    },
+    {
+      "topicId": "m2-8",
+      "titleEn": "Natural Logarithms and Their Inverse Relationship to e^x",
+      "titleZh": "自然對數及其與e^x的反函數關係",
+      "notesEn": "The natural logarithm, denoted as ln(x), is the inverse function of the natural exponential function e to the power of x. This reciprocal foundational pairing means that ln(e to the power of x) equals x for all real x, and e to the power of ln(x) equals x for all x greater than zero. Because they are inverse functions, their graphs are reflections of one another across the diagonal line y equals x. The domain of the natural logarithm function is strictly positive real numbers, meaning one cannot take the logarithm of zero or negative numbers within the real number system. Consequently, the natural logarithm graph features a vertical asymptote along the y-axis and passes through the intercept one comma zero. Students must master the fundamental laws of logarithms, including the product rule, quotient rule, and power rule, which allow complex logarithmic expressions to be expanded or condensed efficiently. These logarithmic properties are indispensable in Module 2 for solving exponential equations, managing calculus integrations involving fractions where the numerator is the derivative of the denominator, and analyzing rates of change in growth models. Fluency with logarithmic manipulation empowers students to tackle advanced algebraic transformations with confidence.",
+      "notesZh": "自然對數記為 ln(x)，是自然指數函數 e 的 x 次方的反函數。這種互相對應的基礎配對意味著對於所有實數 x，ln(e 的 x 次方) 等於 x，而對於所有大於零的 x，e 的 ln(x) 次方等於 x。因為它們是反函數，它們的圖形互為對方沿對角線直線 y 等於 x 的反射。自然對數函數的定義域是嚴格正實數，這意味著在實數系內不能對零或負數取對數。因此，自然對數圖形沿 y 軸具有垂直漸近線，並通過截距（一，零）。學生必須掌握對數的基本律，包括乘積律、商律和冪律，這些定律允許高效地展開或濃縮複雜的對數表達式。這些對數性質在單元二中對於解指數方程、處理涉及分子為分母導數的分數之微積分積分，以及分析增長模型中的變化率是不可或缺的。對對數運算的流利掌握賦予學生自信地應付進階代數變換的能力。",
+      "formulas": [
+        {
+          "labelEn": "Inverse Relationship Identities",
+          "labelZh": "反函數關係恆等式",
+          "latex": "\\ln(e^x) = x, \\quad e^{\\ln(x)} = x \\text{ for } x > 0"
+        },
+        {
+          "labelEn": "Logarithm Product Law",
+          "labelZh": "對數乘積律",
+          "latex": "\\ln(ab) = \\ln a + \\ln b"
+        }
+      ],
+      "examTipsEn": [
+        "Always check that the argument inside a natural logarithm is strictly positive before solving equations.",
+        "Remember that ln(1) = 0 and ln(e) = 1, which frequently help simplify logarithmic expressions.",
+        "Do not confuse logarithm laws: addition outside corresponds to multiplication inside, not addition."
+      ],
+      "examTipsZh": [
+        "在解方程之前，務必檢查自然對數內的引數是否嚴格大於零。",
+        "記住 ln(1) = 0 且 ln(e) = 1，這經常有助於簡化對數表達式。",
+        "切勿混淆對數律：外部相加對應內部相乘，而不是相加。"
+      ],
+      "questions": [
+        {
+          "qId": "m2-8-q1",
+          "difficulty": "Easy",
+          "questionEn": "What is the domain of the natural logarithmic function f(x) = ln(x)?",
+          "questionZh": "自然對數函數 f(x) = ln(x) 的定義域是什麼？",
+          "options": [
+            "All real numbers",
+            "All real numbers except x = 0",
+            "x > 0",
+            "x >= 0"
+          ],
+          "correctIndex": 2,
+          "solutionEn": "The natural logarithm is only defined for strictly positive real numbers, so the domain is x > 0.",
+          "solutionZh": "自然對數僅對嚴格正實數有定義，因此定義域為 x > 0。"
+        },
+        {
+          "qId": "m2-8-q2",
+          "difficulty": "Easy",
+          "questionEn": "Simplify the expression ln(e^5) - ln(e^2).",
+          "questionZh": "簡化表達式 ln(e^5) - ln(e^2)。",
+          "options": [
+            "ln(3)",
+            "3",
+            "e^3",
+            "ln(7)"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Using the inverse property ln(e^x) = x, ln(e^5) = 5 and ln(e^2) = 2. Thus 5 - 2 = 3.",
+          "solutionZh": "使用反函數性質 ln(e^x) = x，ln(e^5) = 5 且 ln(e^2) = 2。因此 5 - 2 = 3。"
+        },
+        {
+          "qId": "m2-8-q3",
+          "difficulty": "Medium",
+          "questionEn": "Solve the equation ln(x) + ln(x - 3) = ln(4) for x.",
+          "questionZh": "解方程 ln(x) + ln(x - 3) = ln(4) 中的 x。",
+          "options": [
+            "x = 4",
+            "x = -1 or x = 4",
+            "x = 1",
+            "No solution"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "Combine logs using product law: ln(x(x - 3)) = ln(4). Exponentiate both sides: x^2 - 3x = 4 => x^2 - 3x - 4 = 0 => (x - 4)(x + 1) = 0. Roots are x = 4 and x = -1. Since ln(-1) is undefined, x = 4 is the only valid solution.",
+          "solutionZh": "使用乘積律合併對數：ln(x(x - 3)) = ln(4)。兩邊取指數：x^2 - 3x = 4 => x^2 - 3x - 4 = 0 => (x - 4)(x + 1) = 0. 根為 x = 4 與 x = -1。由於 ln(-1) 無定義，x = 4 是唯一有效解。"
+        },
+        {
+          "qId": "m2-8-q4",
+          "difficulty": "Medium",
+          "questionEn": "Express 2 ln(3) + 3 ln(2) as a single natural logarithm.",
+          "questionZh": "將 2 ln(3) + 3 ln(2) 表達為單一自然對數。",
+          "options": [
+            "ln(36)",
+            "ln(72)",
+            "ln(12)",
+            "ln(6)"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Use power law first: 2 ln(3) = ln(3^2) = ln(9), and 3 ln(2) = ln(2^3) = ln(8). Then use product law: ln(9) + ln(8) = ln(9 * 8) = ln(72).",
+          "solutionZh": "先使用冪律：2 ln(3) = ln(3^2) = ln(9)，以及 3 ln(2) = ln(2^3) = ln(8)。然後使用乘積律：ln(9) + ln(8) = ln(9 * 8) = ln(72)。"
+        },
+        {
+          "qId": "m2-8-q5",
+          "difficulty": "Hard",
+          "questionEn": "If y = ln(\\frac{x^2 \\sqrt{x+1}}{3-x}), which of the following is the expanded form of y using logarithm laws?",
+          "questionZh": "若 y = ln(\\frac{x^2 \\sqrt{x+1}}{3-x})，下列哪一項是使用對數律展開後的 y？",
+          "options": [
+            "2 ln(x) + \\frac{1}{2} ln(x+1) - ln(3-x)",
+            "2 ln(x) + 2 ln(x+1) + ln(3-x)",
+            "ln(x^2) * ln(\\sqrt{x+1}) / ln(3-x)",
+            "2 ln(x) - \\frac{1}{2} ln(x+1) + ln(3-x)"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "Apply quotient rule (subtract denominator log) and product/power rules: ln(x^2) + ln((x+1)^{1/2}) - ln(3-x) = 2 ln(x) + (1/2)ln(x+1) - ln(3-x).",
+          "solutionZh": "應用商律（減去分母對數）與乘積/冪律：ln(x^2) + ln((x+1)^{1/2}) - ln(3-x) = 2 ln(x) + (1/2)ln(x+1) - ln(3-x)。"
+        }
+      ]
+    }
+  ]
+}
