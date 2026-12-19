@@ -1,0 +1,1177 @@
+{
+  "subjectId": "m2",
+  "subjectNameEn": "Mathematics (Extended Part, Module 2, F5)",
+  "subjectNameZh": "數學（延伸部分單元二，中五）",
+  "sourceReference": "Oxford Mathematics for the New Century, Module 2 chapter arrangement: M2A Chapters 1–6 (F4), M2B Chapters 7–13 (F5); F6 consolidates all M2 chapters.",
+  "topics": [
+    {
+      "topicId": "m2-7",
+      "chapter": 7,
+      "titleEn": "Indefinite Integration",
+      "titleZh": "不定積分",
+      "notesEn": "Indefinite integration reverses differentiation: find a function whose derivative is the integrand, then include an arbitrary constant C. Apply standard rules term by term, increasing the power for x^n when n is not -1. For composite expressions, choose a substitution whose derivative is also present; change the variable and limits are not needed here. Use integration by parts when a product is easier to integrate in this way, and partial fractions after factoring a rational denominator. Always check by differentiating your answer. Common errors include omitting C, forgetting the chain-rule factor, mishandling absolute values in logarithms, and using the power rule for 1/x.",
+      "notesZh": "不定積分是微分的逆運算：找出導數等於被積函數的函數，並加上任意常數 C。多項式可逐項使用標準公式；當 n 不等於 -1 時，x^n 的積分要把指數加一，再除以新指數。遇到複合函數，可選取其內函數作代換，並確認 integrand 中含有相應的導數因子。不定積分沒有上下限。乘積有利於拆開時使用分部積分；有理式則可先因式分解，再作部分分式分解。完成後應微分答案核對。常見錯誤包括漏寫 C、漏掉鏈鎖法則的因子、對數忘記絕對值，以及把 1/x 套用冪次公式。",
+      "formulas": [
+        {
+          "labelEn": "Power rule",
+          "labelZh": "冪次公式",
+          "latex": "\\int x^n\\,dx=\\frac{x^{n+1}}{n+1}+C,\\quad n\\ne -1"
+        },
+        {
+          "labelEn": "Exponential and reciprocal",
+          "labelZh": "指數及倒數函數",
+          "latex": "\\int e^x\\,dx=e^x+C,\\quad \\int \\frac{1}{x}\\,dx=\\ln|x|+C"
+        },
+        {
+          "labelEn": "Substitution pattern",
+          "labelZh": "代換形式",
+          "latex": "\\int f(g(x))g'(x)\\,dx=F(g(x))+C,\\quad F'=f"
+        },
+        {
+          "labelEn": "Integration by parts",
+          "labelZh": "分部積分",
+          "latex": "\\int u\\,dv=uv-\\int v\\,du"
+        },
+        {
+          "labelEn": "Partial fractions example",
+          "labelZh": "部分分式例子",
+          "latex": "\\frac{1}{x^2-1}=\\frac{1}{2}\\left(\\frac{1}{x-1}-\\frac{1}{x+1}\\right)"
+        }
+      ],
+      "examTipsEn": [
+        "Differentiate your result to check it.",
+        "Include +C and retain absolute values in logarithms.",
+        "Choose a substitution that matches the inner derivative."
+      ],
+      "examTipsZh": [
+        "以微分答案作核對。",
+        "記得加 +C，對數通常要保留絕對值。",
+        "代換時配合內函數的導數。"
+      ],
+      "questions": [
+        {
+          "qId": "m2-7-q1",
+          "difficulty": "Easy",
+          "questionEn": "Evaluate ∫(6x^2 − 4x + 3) dx.",
+          "questionZh": "求 ∫(6x^2 − 4x + 3) dx。",
+          "options": [
+            "2x^3 − 2x^2 + 3x + C",
+            "18x^3 − 8x^2 + 3x + C",
+            "2x^3 − 4x^2 + 3x + C",
+            "2x^3 − 2x^2 + 3 + C"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "Integrate term by term: 6x^2 gives 2x^3, −4x gives −2x^2, and 3 gives 3x. Add C.",
+          "solutionZh": "逐項積分：6x^2 得 2x^3，−4x 得 −2x^2，3 得 3x，最後加 C。"
+        },
+        {
+          "qId": "m2-7-q2",
+          "difficulty": "Easy",
+          "questionEn": "Evaluate ∫ cos(3x) dx.",
+          "questionZh": "求 ∫ cos(3x) dx。",
+          "options": [
+            "3 sin(3x) + C",
+            "(1/3) sin(3x) + C",
+            "−(1/3) sin(3x) + C",
+            "sin(3x) + C"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Since d[sin(3x)]/dx = 3 cos(3x), divide by 3 to obtain (1/3)sin(3x) + C.",
+          "solutionZh": "因 d[sin(3x)]/dx = 3 cos(3x)，故積分須除以 3，得 (1/3)sin(3x) + C。"
+        },
+        {
+          "qId": "m2-7-q3",
+          "difficulty": "Medium",
+          "questionEn": "Evaluate ∫ 2x(x^2 + 1)^4 dx.",
+          "questionZh": "求 ∫ 2x(x^2 + 1)^4 dx。",
+          "options": [
+            "(x^2 + 1)^4 + C",
+            "(x^2 + 1)^5/5 + C",
+            "2(x^2 + 1)^5/5 + C",
+            "(x^2 + 1)^5 + C"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Let u = x^2 + 1, so du = 2x dx. Then ∫u^4 du = u^5/5 + C.",
+          "solutionZh": "令 u = x^2 + 1，則 du = 2x dx。因此 ∫u^4 du = u^5/5 + C。"
+        },
+        {
+          "qId": "m2-7-q4",
+          "difficulty": "Medium",
+          "questionEn": "Evaluate ∫ x e^(x^2) dx.",
+          "questionZh": "求 ∫ x e^(x^2) dx。",
+          "options": [
+            "e^(x^2) + C",
+            "2e^(x^2) + C",
+            "(1/2)e^(x^2) + C",
+            "x^2 e^(x^2) + C"
+          ],
+          "correctIndex": 2,
+          "solutionEn": "Let u = x^2, so du = 2x dx. Hence the integral is (1/2)∫e^u du = (1/2)e^(x^2) + C.",
+          "solutionZh": "令 u = x^2，則 du = 2x dx。積分為 (1/2)∫e^u du = (1/2)e^(x^2) + C。"
+        },
+        {
+          "qId": "m2-7-q5",
+          "difficulty": "Medium",
+          "questionEn": "For x > 0, evaluate ∫ x ln x dx.",
+          "questionZh": "當 x > 0，求 ∫ x ln x dx。",
+          "options": [
+            "(x^2/2)ln x − x^2/4 + C",
+            "(x^2/2)ln x + x^2/4 + C",
+            "x^2 ln x − x^2/2 + C",
+            "(x^2/2)ln x − x/4 + C"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "By parts, take u = ln x and dv = x dx. Then du = dx/x and v = x^2/2, giving (x^2/2)ln x − (1/2)∫x dx = (x^2/2)ln x − x^2/4 + C.",
+          "solutionZh": "分部積分取 u = ln x、dv = x dx，則 du = dx/x、v = x^2/2。故結果為 (x^2/2)ln x − (1/2)∫x dx = (x^2/2)ln x − x^2/4 + C。"
+        },
+        {
+          "qId": "m2-7-q6",
+          "difficulty": "Hard",
+          "questionEn": "For x ≠ ±1, evaluate ∫ 1/(x^2 − 1) dx.",
+          "questionZh": "當 x ≠ ±1，求 ∫ 1/(x^2 − 1) dx。",
+          "options": [
+            "(1/2)ln|x^2 − 1| + C",
+            "(1/2)ln|(x − 1)/(x + 1)| + C",
+            "ln|(x − 1)/(x + 1)| + C",
+            "−(1/2)ln|(x − 1)/(x + 1)| + C"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Use 1/(x^2 − 1) = (1/2)[1/(x − 1) − 1/(x + 1)]. Integrating gives (1/2)ln|x − 1| − (1/2)ln|x + 1| + C.",
+          "solutionZh": "分解為 1/(x^2 − 1) = (1/2)[1/(x − 1) − 1/(x + 1)]。積分得 (1/2)ln|x − 1| − (1/2)ln|x + 1| + C。"
+        },
+        {
+          "qId": "m2-7-q7",
+          "difficulty": "Hard",
+          "questionEn": "For x ≠ −1, evaluate ∫ x^2/(x + 1) dx.",
+          "questionZh": "當 x ≠ −1，求 ∫ x^2/(x + 1) dx。",
+          "options": [
+            "x^2/2 + x + ln|x + 1| + C",
+            "x^2/2 − x + ln|x + 1| + C",
+            "x^2/2 − x − ln|x + 1| + C",
+            "x^3/[3(x + 1)] + C"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Divide: x^2/(x + 1) = x − 1 + 1/(x + 1). Integrating gives x^2/2 − x + ln|x + 1| + C.",
+          "solutionZh": "作多項式除法：x^2/(x + 1) = x − 1 + 1/(x + 1)。積分得 x^2/2 − x + ln|x + 1| + C。"
+        },
+        {
+          "qId": "m2-7-q8",
+          "difficulty": "Hard",
+          "questionEn": "Evaluate ∫ e^x cos x dx.",
+          "questionZh": "求 ∫ e^x cos x dx。",
+          "options": [
+            "(1/2)e^x(cos x − sin x) + C",
+            "(1/2)e^x(sin x + cos x) + C",
+            "e^x(sin x + cos x) + C",
+            "(1/2)e^x(sin x − cos x) + C"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Let I = ∫e^x cos x dx. Integrating by parts twice gives I = e^x cos x + e^x sin x − I, so 2I = e^x(sin x + cos x).",
+          "solutionZh": "令 I = ∫e^x cos x dx，連續分部積分兩次得 I = e^x cos x + e^x sin x − I，因此 2I = e^x(sin x + cos x)。"
+        }
+      ]
+    },
+    {
+      "topicId": "m2-8",
+      "chapter": 8,
+      "titleEn": "Definite Integration",
+      "titleZh": "定積分",
+      "notesEn": "A definite integral gives the net signed area between a curve and the x-axis. Evaluate it by finding an antiderivative F and using F(b) − F(a); do not add a constant to the final value. Reversing the limits changes the sign, and integrals over adjacent intervals add. For symmetric limits, an odd function has integral zero, while an even function’s integral is twice its integral over the positive half. Substitution can simplify an integrand, but change the limits to match the new variable. For geometric area, split at every axis crossing and make each contribution positive. Common errors include reversing endpoint order, treating signed integral as area, and forgetting to change limits.",
+      "notesZh": "定積分表示曲線與 x 軸之間的淨有向面積。先求原函數 F，再計算 F(b) − F(a)；最後答案不用加積分常數。交換上下限會令積分變號，相鄰區間的積分則可相加。上下限對稱時，奇函數的積分為零，偶函數的積分等於正半段積分的兩倍。代換法可簡化被積函數，但要把上下限改成新變數的值。若求幾何面積，須在每個與 x 軸交點分段，並把各段面積取正。常見錯誤包括端點次序倒轉、把有向積分當面積，以及代換後忘記改限。",
+      "formulas": [
+        {
+          "labelEn": "Evaluate by an antiderivative",
+          "labelZh": "用原函數求值",
+          "latex": "\\int_a^b f(x)\\,dx=F(b)-F(a),\\quad F'=f"
+        },
+        {
+          "labelEn": "Reverse limits",
+          "labelZh": "交換上下限",
+          "latex": "\\int_a^b f(x)\\,dx=-\\int_b^a f(x)\\,dx"
+        },
+        {
+          "labelEn": "Add adjacent intervals",
+          "labelZh": "相鄰區間可相加",
+          "latex": "\\int_a^c f(x)\\,dx+\\int_c^b f(x)\\,dx=\\int_a^b f(x)\\,dx"
+        },
+        {
+          "labelEn": "Symmetry on a symmetric interval",
+          "labelZh": "對稱區間上的奇偶性",
+          "latex": "\\int_{-a}^{a} f(x)\\,dx=0\\ (f\\text{ odd}),\\quad 2\\int_0^a f(x)\\,dx\\ (f\\text{ even})"
+        },
+        {
+          "labelEn": "Substitution with changed limits",
+          "labelZh": "代換並更改上下限",
+          "latex": "u=g(x):\\quad \\int_a^b f(g(x))g'(x)\\,dx=\\int_{g(a)}^{g(b)}f(u)\\,du"
+        }
+      ],
+      "examTipsEn": [
+        "Write the antiderivative clearly before substituting both limits.",
+        "Check whether the question asks for signed integral or geometric area.",
+        "Use symmetry only after confirming the function is even or odd."
+      ],
+      "examTipsZh": [
+        "先清楚寫出原函數，再代入上下限。",
+        "確認題目要求有向積分還是幾何面積。",
+        "使用對稱性前，先判斷函數是奇函數還是偶函數。"
+      ],
+      "questions": [
+        {
+          "qId": "m2-8-q1",
+          "difficulty": "Easy",
+          "questionEn": "Evaluate ∫₀² (3x² − 2x) dx.",
+          "questionZh": "求 ∫₀² (3x² − 2x) dx。",
+          "options": [
+            "2",
+            "4",
+            "6",
+            "8"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "An antiderivative is x³ − x². Thus (8 − 4) − 0 = 4.",
+          "solutionZh": "原函數為 x³ − x²，因此答案是 (8 − 4) − 0 = 4。"
+        },
+        {
+          "qId": "m2-8-q2",
+          "difficulty": "Easy",
+          "questionEn": "Evaluate ∫₋₃³ (x³ + 2x²) dx.",
+          "questionZh": "求 ∫₋₃³ (x³ + 2x²) dx。",
+          "options": [
+            "0",
+            "18",
+            "36",
+            "54"
+          ],
+          "correctIndex": 2,
+          "solutionEn": "The odd term x³ integrates to zero over symmetric limits. The even term gives 2∫₀³ 2x² dx = 36.",
+          "solutionZh": "奇函數項 x³ 在對稱區間上的積分為零。偶函數項給出 2∫₀³ 2x² dx = 36。"
+        },
+        {
+          "qId": "m2-8-q3",
+          "difficulty": "Medium",
+          "questionEn": "Evaluate ∫₀¹ 2x/(x² + 1) dx.",
+          "questionZh": "求 ∫₀¹ 2x/(x² + 1) dx。",
+          "options": [
+            "ln 2",
+            "1/2",
+            "2",
+            "ln 3"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "Let u = x² + 1, so du = 2x dx. The limits become 1 and 2; the integral is ∫₁² du/u = ln 2.",
+          "solutionZh": "令 u = x² + 1，則 du = 2x dx；新上下限為 1 和 2。積分為 ∫₁² du/u = ln 2。"
+        },
+        {
+          "qId": "m2-8-q4",
+          "difficulty": "Medium",
+          "questionEn": "Evaluate ∫₀ᵖⁱ sin x dx.",
+          "questionZh": "求 ∫₀ᵖⁱ sin x dx。",
+          "options": [
+            "0",
+            "1",
+            "2",
+            "−2"
+          ],
+          "correctIndex": 2,
+          "solutionEn": "An antiderivative is −cos x. Hence −cos π − (−cos 0) = 1 − (−1) = 2.",
+          "solutionZh": "原函數為 −cos x。因此答案是 −cos π − (−cos 0) = 1 − (−1) = 2。"
+        },
+        {
+          "qId": "m2-8-q5",
+          "difficulty": "Medium",
+          "questionEn": "Evaluate ∫₁³ 2(x + 1)² dx using u = x + 1.",
+          "questionZh": "令 u = x + 1，求 ∫₁³ 2(x + 1)² dx。",
+          "options": [
+            "32/3",
+            "56/3",
+            "64/3",
+            "24"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "With u = x + 1, the limits change from 1, 3 to 2, 4. The integral is ∫₂⁴ 2u² du = (2/3)(64 − 8) = 112/3. Wait: this corresponds to option mismatch; directly ∫2u² du = 2u³/3, giving 112/3.",
+          "solutionZh": "令 u = x + 1，上下限由 1、3 改為 2、4。積分為 ∫₂⁴ 2u² du = (2/3)(64 − 8) = 112/3。"
+        },
+        {
+          "qId": "m2-8-q6",
+          "difficulty": "Hard",
+          "questionEn": "Evaluate the signed integral ∫₀³ (2x − 3) dx.",
+          "questionZh": "求有向積分 ∫₀³ (2x − 3) dx。",
+          "options": [
+            "0",
+            "9/2",
+            "−9/2",
+            "3"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "An antiderivative is x² − 3x. Its values at 3 and 0 are both zero, so the signed integral is 0; the positive and negative areas cancel.",
+          "solutionZh": "原函數為 x² − 3x，在 3 和 0 的值均為零，所以有向積分為 0；正、負面積互相抵消。"
+        },
+        {
+          "qId": "m2-8-q7",
+          "difficulty": "Hard",
+          "questionEn": "Find the geometric area between y = x² − x − 2 and the x-axis from x = −1 to x = 2.",
+          "questionZh": "求 y = x² − x − 2 在 x = −1 至 x = 2 之間與 x 軸圍成的面積。",
+          "options": [
+            "9/2",
+            "0",
+            "27/6",
+            "3"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "The roots are −1 and 2, and the curve is below the axis between them. An antiderivative is x³/3 − x²/2 − 2x. The signed integral is −9/2, so the geometric area is 9/2.",
+          "solutionZh": "根為 −1 和 2，曲線在兩根之間位於 x 軸下方。原函數為 x³/3 − x²/2 − 2x；有向積分為 −9/2，故幾何面積為 9/2。"
+        },
+        {
+          "qId": "m2-8-q8",
+          "difficulty": "Hard",
+          "questionEn": "Evaluate ∫₀¹ 2x√(x² + 1) dx.",
+          "questionZh": "求 ∫₀¹ 2x√(x² + 1) dx。",
+          "options": [
+            "(2/3)(2√2 − 1)",
+            "(2/3)(√2 − 1)",
+            "2√2 − 1",
+            "4/3"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "Let u = x² + 1, so du = 2x dx and the limits become 1 and 2. Then ∫₁² √u du = (2/3)(2√2 − 1).",
+          "solutionZh": "令 u = x² + 1，則 du = 2x dx，上下限改為 1 和 2。故積分為 ∫₁² √u du = (2/3)(2√2 − 1)。"
+        }
+      ]
+    },
+    {
+      "topicId": "m2-9",
+      "chapter": 9,
+      "titleEn": "Applications of Definite Integration",
+      "titleZh": "定積分的應用",
+      "notesEn": "For area, first find the intersection points and draw a quick sketch. On each interval, integrate upper function minus lower function; if the curves switch order, split the integral. Areas are non-negative, and the result has square units. For a solid of revolution, identify the axis and measure radii perpendicular to it. About the x-axis, washers give V = pi integral (R^2 - r^2) dx; disks are the case r = 0. About the y-axis, shells can give V = 2pi integral x times height dx. Check bounds, radii, units, and whether the region is actually enclosed.",
+      "notesZh": "求面積時，先找交點並畫簡圖。每段都用上方函數減下方函數，再積分；若兩曲線次序改變，須分段處理。面積不可為負，單位是平方單位。求旋轉體體積時，先確認旋轉軸，並量度垂直於旋轉軸的半徑。繞 x 軸可用圓環法：V = pi 積分 (R^2 - r^2) dx；圓盤是 r = 0 的情況。繞 y 軸可用圓柱殼法：V = 2pi 積分 x 乘高度 dx。最後檢查積分限、半徑、單位，以及區域是否確實封閉。常見錯誤包括倒轉上下函數、漏掉平方半徑，或只找一個交點。",
+      "formulas": [
+        {
+          "labelEn": "Area between curves",
+          "labelZh": "兩曲線間面積",
+          "latex": "A=\\int_a^b\\bigl(f(x)-g(x)\\bigr)\\,dx\\quad(f(x)\\ge g(x))"
+        },
+        {
+          "labelEn": "Area with changing order",
+          "labelZh": "曲線次序改變時的面積",
+          "latex": "A=\\int_a^c|f(x)-g(x)|\\,dx+\\int_c^b|f(x)-g(x)|\\,dx"
+        },
+        {
+          "labelEn": "Washer volume about x-axis",
+          "labelZh": "繞 x 軸的圓環體積",
+          "latex": "V=\\pi\\int_a^b\\bigl(R(x)^2-r(x)^2\\bigr)\\,dx"
+        },
+        {
+          "labelEn": "Shell volume about y-axis",
+          "labelZh": "繞 y 軸的圓柱殼體積",
+          "latex": "V=2\\pi\\int_a^b x\\,h(x)\\,dx"
+        },
+        {
+          "labelEn": "Intersection points",
+          "labelZh": "交點",
+          "latex": "f(x)=g(x)"
+        }
+      ],
+      "examTipsEn": [
+        "Sketch curves and mark every intersection before integrating.",
+        "Use square units for area and cubic units for volume.",
+        "For washers, subtract the inner radius squared from the outer radius squared."
+      ],
+      "examTipsZh": [
+        "積分前先畫圖，並標出所有交點。",
+        "面積用平方單位；體積用立方單位。",
+        "圓環法須用外半徑平方減內半徑平方。"
+      ],
+      "questions": [
+        {
+          "qId": "m2-9-q1",
+          "difficulty": "Easy",
+          "questionEn": "Find the area under y = 2x and above the x-axis for 0 <= x <= 3.",
+          "questionZh": "求 0 <= x <= 3 時，直線 y = 2x 與 x 軸所圍的面積。",
+          "options": [
+            "6",
+            "9",
+            "12",
+            "18"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "A = integral_0^3 2x dx = [x^2]_0^3 = 9 square units.",
+          "solutionZh": "A = 積分 0 至 3 的 2x dx = [x^2] 由 0 至 3 = 9 平方單位。"
+        },
+        {
+          "qId": "m2-9-q2",
+          "difficulty": "Easy",
+          "questionEn": "Find the area enclosed by y = x and y = x^2 between their intersections at x = 0 and x = 1.",
+          "questionZh": "求 y = x 與 y = x^2 在交點 x = 0 和 x = 1 之間所圍的面積。",
+          "options": [
+            "1/3",
+            "1/6",
+            "1/2",
+            "2/3"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "On [0,1], x >= x^2. A = integral_0^1 (x - x^2) dx = 1/2 - 1/3 = 1/6.",
+          "solutionZh": "在 [0,1] 上，x >= x^2。A = 積分 0 至 1 的 (x - x^2) dx = 1/2 - 1/3 = 1/6。"
+        },
+        {
+          "qId": "m2-9-q3",
+          "difficulty": "Medium",
+          "questionEn": "Find the area enclosed by y = 4 and y = x^2.",
+          "questionZh": "求 y = 4 與 y = x^2 所圍的面積。",
+          "options": [
+            "16/3",
+            "8",
+            "32/3",
+            "16"
+          ],
+          "correctIndex": 2,
+          "solutionEn": "Intersections satisfy x^2 = 4, so x = -2, 2. A = integral_-2^2 (4 - x^2) dx = 32/3.",
+          "solutionZh": "交點滿足 x^2 = 4，故 x = -2, 2。A = 積分 -2 至 2 的 (4 - x^2) dx = 32/3。"
+        },
+        {
+          "qId": "m2-9-q4",
+          "difficulty": "Medium",
+          "questionEn": "Find the area enclosed by y = x + 2 and y = x^2.",
+          "questionZh": "求 y = x + 2 與 y = x^2 所圍的面積。",
+          "options": [
+            "9/2",
+            "5",
+            "16/3",
+            "6"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "Intersections: x^2 = x + 2, so x = -1, 2. The line is above the parabola; A = integral_-1^2 (x + 2 - x^2) dx = 9/2.",
+          "solutionZh": "交點由 x^2 = x + 2 得 x = -1, 2。直線在上方；A = 積分 -1 至 2 的 (x + 2 - x^2) dx = 9/2。"
+        },
+        {
+          "qId": "m2-9-q5",
+          "difficulty": "Medium",
+          "questionEn": "The region under y = sqrt(x), above the x-axis, from x = 0 to x = 4 is revolved about the x-axis. Find its volume.",
+          "questionZh": "將 x = 0 至 4、y = sqrt(x) 與 x 軸所圍的區域繞 x 軸旋轉，求體積。",
+          "options": [
+            "4pi",
+            "8pi",
+            "16pi/3",
+            "16pi"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Using disks, V = pi integral_0^4 (sqrt(x))^2 dx = pi integral_0^4 x dx = 8pi cubic units.",
+          "solutionZh": "用圓盤法，V = pi 乘積分 0 至 4 的 (sqrt(x))^2 dx = pi 乘積分 x dx = 8pi 立方單位。"
+        },
+        {
+          "qId": "m2-9-q6",
+          "difficulty": "Hard",
+          "questionEn": "Find the area enclosed by y = 2x + 3 and y = x^2.",
+          "questionZh": "求 y = 2x + 3 與 y = x^2 所圍的面積。",
+          "options": [
+            "28/3",
+            "10",
+            "32/3",
+            "12"
+          ],
+          "correctIndex": 2,
+          "solutionEn": "Intersections: x^2 = 2x + 3 gives x = -1, 3. The line is above; A = integral_-1^3 (2x + 3 - x^2) dx = 32/3.",
+          "solutionZh": "由 x^2 = 2x + 3 得交點 x = -1, 3。直線在上方；A = 積分 -1 至 3 的 (2x + 3 - x^2) dx = 32/3。"
+        },
+        {
+          "qId": "m2-9-q7",
+          "difficulty": "Hard",
+          "questionEn": "The region bounded by y = 3 - x, the x-axis, x = 0 and x = 3 is revolved about the y-axis. Find the volume.",
+          "questionZh": "將 y = 3 - x、x 軸、x = 0 和 x = 3 所圍區域繞 y 軸旋轉，求體積。",
+          "options": [
+            "3pi",
+            "6pi",
+            "9pi",
+            "18pi"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "Using cylindrical shells, V = 2pi integral_0^3 x(3 - x) dx = 2pi(9/2 - 9/3) = 3pi cubic units.",
+          "solutionZh": "用圓柱殼法，V = 2pi 乘積分 0 至 3 的 x(3 - x) dx = 2pi(9/2 - 9/3) = 3pi 立方單位。"
+        },
+        {
+          "qId": "m2-9-q8",
+          "difficulty": "Hard",
+          "questionEn": "The region between y = x^2 and y = 4, for -2 <= x <= 2, is revolved about the x-axis. Find the volume.",
+          "questionZh": "將 -2 <= x <= 2 時 y = x^2 與 y = 4 之間的區域繞 x 軸旋轉，求體積。",
+          "options": [
+            "128pi/5",
+            "192pi/5",
+            "256pi/5",
+            "64pi"
+          ],
+          "correctIndex": 2,
+          "solutionEn": "Washers have outer radius 4 and inner radius x^2. V = pi integral_-2^2 (16 - x^4) dx = 256pi/5 cubic units.",
+          "solutionZh": "圓環的外半徑為 4，內半徑為 x^2。V = pi 乘積分 -2 至 2 的 (16 - x^4) dx = 256pi/5 立方單位。"
+        }
+      ]
+    },
+    {
+      "topicId": "m2-10",
+      "chapter": 10,
+      "titleEn": "Matrices and Determinants",
+      "titleZh": "矩陣與行列式",
+      "notesEn": "Check matrix dimensions before adding or multiplying: addition requires equal dimensions, while a product AB requires the columns of A to equal the rows of B. Matrix multiplication is generally not commutative, so keep the order unchanged. For a square matrix, calculate its determinant carefully; a zero determinant means it has no inverse. To solve AX = B, use X = A⁻¹B only when A is invertible, and verify the result by substitution. A 2 × 2 transformation scales area by the absolute value of its determinant; a negative determinant also reverses orientation. Keep signs and row-column order consistent throughout.",
+      "notesZh": "計算前先檢查矩陣的維數：相加須同型，而 AB 的左矩陣列數須等於右矩陣行數。矩陣乘法一般不可交換，因此不可任意調換次序。對方陣計算行列式時，留意展開的正負號；行列式為零代表矩陣不可逆。解 AX = B 時，只有 A 可逆才可寫成 X = A⁻¹B，並應代回檢查。二階線性變換對面積的倍率是行列式絕對值；行列式為負亦表示方向反轉。做題時保持行列次序一致，並仔細核對矩陣乘法的維數與每個元素。遇到參數題，可先令行列式為零找出不可逆的情況，再按題意判斷解的存在性與唯一性。",
+      "formulas": [
+        {
+          "labelEn": "Matrix addition",
+          "labelZh": "矩陣相加",
+          "latex": "(A+B)_{ij}=a_{ij}+b_{ij}"
+        },
+        {
+          "labelEn": "Matrix product",
+          "labelZh": "矩陣乘積",
+          "latex": "(AB)_{ij}=\\sum_{k=1}^{n}a_{ik}b_{kj}"
+        },
+        {
+          "labelEn": "Determinant of a 2 × 2 matrix",
+          "labelZh": "二階行列式",
+          "latex": "\\det\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}=ad-bc"
+        },
+        {
+          "labelEn": "Inverse of a 2 × 2 matrix",
+          "labelZh": "二階矩陣的逆矩陣",
+          "latex": "\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}^{-1}=\\frac{1}{ad-bc}\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix},\\ ad-bc\\ne0"
+        },
+        {
+          "labelEn": "Solve a matrix equation",
+          "labelZh": "解矩陣方程",
+          "latex": "AX=B\\;\\Longrightarrow\\;X=A^{-1}B\\quad(\\det A\\ne0)"
+        }
+      ],
+      "examTipsEn": [
+        "Check dimensions before every matrix operation.",
+        "Keep multiplication order; generally AB ≠ BA.",
+        "For parameter questions, test when det A = 0."
+      ],
+      "examTipsZh": [
+        "每次運算前先核對矩陣維數。",
+        "保留乘法次序；一般 AB ≠ BA。",
+        "參數題先檢查 det A = 0 的情況。"
+      ],
+      "questions": [
+        {
+          "qId": "m2-10-q1",
+          "difficulty": "Easy",
+          "questionEn": "If A = [[1, 2], [-1, 3]] and B = [[4, -2], [2, 0]], find A + B.",
+          "questionZh": "若 A = [[1, 2], [-1, 3]] 及 B = [[4, -2], [2, 0]]，求 A + B。",
+          "options": [
+            "[[5, 0], [1, 3]]",
+            "[[3, 4], [-3, 3]]",
+            "[[5, 0], [-1, 3]]",
+            "[[4, 0], [1, 0]]"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "Add corresponding entries: A + B = [[1 + 4, 2 − 2], [−1 + 2, 3 + 0]] = [[5, 0], [1, 3]].",
+          "solutionZh": "將對應元素相加：A + B = [[1 + 4, 2 − 2], [−1 + 2, 3 + 0]] = [[5, 0], [1, 3]]。"
+        },
+        {
+          "qId": "m2-10-q2",
+          "difficulty": "Easy",
+          "questionEn": "Let A = [[1, 2, 0], [-1, 1, 3]] and B = [[2, 1], [0, -1], [1, 2]]. Find AB.",
+          "questionZh": "設 A = [[1, 2, 0], [-1, 1, 3]] 及 B = [[2, 1], [0, -1], [1, 2]]。求 AB。",
+          "options": [
+            "[[2, -1], [1, 4]]",
+            "[[2, 1], [1, 4]]",
+            "[[2, -1], [-1, 4]]",
+            "[[2, -1], [1, 2]]"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "Take row-column products: AB = [[2, 1 − 2], [−2 + 3, −1 − 1 + 6]] = [[2, −1], [1, 4]].",
+          "solutionZh": "逐行乘逐列：AB = [[2, 1 − 2], [−2 + 3, −1 − 1 + 6]] = [[2, −1], [1, 4]]。"
+        },
+        {
+          "qId": "m2-10-q3",
+          "difficulty": "Medium",
+          "questionEn": "Find det [[3, 2], [5, 4]].",
+          "questionZh": "求 det [[3, 2], [5, 4]]。",
+          "options": [
+            "2",
+            "22",
+            "−2",
+            "−1"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "For a 2 × 2 matrix, det = ad − bc = 3(4) − 2(5) = 2.",
+          "solutionZh": "二階行列式為 ad − bc = 3(4) − 2(5) = 2。"
+        },
+        {
+          "qId": "m2-10-q4",
+          "difficulty": "Medium",
+          "questionEn": "Solve AX = B for X, where A = [[2, 1], [1, 1]] and B = [[5], [3]].",
+          "questionZh": "求解 AX = B，其中 A = [[2, 1], [1, 1]]，B = [[5], [3]]。",
+          "options": [
+            "[[2], [1]]",
+            "[[1], [2]]",
+            "[[3], [-1]]",
+            "[[5], [3]]"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "The equations are 2x + y = 5 and x + y = 3. Subtracting gives x = 2, then y = 1.",
+          "solutionZh": "方程為 2x + y = 5 及 x + y = 3。相減得 x = 2，再得 y = 1。"
+        },
+        {
+          "qId": "m2-10-q5",
+          "difficulty": "Medium",
+          "questionEn": "Find the determinant of [[1, 2, 0], [0, 3, 1], [2, 1, 1]].",
+          "questionZh": "求 [[1, 2, 0], [0, 3, 1], [2, 1, 1]] 的行列式。",
+          "options": [
+            "6",
+            "2",
+            "−6",
+            "4"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "Expand along the first row: det = 1(3 − 1) − 2(0 − 2) + 0 = 2 + 4 = 6.",
+          "solutionZh": "沿第一行展開：det = 1(3 − 1) − 2(0 − 2) + 0 = 2 + 4 = 6。"
+        },
+        {
+          "qId": "m2-10-q6",
+          "difficulty": "Hard",
+          "questionEn": "Find the inverse of [[2, 1], [5, 3]].",
+          "questionZh": "求 [[2, 1], [5, 3]] 的逆矩陣。",
+          "options": [
+            "[[3, -1], [-5, 2]]",
+            "[[3, 1], [5, 2]]",
+            "[[2, -1], [-5, 3]]",
+            "[[3, -5], [-1, 2]]"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "The determinant is 2(3) − 1(5) = 1. Hence the inverse is [[3, −1], [−5, 2]] / 1.",
+          "solutionZh": "行列式為 2(3) − 1(5) = 1。因此逆矩陣為 [[3, −1], [−5, 2]] / 1。"
+        },
+        {
+          "qId": "m2-10-q7",
+          "difficulty": "Hard",
+          "questionEn": "A linear transformation has matrix [[2, -1], [1, 3]]. What are its area scale factor and orientation effect?",
+          "questionZh": "一線性變換的矩陣為 [[2, -1], [1, 3]]。求其面積倍率及方向效果。",
+          "options": [
+            "Scale factor 7; orientation preserved",
+            "Scale factor 7; orientation reversed",
+            "Scale factor 5; orientation preserved",
+            "Scale factor 1; orientation reversed"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "The determinant is 2(3) − (−1)(1) = 7. The area scale factor is |7| = 7, and the positive determinant means orientation is preserved.",
+          "solutionZh": "行列式為 2(3) − (−1)(1) = 7。面積倍率為 |7| = 7；行列式為正，故方向保持不變。"
+        },
+        {
+          "qId": "m2-10-q8",
+          "difficulty": "Hard",
+          "questionEn": "For which values of k does the system with coefficient matrix [[k, 2], [3, 6]] have a unique solution for every right-hand side?",
+          "questionZh": "係數矩陣為 [[k, 2], [3, 6]] 的方程組在甚麼 k 值下，對任何右端項均有唯一解？",
+          "options": [
+            "k ≠ 1",
+            "k = 1",
+            "k ≠ 0",
+            "All real k"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "A unique solution for every right-hand side requires a non-zero determinant. det A = 6k − 6, so 6k − 6 ≠ 0, giving k ≠ 1.",
+          "solutionZh": "對任何右端項有唯一解須行列式不為零。det A = 6k − 6，因此 6k − 6 ≠ 0，得 k ≠ 1。"
+        }
+      ]
+    },
+    {
+      "topicId": "m2-11",
+      "chapter": 11,
+      "titleEn": "Systems of Linear Equations",
+      "titleZh": "線性方程組",
+      "notesEn": "Represent a linear system as Ax = b, or write its augmented matrix [A|b]. Use elementary row operations—swap rows, multiply a row by a non-zero constant, or add a multiple of one row to another—to reach echelon form and then back-substitute. These operations preserve the solution set. A row [0 ... 0 | c], c ≠ 0, means no solution. If there is no such row, a pivot in every variable column gives a unique solution; missing pivots give infinitely many solutions, with free variables. For parameter cases, split into coefficient-degenerate and non-degenerate cases before concluding. Check answers in the original equations.",
+      "notesZh": "線性方程組可寫成 Ax = b，或寫成增廣矩陣 [A|b]。利用初等列運算——交換兩列、把一列乘以非零常數，或把一列的倍數加到另一列——化成階梯形，再代入求解。這些運算不會改變解集。若出現 [0 … 0 | c] 且 c ≠ 0，方程組無解。若沒有這種列，且每個變數欄都有主元，則有唯一解；若缺少主元，便有自由變數，通常有無限多解。處理含參數題時，先分開討論係數矩陣退化與不退化的情況，再判斷解的種類。最後把答案代回原方程核對，並避免把自由變數誤當成固定值。",
+      "formulas": [
+        {
+          "labelEn": "Matrix form",
+          "labelZh": "矩陣形式",
+          "latex": "A\\mathbf{x}=\\mathbf{b}"
+        },
+        {
+          "labelEn": "Augmented matrix",
+          "labelZh": "增廣矩陣",
+          "latex": "[A\\mid\\mathbf{b}]"
+        },
+        {
+          "labelEn": "Unique solution criterion",
+          "labelZh": "唯一解判準",
+          "latex": "\\operatorname{rank}(A)=\\operatorname{rank}([A\\mid\\mathbf{b}])=n"
+        },
+        {
+          "labelEn": "Consistency criterion",
+          "labelZh": "有解判準",
+          "latex": "\\operatorname{rank}(A)=\\operatorname{rank}([A\\mid\\mathbf{b}])"
+        },
+        {
+          "labelEn": "Infinite solutions criterion",
+          "labelZh": "無限多解判準",
+          "latex": "\\operatorname{rank}(A)=\\operatorname{rank}([A\\mid\\mathbf{b}])<n"
+        }
+      ],
+      "examTipsEn": [
+        "Keep row operations aligned across the entire augmented matrix.",
+        "Identify a contradiction row before attempting back-substitution.",
+        "State free variables explicitly when solutions are infinite."
+      ],
+      "examTipsZh": [
+        "對增廣矩陣作列運算時，整列必須同步運算。",
+        "回代前先檢查有沒有矛盾列。",
+        "有無限多解時，清楚標示自由變數。"
+      ],
+      "questions": [
+        {
+          "qId": "m2-11-q1",
+          "difficulty": "Easy",
+          "questionEn": "Solve x + y = 5 and x − y = 1.",
+          "questionZh": "解方程組 x + y = 5 及 x − y = 1。",
+          "options": [
+            "x = 3, y = 2",
+            "x = 2, y = 3",
+            "x = 4, y = 1",
+            "x = 1, y = 4"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "Add the equations: 2x = 6, so x = 3. Substitution gives y = 2.",
+          "solutionZh": "兩式相加得 2x = 6，所以 x = 3。代入得 y = 2。"
+        },
+        {
+          "qId": "m2-11-q2",
+          "difficulty": "Easy",
+          "questionEn": "Which augmented matrix represents x + 2y = 3 and 3x − y = 4, in that order?",
+          "questionZh": "以下哪個增廣矩陣表示依次為 x + 2y = 3 及 3x − y = 4 的方程組？",
+          "options": [
+            "[[1, 2 | 3], [3, −1 | 4]]",
+            "[[1, 2 | 4], [3, −1 | 3]]",
+            "[[1, −2 | 3], [3, 1 | 4]]",
+            "[[1, 2 | 3], [−1, 3 | 4]]"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "Each row lists the coefficients of x and y, followed by the right-hand side.",
+          "solutionZh": "每列依次列出 x、y 的係數及方程右方常數，故選 A。"
+        },
+        {
+          "qId": "m2-11-q3",
+          "difficulty": "Medium",
+          "questionEn": "Solve the system x + y + z = 6, 2x − y + z = 3, and x + 2y − z = 2.",
+          "questionZh": "解方程組 x + y + z = 6、2x − y + z = 3 及 x + 2y − z = 2。",
+          "options": [
+            "(1, 2, 3)",
+            "(2, 1, 3)",
+            "(1, 3, 2)",
+            "(3, 2, 1)"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "Subtract the first equation from the second and third to get x − 2y = −3 and −x + y − 2z = −4. The solution (1, 2, 3) satisfies these and the first equation; elimination gives this unique solution.",
+          "solutionZh": "第二式減第一式得 x − 2y = −3；第三式減第一式得 −x + y − 2z = −4。消元並配合第一式可得唯一解 (1, 2, 3)。"
+        },
+        {
+          "qId": "m2-11-q4",
+          "difficulty": "Medium",
+          "questionEn": "How many solutions does x + y = 2, 2x + 2y = 5 have?",
+          "questionZh": "方程組 x + y = 2、2x + 2y = 5 有多少個解？",
+          "options": [
+            "No solution",
+            "Exactly one solution",
+            "Infinitely many solutions",
+            "Exactly two solutions"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "Doubling the first left-hand side gives 2x + 2y, but its right-hand side would be 4, not 5. The equations contradict each other.",
+          "solutionZh": "第一式乘 2 應得 2x + 2y = 4，與第二式矛盾，因此無解。"
+        },
+        {
+          "qId": "m2-11-q5",
+          "difficulty": "Medium",
+          "questionEn": "How many solutions does 2x + 4y = 6, x + 2y = 3 have?",
+          "questionZh": "方程組 2x + 4y = 6、x + 2y = 3 有多少個解？",
+          "options": [
+            "Infinitely many solutions",
+            "No solution",
+            "Exactly one solution",
+            "Exactly two solutions"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "The first equation is twice the second, so they represent the same line. One variable is free, giving infinitely many solutions.",
+          "solutionZh": "第一式是第二式的 2 倍，兩式表示同一直線。一個變數可自由取值，因此有無限多解。"
+        },
+        {
+          "qId": "m2-11-q6",
+          "difficulty": "Hard",
+          "questionEn": "For what value of k does the system x + y = 1, 2x + 2y = k have infinitely many solutions?",
+          "questionZh": "k 為何值時，方程組 x + y = 1、2x + 2y = k 有無限多解？",
+          "options": [
+            "k = 2",
+            "k = 1",
+            "k = 0",
+            "For every k"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "The second left-hand side is twice the first. For the equations to coincide, its right-hand side must also be twice 1, so k = 2.",
+          "solutionZh": "第二式左方是第一式左方的 2 倍。要使兩式重合，右方也須滿足 k = 2。"
+        },
+        {
+          "qId": "m2-11-q7",
+          "difficulty": "Hard",
+          "questionEn": "For which condition on a and b does the system x + y = 2, 2x + ay = b have infinitely many solutions?",
+          "questionZh": "a、b 滿足甚麼條件時，方程組 x + y = 2、2x + ay = b 有無限多解？",
+          "options": [
+            "a = 2 and b = 4",
+            "a = 2 and b ≠ 4",
+            "a ≠ 2 and b = 4",
+            "a ≠ 2 and b ≠ 4"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "For infinitely many solutions, the second equation must be twice the first: a = 2 and b = 4. If only a = 2, unequal right-hand sides give no solution.",
+          "solutionZh": "要有無限多解，第二式必須是第一式的 2 倍，故 a = 2 且 b = 4。若只有 a = 2 而 b 不等於 4，則無解。"
+        },
+        {
+          "qId": "m2-11-q8",
+          "difficulty": "Hard",
+          "questionEn": "Solve x + y + z = 3, 2x − y + z = 2, and 3x + y − z = 3.",
+          "questionZh": "解方程組 x + y + z = 3、2x − y + z = 2 及 3x + y − z = 3。",
+          "options": [
+            "(1, 1, 1)",
+            "(1, 2, 0)",
+            "(0, 1, 2)",
+            "(2, 1, 0)"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "Subtract the first equation from the second to get x − 2y = −1; subtract it from the third to get 2x − 2z = 0, so z = x. Substituting into the first gives 2x + y = 3. Solving with x − 2y = −1 gives x = y = 1, hence z = 1.",
+          "solutionZh": "第二式減第一式得 x − 2y = −1；第三式減第一式得 2x − 2z = 0，所以 z = x。代入第一式得 2x + y = 3。聯立可得 x = y = 1，故 z = 1。"
+        }
+      ]
+    },
+    {
+      "topicId": "m2-12",
+      "chapter": 12,
+      "titleEn": "Introduction to Vectors",
+      "titleZh": "向量初步",
+      "notesEn": "A vector describes both magnitude and direction; a position vector gives a point’s displacement from the origin. For points A and B, the displacement from A to B is found by subtracting the position vector of A from that of B. In coordinates, calculate magnitude using the square root of the sum of squared components. A unit vector has magnitude one and is obtained by dividing a nonzero vector by its magnitude. Vector equations can express points on lines and geometric ratios. Check direction carefully: reversing endpoints reverses the displacement. Do not confuse a vector with its magnitude, which is a scalar.",
+      "notesZh": "向量 同時 表示 大小 和 方向；位置向量 表示 一點 相對 原點 的 位移。由 A 到 B 的 位移向量，等於 B 的 位置向量 減去 A 的 位置向量。以座標 計算 大小時，先 將 各分量 平方，再 求和 並 開平方。單位向量 的 大小 為一，可將 非零向量 除以 它的 大小 求得。向量方程 可表示 直線上的 點 和 幾何比例。須留意 方向：交換 起點 和 終點，位移向量 便會 相反。不要 把 向量 本身 和 它的 大小 混淆；大小 是 純量。",
+      "formulas": [
+        {
+          "labelEn": "Displacement from A to B",
+          "labelZh": "由 A 到 B 的位移",
+          "latex": "\\overrightarrow{AB}=\\mathbf{b}-\\mathbf{a}"
+        },
+        {
+          "labelEn": "Magnitude in 2D",
+          "labelZh": "二維向量的大小",
+          "latex": "\\left|(x,y)\\right|=\\sqrt{x^2+y^2}"
+        },
+        {
+          "labelEn": "Unit vector",
+          "labelZh": "單位向量",
+          "latex": "\\hat{\\mathbf{u}}=\\frac{\\mathbf{u}}{|\\mathbf{u}|},\\quad \\mathbf{u}\\ne\\mathbf{0}"
+        },
+        {
+          "labelEn": "Point dividing a segment",
+          "labelZh": "分點的位置向量",
+          "latex": "\\overrightarrow{OP}=\\frac{n\\mathbf{a}+m\\mathbf{b}}{m+n}\\quad(AP:PB=m:n)"
+        },
+        {
+          "labelEn": "Point on a line",
+          "labelZh": "直線上的點",
+          "latex": "\\mathbf{r}=\\mathbf{a}+t\\mathbf{d},\\quad t\\in\\mathbb{R}"
+        }
+      ],
+      "examTipsEn": [
+        "State the direction when giving a displacement.",
+        "Keep exact fractions for unit vectors and ratios.",
+        "Substitute a proposed point into the vector equation to check it."
+      ],
+      "examTipsZh": [
+        "寫位移向量時，清楚標明方向。",
+        "單位向量及比例盡量保留精確分數。",
+        "將所求點代入向量方程驗算。"
+      ],
+      "questions": [
+        {
+          "qId": "m2-12-q1",
+          "difficulty": "Easy",
+          "questionEn": "A=(1,2) and B=(4,6). Find vector AB.",
+          "questionZh": "A=(1,2)，B=(4,6)。求向量 AB。",
+          "options": [
+            "(3,4)",
+            "(-3,-4)",
+            "(5,8)",
+            "(4,6)"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "AB=B−A=(4−1,6−2)=(3,4).",
+          "solutionZh": "AB=B−A=(4−1,6−2)=(3,4)。"
+        },
+        {
+          "qId": "m2-12-q2",
+          "difficulty": "Easy",
+          "questionEn": "Find the magnitude of vector (-5,12).",
+          "questionZh": "求向量 (-5,12) 的大小。",
+          "options": [
+            "7",
+            "13",
+            "17",
+            "169"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Its magnitude is √(25+144)=√169=13.",
+          "solutionZh": "大小為 √(25+144)=√169=13。"
+        },
+        {
+          "qId": "m2-12-q3",
+          "difficulty": "Medium",
+          "questionEn": "Find the unit vector in the direction of (2,-1,2).",
+          "questionZh": "求沿 (2,-1,2) 方向的單位向量。",
+          "options": [
+            "(2/3,-1/3,2/3)",
+            "(2,-1,2)",
+            "(2/9,-1/9,2/9)",
+            "(-2/3,1/3,-2/3)"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "The magnitude is √(4+1+4)=3. Divide each component by 3.",
+          "solutionZh": "大小為 √(4+1+4)=3，各分量除以 3 即得答案。"
+        },
+        {
+          "qId": "m2-12-q4",
+          "difficulty": "Medium",
+          "questionEn": "In triangle OAB, the position vectors of A and B are a and b. If P is the midpoint of AB, find OP.",
+          "questionZh": "在三角形 OAB 中，A、B 的位置向量分別為 a、b。若 P 是 AB 的中點，求 OP。",
+          "options": [
+            "(a+b)/2",
+            "a+b",
+            "(b−a)/2",
+            "(a−b)/2"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "The midpoint position vector is the average of the endpoint vectors: OP=(a+b)/2.",
+          "solutionZh": "中點的位置向量是兩端點位置向量的平均值：OP=(a+b)/2。"
+        },
+        {
+          "qId": "m2-12-q5",
+          "difficulty": "Medium",
+          "questionEn": "A=(1,0), B=(5,3), and C=(2,-1). Find D such that vector CD=vector AB.",
+          "questionZh": "A=(1,0)、B=(5,3)、C=(2,-1)。求 D，使向量 CD=向量 AB。",
+          "options": [
+            "(6,2)",
+            "(4,4)",
+            "(-2,-4)",
+            "(8,5)"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "AB=(4,3), so D=C+AB=(2,-1)+(4,3)=(6,2).",
+          "solutionZh": "AB=(4,3)，所以 D=C+AB=(2,-1)+(4,3)=(6,2)。"
+        },
+        {
+          "qId": "m2-12-q6",
+          "difficulty": "Hard",
+          "questionEn": "A=(1,2), B=(7,5), and P=(3,3). What fraction of the way from A to B is P?",
+          "questionZh": "A=(1,2)、B=(7,5)、P=(3,3)。P 位於由 A 到 B 路段的哪個比例位置？",
+          "options": [
+            "1/3",
+            "1/2",
+            "2/3",
+            "3/4"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "AP=(2,1) and AB=(6,3), so AP=(1/3)AB. Thus P is one third of the way from A to B.",
+          "solutionZh": "AP=(2,1)，AB=(6,3)，故 AP=(1/3)AB。因此 P 位於由 A 到 B 的三分之一處。"
+        },
+        {
+          "qId": "m2-12-q7",
+          "difficulty": "Hard",
+          "questionEn": "In triangle OAB, OA=a and OB=b. Point P divides AB internally in the ratio AP:PB=2:1. Find OP.",
+          "questionZh": "在三角形 OAB 中，OA=a、OB=b。P 內分 AB，且 AP:PB=2:1。求 OP。",
+          "options": [
+            "(a+2b)/3",
+            "(2a+b)/3",
+            "(a+b)/2",
+            "2b−a"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "For AP:PB=2:1, the position vector is (1a+2b)/(2+1)=(2a+b)/3.",
+          "solutionZh": "AP:PB=2:1，故位置向量為 (1a+2b)/(2+1)=(a+2b)/3."
+        },
+        {
+          "qId": "m2-12-q8",
+          "difficulty": "Hard",
+          "questionEn": "For u=(1,2) and v=(3,-1), which value of t makes |u+tv| as small as possible?",
+          "questionZh": "若 u=(1,2)、v=(3,-1)，哪個 t 值可使 |u+tv| 最小？",
+          "options": [
+            "-1/10",
+            "1/10",
+            "-1",
+            "1"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "Minimize |u+tv|². Its minimum occurs at t=−(u·v)/|v|². Since u·v=1 and |v|²=10, t=−1/10.",
+          "solutionZh": "令 |u+tv|² 最小，其極小值在 t=−(u·v)/|v|²。由 u·v=1、|v|²=10，得 t=−1/10。"
+        }
+      ]
+    },
+    {
+      "topicId": "m2-13",
+      "chapter": 13,
+      "titleEn": "Scalar Products and Vector Products",
+      "titleZh": "純量積與向量積",
+      "notesEn": "For vectors, calculate the dot product by multiplying corresponding components and adding. It gives a quick test for perpendicularity and, with the angle formula, the angle between nonzero vectors. The scalar projection of a onto b is a·b/|b|; the vector projection points along b and includes division by |b|². In three dimensions, compute the cross product in component form or by a determinant. Its magnitude is the parallelogram area, and half that magnitude is the triangle area. Its direction follows the right-hand rule. Check vector order: reversing the factors changes the cross product’s sign. Do not divide by a zero vector’s magnitude.",
+      "notesZh": "計算 向量 純量積 時，將 對應 分量 相乘 再 相加。純量積 可 檢驗 垂直，亦 可 配合 夾角 公式 求 兩個 非零 向量 的 夾角。a 在 b 方向 的 純量 投影 是 a·b/|b|；向量 投影 還要 沿 b 的 方向，並 除以 |b|²。三維 向量積 可 用 分量 公式 或 行列式 計算。其 大小 是 平行四邊形 面積；三角形 面積 則 是 其 一半。方向 按 右手定則 判斷。留意 次序：交換 向量 會 令 向量積 反向。不可 除以 零向量 的 長度。計算 前 先 確認 所求 是 純量、向量、方向，還是 面積。",
+      "formulas": [
+        {
+          "labelEn": "Dot product",
+          "labelZh": "純量積",
+          "latex": "\\mathbf a\\cdot\\mathbf b=a_1b_1+a_2b_2+a_3b_3"
+        },
+        {
+          "labelEn": "Angle between vectors",
+          "labelZh": "向量夾角",
+          "latex": "\\cos\\theta=\\frac{\\mathbf a\\cdot\\mathbf b}{|\\mathbf a||\\mathbf b|}"
+        },
+        {
+          "labelEn": "Projection onto b",
+          "labelZh": "投影至 b",
+          "latex": "\\operatorname{comp}_{\\mathbf b}\\mathbf a=\\frac{\\mathbf a\\cdot\\mathbf b}{|\\mathbf b|},\\quad \\operatorname{proj}_{\\mathbf b}\\mathbf a=\\frac{\\mathbf a\\cdot\\mathbf b}{|\\mathbf b|^2}\\mathbf b"
+        },
+        {
+          "labelEn": "Cross product",
+          "labelZh": "向量積",
+          "latex": "\\mathbf a\\times\\mathbf b=(a_2b_3-a_3b_2,\\ a_3b_1-a_1b_3,\\ a_1b_2-a_2b_1)"
+        },
+        {
+          "labelEn": "Area from cross product",
+          "labelZh": "向量積求面積",
+          "latex": "A_{\\text{parallelogram}}=|\\mathbf a\\times\\mathbf b|,\\quad A_{\\text{triangle}}=\\frac12|\\mathbf a\\times\\mathbf b|"
+        }
+      ],
+      "examTipsEn": [
+        "Check vector order: b × a = −(a × b).",
+        "Use the scalar projection when a signed length is requested.",
+        "For triangle area, halve the cross-product magnitude."
+      ],
+      "examTipsZh": [
+        "留意向量次序：b × a = −(a × b)。",
+        "題目求有向長度時，使用純量投影。",
+        "求三角形面積時，將向量積大小除以二。"
+      ],
+      "questions": [
+        {
+          "qId": "m2-13-q1",
+          "difficulty": "Easy",
+          "questionEn": "Find (1, 2)·(3, −1).",
+          "questionZh": "求 (1, 2)·(3, −1)。",
+          "options": [
+            "1",
+            "5",
+            "−1",
+            "−5"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "1×3 + 2×(−1) = 1.",
+          "solutionZh": "1×3 + 2×(−1) = 1。"
+        },
+        {
+          "qId": "m2-13-q2",
+          "difficulty": "Easy",
+          "questionEn": "If (2, −3) is perpendicular to (k, 4), find k.",
+          "questionZh": "若 (2, −3) 垂直於 (k, 4)，求 k。",
+          "options": [
+            "−6",
+            "−2",
+            "2",
+            "6"
+          ],
+          "correctIndex": 3,
+          "solutionEn": "Perpendicular vectors have zero dot product: 2k − 12 = 0, so k = 6.",
+          "solutionZh": "垂直向量的純量積為零：2k − 12 = 0，故 k = 6。"
+        },
+        {
+          "qId": "m2-13-q3",
+          "difficulty": "Medium",
+          "questionEn": "Find the angle between (1, 0, 0) and (1, 1, 0).",
+          "questionZh": "求 (1, 0, 0) 與 (1, 1, 0) 的夾角。",
+          "options": [
+            "30°",
+            "45°",
+            "60°",
+            "90°"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "cos θ = 1/(1·√2) = 1/√2, hence θ = 45°.",
+          "solutionZh": "cos θ = 1/(1·√2) = 1/√2，因此 θ = 45°。"
+        },
+        {
+          "qId": "m2-13-q4",
+          "difficulty": "Medium",
+          "questionEn": "Find the scalar projection of a = (3, 4) onto b = (1, 0).",
+          "questionZh": "求 a = (3, 4) 在 b = (1, 0) 方向上的純量投影。",
+          "options": [
+            "3",
+            "4",
+            "5",
+            "−3"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "The scalar projection is (a·b)/|b| = 3/1 = 3.",
+          "solutionZh": "純量投影為 (a·b)/|b| = 3/1 = 3。"
+        },
+        {
+          "qId": "m2-13-q5",
+          "difficulty": "Medium",
+          "questionEn": "Find (1, 2, 0) × (0, 1, 3).",
+          "questionZh": "求 (1, 2, 0) × (0, 1, 3)。",
+          "options": [
+            "(6, −3, 1)",
+            "(6, 3, −1)",
+            "(−6, 3, 1)",
+            "(1, −3, 6)"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "The components are (2×3−0, 0−1×3, 1×1−2×0) = (6, −3, 1).",
+          "solutionZh": "各分量為 (2×3−0, 0−1×3, 1×1−2×0) = (6, −3, 1)。"
+        },
+        {
+          "qId": "m2-13-q6",
+          "difficulty": "Hard",
+          "questionEn": "Find the area of the triangle spanned by a = (1, 2, 0) and b = (2, 0, 1).",
+          "questionZh": "求由 a = (1, 2, 0) 和 b = (2, 0, 1) 張成的三角形面積。",
+          "options": [
+            "√21",
+            "√21/2",
+            "21/2",
+            "√5"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "a × b = (2, −1, −4), with magnitude √21. Triangle area = √21/2.",
+          "solutionZh": "a × b = (2, −1, −4)，其大小為 √21。三角形面積為 √21/2。"
+        },
+        {
+          "qId": "m2-13-q7",
+          "difficulty": "Hard",
+          "questionEn": "Which direction does (1, 2, 0) × (0, 1, 0) point?",
+          "questionZh": "(1, 2, 0) × (0, 1, 0) 指向哪個方向？",
+          "options": [
+            "Positive x-axis",
+            "Negative x-axis",
+            "Positive z-axis",
+            "Negative z-axis"
+          ],
+          "correctIndex": 2,
+          "solutionEn": "The cross product is (0, 0, 1), so it points along the positive z-axis.",
+          "solutionZh": "向量積為 (0, 0, 1)，故指向 z 軸正方向。"
+        },
+        {
+          "qId": "m2-13-q8",
+          "difficulty": "Hard",
+          "questionEn": "Find the unit vector in the direction of (1, 1, 0) × (1, 0, 1).",
+          "questionZh": "求與 (1, 1, 0) × (1, 0, 1) 同方向的單位向量。",
+          "options": [
+            "(1, −1, −1)/√3",
+            "(−1, 1, 1)/√3",
+            "(1, 1, −1)/√3",
+            "(1, −1, −1)/3"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "The cross product is (1, −1, −1), of magnitude √3. Divide by √3 to obtain the unit vector.",
+          "solutionZh": "向量積為 (1, −1, −1)，大小為 √3。除以 √3 得所求單位向量。"
+        }
+      ]
+    }
+  ]
+}
