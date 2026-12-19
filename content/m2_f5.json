@@ -314,7 +314,7 @@
           "options": [
             "9/2",
             "0",
-            "27/6",
+            "5",
             "3"
           ],
           "correctIndex": 0,
@@ -484,9 +484,9 @@
             "9pi",
             "18pi"
           ],
-          "correctIndex": 0,
-          "solutionEn": "Using cylindrical shells, V = 2pi integral_0^3 x(3 - x) dx = 2pi(9/2 - 9/3) = 3pi cubic units.",
-          "solutionZh": "用圓柱殼法，V = 2pi 乘積分 0 至 3 的 x(3 - x) dx = 2pi(9/2 - 9/3) = 3pi 立方單位。"
+          "correctIndex": 2,
+          "solutionEn": "Using cylindrical shells, V = 2π∫₀³ x(3−x) dx = 2π[(3/2)x² − x³/3]₀³ = 2π(27/2 − 9) = 9π cubic units.",
+          "solutionZh": "用圓柱殼法，V = 2π∫₀³ x(3−x) dx = 2π[(3/2)x² − x³/3]₀³ = 2π(27/2 − 9) = 9π 立方單位。"
         },
         {
           "qId": "m2-9-q8",
@@ -759,8 +759,8 @@
             "(3, 2, 1)"
           ],
           "correctIndex": 0,
-          "solutionEn": "Subtract the first equation from the second and third to get x − 2y = −3 and −x + y − 2z = −4. The solution (1, 2, 3) satisfies these and the first equation; elimination gives this unique solution.",
-          "solutionZh": "第二式減第一式得 x − 2y = −3；第三式減第一式得 −x + y − 2z = −4。消元並配合第一式可得唯一解 (1, 2, 3)。"
+          "solutionEn": "Subtract the first equation from the second to get x − 2y = −3, and from the third to get y − 2z = −4. Together with x + y + z = 6, elimination gives the unique solution (1, 2, 3).",
+          "solutionZh": "第二式減第一式得 x − 2y = −3；第三式減第一式得 y − 2z = −4。配合 x + y + z = 6 消元，可得唯一解 (1, 2, 3)。"
         },
         {
           "qId": "m2-11-q4",
