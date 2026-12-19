@@ -1,0 +1,934 @@
+{
+  "manifest": {
+    "version": "1.0.0",
+    "defaultExamDate": "2029-04-12T08:30:00+08:00",
+    "subjects": [
+      {
+        "id": "chem",
+        "nameEn": "Chemistry",
+        "nameZh": "化學",
+        "category": "Elective",
+        "cdnUrl": "https://cdn.jsdelivr.net/gh/kohzen/hkdse-content@main/content/CHEM.json"
+      }
+    ]
+  },
+  "subject": {
+    "subjectId": "chem",
+    "subjectNameEn": "Chemistry",
+    "subjectNameZh": "化學",
+    "topics": [
+      {
+        "topicId": "chem-1",
+        "titleEn": "Planet Earth",
+        "titleZh": "地球",
+        "notesEn": "Air is a mixture, mainly nitrogen (about 78%) and oxygen (about 21%), with argon, carbon dioxide and variable water vapour. Fractional distillation separates liquefied air: air is purified (water vapour and carbon dioxide removed), cooled and compressed until liquid, then warmed in a fractionating column. Nitrogen (lower boiling point, −196 °C) distils before oxygen (−183 °C). Sea water is a source of water and dissolved salts. Water can be obtained by distillation; electrolysis of acidified water gives hydrogen at the cathode and oxygen at the anode in a 2:1 volume ratio. Limestone is mainly calcium carbonate. On heating, CaCO3 decomposes to calcium oxide and carbon dioxide; carbon dioxide turns limewater milky. Water is tested with anhydrous copper(II) sulfate (white to blue) or cobalt chloride paper (blue to pink). Chloride ions give a white precipitate with acidified silver nitrate; sodium ions give a yellow flame and calcium ions a brick-red flame.",
+        "notesZh": "空氣是混合物，主要成分為氮氣（約 78%）和氧氣（約 21%），另含氬、二氧化碳及含量可變的水蒸氣。分餾液態空氣：先除去水蒸氣和二氧化碳，將空氣冷卻、加壓液化，再於分餾塔中逐漸升溫。氮氣沸點較低（−196 °C），先蒸餾出；氧氣沸點為 −183 °C。海水是水和溶解鹽類的來源；可用蒸餾取得水。電解酸化水時，陰極產生氫氣，陽極產生氧氣，體積比為 2:1。石灰石主要含碳酸鈣。加熱 CaCO3 會分解成氧化鈣和二氧化碳；二氧化碳使石灰水變乳白色。水可使無水硫酸銅由白色變藍色，或使氯化鈷試紙由藍色變粉紅色。氯離子與酸化硝酸銀產生白色沉澱；鈉離子火焰呈黃色，鈣離子呈磚紅色。",
+        "formulas": [
+          {
+            "labelEn": "Thermal decomposition of calcium carbonate",
+            "labelZh": "碳酸鈣的熱分解",
+            "latex": "\\text{CaCO}_3(s) \\xrightarrow{\\Delta} \\text{CaO}(s)+\\text{CO}_2(g)"
+          },
+          {
+            "labelEn": "Electrolysis of water",
+            "labelZh": "水的電解",
+            "latex": "2\\text{H}_2\\text{O}(l) \\rightarrow 2\\text{H}_2(g)+\\text{O}_2(g)"
+          },
+          {
+            "labelEn": "Test for chloride ions",
+            "labelZh": "氯離子測試",
+            "latex": "\\text{Ag}^+(aq)+\\text{Cl}^-(aq) \\rightarrow \\text{AgCl}(s)"
+          },
+          {
+            "labelEn": "Test for carbon dioxide",
+            "labelZh": "二氧化碳測試",
+            "latex": "\\text{Ca(OH)}_2(aq)+\\text{CO}_2(g) \\rightarrow \\text{CaCO}_3(s)+\\text{H}_2\\text{O}(l)"
+          }
+        ],
+        "examTipsEn": [
+          "State that air must be purified before liquefaction; frozen water and carbon dioxide can block equipment.",
+          "For gas-volume comparisons, specify the same temperature and pressure; electrolysis gives H2:O2 = 2:1."
+        ],
+        "examTipsZh": [
+          "指出空氣液化前須先淨化；水和二氧化碳結冰可堵塞設備。",
+          "比較氣體體積時須註明溫度和壓力相同；電解水的 H2:O2 體積比為 2:1。"
+        ],
+        "questions": [
+          {
+            "qId": "chem-1-q1",
+            "difficulty": "Easy",
+            "questionEn": "Which gas distils first from liquid air?",
+            "questionZh": "液態空氣升溫時哪種氣體首先蒸餾出？",
+            "options": [
+              "Oxygen",
+              "Nitrogen",
+              "Argon",
+              "Carbon dioxide"
+            ],
+            "correctIndex": 1,
+            "solutionEn": "Nitrogen has the lower boiling point (−196 °C), so it vaporises first.",
+            "solutionZh": "氮氣沸點較低（−196 °C），因此首先汽化。"
+          },
+          {
+            "qId": "chem-1-q2",
+            "difficulty": "Easy",
+            "questionEn": "A gas turns limewater milky. Identify it.",
+            "questionZh": "一種氣體使石灰水變乳白色。辨認該氣體。",
+            "options": [
+              "Hydrogen",
+              "Oxygen",
+              "Carbon dioxide",
+              "Nitrogen"
+            ],
+            "correctIndex": 2,
+            "solutionEn": "Carbon dioxide forms insoluble calcium carbonate with limewater.",
+            "solutionZh": "二氧化碳與石灰水形成不溶性碳酸鈣。"
+          },
+          {
+            "qId": "chem-1-q3",
+            "difficulty": "Medium",
+            "questionEn": "What is the volume ratio of hydrogen to oxygen in water electrolysis?",
+            "questionZh": "電解水所得氫氣與氧氣的體積比是多少？",
+            "options": [
+              "1:2",
+              "2:1",
+              "1:1",
+              "3:1"
+            ],
+            "correctIndex": 1,
+            "solutionEn": "The balanced equation produces two moles of hydrogen per mole of oxygen.",
+            "solutionZh": "配平方程式顯示每一摩爾氧氣產生兩摩爾氫氣。"
+          },
+          {
+            "qId": "chem-1-q4",
+            "difficulty": "Medium",
+            "questionEn": "Which test result indicates chloride ions?",
+            "questionZh": "哪項測試結果顯示有氯離子？",
+            "options": [
+              "Yellow flame",
+              "White precipitate with acidified silver nitrate",
+              "Blue anhydrous copper sulfate",
+              "Milky limewater"
+            ],
+            "correctIndex": 1,
+            "solutionEn": "Ag+ reacts with Cl− to form a white AgCl precipitate.",
+            "solutionZh": "Ag+ 與 Cl− 反應形成白色 AgCl 沉澱。"
+          },
+          {
+            "qId": "chem-1-q5",
+            "difficulty": "Hard",
+            "questionEn": "What colour change occurs when anhydrous copper(II) sulfate detects water?",
+            "questionZh": "無水硫酸銅用於測試水時會有甚麼顏色變化？",
+            "options": [
+              "Blue to white",
+              "White to blue",
+              "Pink to blue",
+              "Green to yellow"
+            ],
+            "correctIndex": 1,
+            "solutionEn": "Hydration changes white anhydrous copper(II) sulfate to blue hydrated salt.",
+            "solutionZh": "無水硫酸銅水合後由白色變成藍色。"
+          }
+        ]
+      },
+      {
+        "topicId": "chem-2",
+        "titleEn": "Microscopic World I: Atomic Structure and Periodic Table",
+        "titleZh": "微觀世界 I：原子結構與週期表",
+        "notesEn": "An atom contains protons (relative charge +1, relative mass 1) and neutrons (0, 1) in a tiny nucleus, with electrons (−1, negligible mass) in shells. For a neutral atom, proton number = electron number; nucleon number = protons + neutrons. Isotopes have the same proton number but different neutron numbers. Relative atomic mass, Ar, is the weighted mean of isotopic masses relative to 1/12 of a carbon-12 atom. Electrons occupy shells; for the first 20 elements the simple arrangements follow 2,8,8,2. Period number indicates occupied shells; for main-group elements, group number relates to outer-shell electrons. Group I reactivity increases down the group; Group VII reactivity decreases down the group; Group 0 elements are very unreactive owing to stable outer shells. Group II metals form 2+ ions.",
+        "notesZh": "原子由微小原子核及核外電子層組成。質子相對電荷 +1、相對質量 1；中子為 0、1；電子為 −1，質量可忽略。中性原子的質子數等於電子數；核子數 = 質子數 + 中子數。同位素的質子數相同，但中子數不同。相對原子質量 Ar 是各同位素質量相對於碳-12 原子質量十二分之一的加權平均值。電子填入電子層；首 20 種元素的簡化排布遵循 2,8,8,2。週期數表示佔據的電子層數；主族元素的族數與最外層電子數相關。第 I 族活潑性向下增加；第 VII 族向下減少；第 0 族最外層穩定，反應性很低。第 II 族金屬形成 2+ 離子。",
+        "formulas": [
+          {
+            "labelEn": "Nucleon number",
+            "labelZh": "核子數",
+            "latex": "A=Z+N"
+          },
+          {
+            "labelEn": "Neutrons in an atom",
+            "labelZh": "原子中的中子數",
+            "latex": "N=A-Z"
+          },
+          {
+            "labelEn": "Relative atomic mass",
+            "labelZh": "相對原子質量",
+            "latex": "A_r=\\frac{\\sum(\\text{isotopic mass}\\times\\text{percentage abundance})}{100}"
+          },
+          {
+            "labelEn": "Ion charge",
+            "labelZh": "離子電荷",
+            "latex": "\\text{charge}=\\text{protons}-\\text{electrons}"
+          }
+        ],
+        "examTipsEn": [
+          "Isotopes differ in neutron number, not proton number; do not confuse mass number with Ar.",
+          "Periodic trends describe reactivity, not necessarily reaction speed under all conditions."
+        ],
+        "examTipsZh": [
+          "同位素的中子數不同而非質子數不同；不可混淆質量數與 Ar。",
+          "週期趨勢描述活潑性，不代表任何條件下的反應速率。"
+        ],
+        "questions": [
+          {
+            "qId": "chem-2-q1",
+            "difficulty": "Easy",
+            "questionEn": "An atom contains 17 protons and 18 neutrons. Find its nucleon number.",
+            "questionZh": "某原子含 17 個質子和 18 個中子。求其核子數。",
+            "options": [
+              "17",
+              "18",
+              "35",
+              "1"
+            ],
+            "correctIndex": 2,
+            "solutionEn": "Nucleon number = protons + neutrons = 17 + 18 = 35.",
+            "solutionZh": "核子數 = 質子數 + 中子數 = 17 + 18 = 35。"
+          },
+          {
+            "qId": "chem-2-q2",
+            "difficulty": "Easy",
+            "questionEn": "Isotopes of an element have the same number of which particles?",
+            "questionZh": "某元素的同位素有相同數目的哪種粒子？",
+            "options": [
+              "Neutrons",
+              "Protons",
+              "Nucleons",
+              "Neutrons and electrons always"
+            ],
+            "correctIndex": 1,
+            "solutionEn": "Isotopes share the same proton number but differ in neutron number.",
+            "solutionZh": "同位素的質子數相同，但中子數不同。"
+          },
+          {
+            "qId": "chem-2-q3",
+            "difficulty": "Medium",
+            "questionEn": "Choose the electron arrangement of chlorine, atomic number 17.",
+            "questionZh": "選出氯（原子序 17）的電子排布。",
+            "options": [
+              "2,8,7",
+              "2,7,8",
+              "2,8,8",
+              "2,8,6"
+            ],
+            "correctIndex": 0,
+            "solutionEn": "A neutral chlorine atom has 17 electrons: 2 in the first shell, 8 in the second and 7 in the third.",
+            "solutionZh": "中性氯原子有 17 個電子：第一層 2 個、第二層 8 個、第三層 7 個。"
+          },
+          {
+            "qId": "chem-2-q4",
+            "difficulty": "Medium",
+            "questionEn": "Which statement about Group VII reactivity is correct?",
+            "questionZh": "有關第 VII 族活潑性的哪項陳述正確？",
+            "options": [
+              "Increases down the group",
+              "Decreases down the group",
+              "Remains constant",
+              "All are inert"
+            ],
+            "correctIndex": 1,
+            "solutionEn": "Down Group VII, atoms gain an electron less readily as atomic size and shielding increase.",
+            "solutionZh": "沿第 VII 族向下，原子半徑及屏蔽效應增加，原子較難獲得電子，故活潑性下降。"
+          },
+          {
+            "qId": "chem-2-q5",
+            "difficulty": "Hard",
+            "questionEn": "An element has isotopes of mass 10 (20%) and 11 (80%). Calculate Ar.",
+            "questionZh": "某元素的同位素質量為 10（20%）及 11（80%）。計算 Ar。",
+            "options": [
+              "10.2",
+              "10.5",
+              "10.8",
+              "11.0"
+            ],
+            "correctIndex": 2,
+            "solutionEn": "Ar = (10×20 + 11×80)/100 = 10.8.",
+            "solutionZh": "Ar = (10×20 + 11×80)/100 = 10.8。"
+          }
+        ]
+      },
+      {
+        "topicId": "chem-3",
+        "titleEn": "Microscopic World I: Chemical Bonding",
+        "titleZh": "微觀世界 I：化學鍵",
+        "notesEn": "Ionic bonding is the electrostatic attraction between oppositely charged ions formed by electron transfer, usually from a metal to a non-metal. A dot-and-cross diagram shows outer-shell electrons and their origins; show brackets and charges for ions. Covalent bonding is attraction between nuclei and a shared pair of electrons; a dative covalent bond has both shared electrons donated by one atom. Metallic bonding is electrostatic attraction between positive metal ions and delocalized electrons. An ionic formula gives the simplest whole-number ratio of ions and must be electrically neutral. Molecular formula gives actual atom numbers in a molecule. Relative formula mass (Mr) or relative molecular mass is the sum of relative atomic masses in the formula. Use correct subscripts and distinguish ionic formula units from molecules.",
+        "notesZh": "離子鍵是相反電荷離子之間的靜電引力；離子通常由電子從金屬轉移至非金屬而形成。電子點叉圖顯示最外層電子及其來源；離子須加方括號和電荷。共價鍵是原子核與共用電子對之間的吸引力；配位共價鍵的共用電子對由同一原子提供。金屬鍵是正金屬離子與離域電子之間的靜電引力。離子化合物式表示離子的最簡整數比，整體須電中性。分子式表示分子內原子的實際數目。相對式量 Mr 或相對分子質量是化學式中各相對原子質量的總和。使用正確下標，並分辨離子式量單位與分子。",
+        "formulas": [
+          {
+            "labelEn": "Ionic compound formula",
+            "labelZh": "離子化合物化學式",
+            "latex": "\\text{total positive charge}=|\\text{total negative charge}|"
+          },
+          {
+            "labelEn": "Relative formula mass",
+            "labelZh": "相對式量",
+            "latex": "M_r=\\sum A_r"
+          },
+          {
+            "labelEn": "Calcium chloride formation",
+            "labelZh": "氯化鈣的形成",
+            "latex": "\\text{Ca}^{2+}+2\\text{Cl}^- \\rightarrow \\text{CaCl}_2"
+          },
+          {
+            "labelEn": "Ammonium ion dative bond",
+            "labelZh": "銨離子的配位鍵",
+            "latex": "\\text{NH}_3+\\text{H}^+ \\rightarrow \\text{NH}_4^+"
+          }
+        ],
+        "examTipsEn": [
+          "In ionic dot-and-cross diagrams, show transfer and final ion charges; do not draw molecules of ionic solids.",
+          "A dative bond is still a covalent bond after formation; the shared pair originally comes from one atom."
+        ],
+        "examTipsZh": [
+          "離子點叉圖須顯示電子轉移及最後離子電荷；離子固體不應畫成分子。",
+          "配位鍵形成後仍屬共價鍵；共用電子對最初由一個原子提供。"
+        ],
+        "questions": [
+          {
+            "qId": "chem-3-q1",
+            "difficulty": "Easy",
+            "questionEn": "What is the main bonding force between oppositely charged ions?",
+            "questionZh": "相反電荷離子之間的主要成鍵作用力是甚麼？",
+            "options": [
+              "Shared electron pair",
+              "Electrostatic attraction",
+              "Weak van der Waals' forces",
+              "Magnetic attraction"
+            ],
+            "correctIndex": 1,
+            "solutionEn": "Ionic bonding is electrostatic attraction between oppositely charged ions.",
+            "solutionZh": "離子鍵是相反電荷離子之間的靜電引力。"
+          },
+          {
+            "qId": "chem-3-q2",
+            "difficulty": "Easy",
+            "questionEn": "Select the neutral formula formed by Mg2+ and Cl−.",
+            "questionZh": "選出 Mg2+ 與 Cl− 形成的電中性化學式。",
+            "options": [
+              "MgCl",
+              "MgCl2",
+              "Mg2Cl",
+              "Mg2Cl2"
+            ],
+            "correctIndex": 1,
+            "solutionEn": "One Mg2+ requires two Cl− ions to balance the total charge.",
+            "solutionZh": "一個 Mg2+ 需要兩個 Cl− 以平衡總電荷。"
+          },
+          {
+            "qId": "chem-3-q3",
+            "difficulty": "Medium",
+            "questionEn": "Who initially donates both electrons in a dative covalent bond?",
+            "questionZh": "配位共價鍵中的兩個電子最初由誰提供？",
+            "options": [
+              "Each atom supplies one",
+              "One atom supplies both",
+              "Neither atom",
+              "The nucleus"
+            ],
+            "correctIndex": 1,
+            "solutionEn": "A dative bond forms when one atom donates both electrons in the shared pair.",
+            "solutionZh": "配位鍵由一個原子提供共用電子對中的兩個電子而形成。"
+          },
+          {
+            "qId": "chem-3-q4",
+            "difficulty": "Medium",
+            "questionEn": "Calculate Mr of CaCO3 (Ca=40, C=12, O=16).",
+            "questionZh": "計算 CaCO3 的 Mr（Ca=40、C=12、O=16）。",
+            "options": [
+              "68",
+              "84",
+              "100",
+              "116"
+            ],
+            "correctIndex": 2,
+            "solutionEn": "Mr = 40 + 12 + 3(16) = 100.",
+            "solutionZh": "Mr = 40 + 12 + 3(16) = 100。"
+          },
+          {
+            "qId": "chem-3-q5",
+            "difficulty": "Hard",
+            "questionEn": "Which description best represents metallic bonding?",
+            "questionZh": "哪項最能描述金屬鍵？",
+            "options": [
+              "Positive ions attracted to delocalized electrons",
+              "Neutral molecules attracted together",
+              "Alternating ions only",
+              "Shared pairs between metal atoms"
+            ],
+            "correctIndex": 0,
+            "solutionEn": "Metallic bonding is attraction between positive metal ions and delocalized electrons.",
+            "solutionZh": "金屬鍵是正金屬離子與離域電子之間的吸引力。"
+          }
+        ]
+      },
+      {
+        "topicId": "chem-4",
+        "titleEn": "Microscopic World I: Structures and Properties",
+        "titleZh": "微觀世界 I：結構與性質",
+        "notesEn": "Giant ionic lattices contain oppositely charged ions held by strong electrostatic forces in all directions. They have high melting points; solid ionic compounds do not conduct because ions are fixed, but molten or aqueous compounds conduct due to mobile ions. Giant covalent structures (diamond, graphite, quartz/silicon dioxide) contain many strong covalent bonds and generally have high melting points. Diamond is hard and non-conducting; graphite has layers, weak forces between layers and delocalized electrons, so it conducts. Simple molecular substances have strong covalent bonds within molecules but weak van der Waals' forces between molecules, giving low melting/boiling points; they generally do not conduct. Metals have positive ions in a sea of delocalized electrons, explaining conductivity, malleability and often high melting points. Solubility depends on interactions; do not infer it solely from bonding labels.",
+        "notesZh": "巨大離子晶格由各方向的強靜電力維繫。熔點高；固態離子化合物因離子固定而不導電，熔融或水溶液中的可移動離子則能導電。巨大共價結構（鑽石、石墨、石英／二氧化矽）含大量強共價鍵，一般熔點高。鑽石堅硬且不導電；石墨呈層狀，層間作用力弱，並有離域電子，因此能導電。簡單分子物質的分子內共價鍵強，但分子間的范德華力弱，故熔點及沸點低；一般不導電。金屬含正離子及離域電子海，可解釋其導電性、延展性及通常較高的熔點。溶解度取決於粒子間作用，不可單憑鍵的類別推斷。",
+        "formulas": [
+          {
+            "labelEn": "Ionic conduction condition",
+            "labelZh": "離子導電條件",
+            "latex": "\\text{mobile ions} \\Rightarrow \\text{electrical conduction}"
+          },
+          {
+            "labelEn": "Graphite conductivity",
+            "labelZh": "石墨導電性",
+            "latex": "\\text{delocalized electrons} \\rightarrow \\text{electrical conduction}"
+          },
+          {
+            "labelEn": "Simple molecular melting",
+            "labelZh": "簡單分子物質熔化",
+            "latex": "\\text{overcome weak intermolecular forces}"
+          },
+          {
+            "labelEn": "Quartz composition",
+            "labelZh": "石英的組成",
+            "latex": "\\text{SiO}_2(s)"
+          }
+        ],
+        "examTipsEn": [
+          "For ionic conduction, state that ions are mobile in molten/aqueous states; electrons are not the charge carriers.",
+          "In simple molecular substances, melting overcomes intermolecular forces, not the covalent bonds within molecules."
+        ],
+        "examTipsZh": [
+          "解釋離子導電時，須指出熔融或水溶液中離子可移動；載流粒子不是電子。",
+          "簡單分子物質熔化時克服的是分子間作用力，而非分子內共價鍵。"
+        ],
+        "questions": [
+          {
+            "qId": "chem-4-q1",
+            "difficulty": "Easy",
+            "questionEn": "Why does solid sodium chloride fail to conduct electricity?",
+            "questionZh": "為何固態氯化鈉不能導電？",
+            "options": [
+              "It has no charged particles",
+              "Its ions are fixed in position",
+              "It has weak ionic bonds",
+              "It contains mobile electrons"
+            ],
+            "correctIndex": 1,
+            "solutionEn": "The ions are held in fixed lattice positions and cannot carry charge through the solid.",
+            "solutionZh": "離子固定於晶格位置，不能在固體中移動傳電。"
+          },
+          {
+            "qId": "chem-4-q2",
+            "difficulty": "Easy",
+            "questionEn": "What feature allows graphite to conduct electricity?",
+            "questionZh": "石墨的哪項特徵使其能導電？",
+            "options": [
+              "Mobile protons",
+              "Delocalized electrons",
+              "Mobile carbon ions",
+              "Weak covalent bonds"
+            ],
+            "correctIndex": 1,
+            "solutionEn": "Graphite has delocalized electrons that can move through its layers.",
+            "solutionZh": "石墨具有可在層內移動的離域電子。"
+          },
+          {
+            "qId": "chem-4-q3",
+            "difficulty": "Medium",
+            "questionEn": "Why does solid iodine have a relatively low melting point?",
+            "questionZh": "為何固態碘的熔點相對較低？",
+            "options": [
+              "Weak van der Waals' forces between molecules",
+              "Weak covalent bonds inside molecules",
+              "Ionic lattice",
+              "Mobile ions"
+            ],
+            "correctIndex": 0,
+            "solutionEn": "Melting iodine overcomes weak intermolecular van der Waals' forces.",
+            "solutionZh": "碘熔化時克服分子間微弱的范德華力。"
+          },
+          {
+            "qId": "chem-4-q4",
+            "difficulty": "Medium",
+            "questionEn": "Which giant covalent substance conducts electricity?",
+            "questionZh": "哪種巨大共價物質能導電？",
+            "options": [
+              "Diamond",
+              "Graphite",
+              "Quartz",
+              "Sulfur"
+            ],
+            "correctIndex": 1,
+            "solutionEn": "Graphite has delocalized electrons; diamond and quartz lack mobile charge carriers.",
+            "solutionZh": "石墨具有離域電子；鑽石和石英沒有可移動載流粒子。"
+          },
+          {
+            "qId": "chem-4-q5",
+            "difficulty": "Hard",
+            "questionEn": "Why can layers in a metal be displaced without the structure shattering?",
+            "questionZh": "為何金屬中的層可移動而結構不會碎裂？",
+            "options": [
+              "Metallic bonding is non-directional",
+              "Covalent bonds are weak",
+              "Ions become neutral",
+              "Electrons are fixed"
+            ],
+            "correctIndex": 0,
+            "solutionEn": "Non-directional metallic bonding remains when layers of ions slide past one another.",
+            "solutionZh": "金屬鍵沒有方向性，離子層滑動時金屬鍵仍能維持。"
+          }
+        ]
+      },
+      {
+        "topicId": "chem-5",
+        "titleEn": "Metals: Occurrence, Extraction and Reactivity",
+        "titleZh": "金屬：存在、提取與活潑性",
+        "notesEn": "The reactivity series orders metals by ease of oxidation: K, Na, Ca, Mg, Al, (C), Zn, Fe, (H), Cu, Ag, Au. Metals above carbon are generally extracted by electrolysis of molten compounds; less reactive metals below carbon can often be extracted by reduction with carbon/CO. Metals react with oxygen to form oxides; reactive metals react with cold water to form hydroxide and hydrogen, while some react with steam to form oxide and hydrogen. Metals above hydrogen react with dilute acids to form a salt and hydrogen. A more reactive metal displaces a less reactive metal from its aqueous salt. Net ionic equations omit spectator ions. Aluminium appears less reactive if its protective oxide layer prevents visible reaction.",
+        "notesZh": "金屬活潑性序列按氧化難易排列：K、Na、Ca、Mg、Al、（C）、Zn、Fe、（H）、Cu、Ag、Au。碳以上的金屬一般以電解熔融化合物提取；碳以下較不活潑金屬通常可用碳／一氧化碳還原。金屬與氧氣反應生成氧化物；活潑金屬與冷水反應生成氫氧化物和氫氣，部分金屬與水蒸氣反應生成氧化物和氫氣。排在氫以上的金屬與稀酸反應生成鹽和氫氣。較活潑金屬可從其水溶液鹽中置換較不活潑金屬。淨離子方程式須刪去旁觀離子。鋁表面保護性氧化層可能遮蔽其反應，令可見反應較慢。",
+        "formulas": [
+          {
+            "labelEn": "Metal and acid",
+            "labelZh": "金屬與酸",
+            "latex": "\\text{metal}+\\text{acid} \\rightarrow \\text{salt}+\\text{H}_2"
+          },
+          {
+            "labelEn": "Metal displacement",
+            "labelZh": "金屬置換",
+            "latex": "\\text{M}(s)+\\text{X}^{n+}(aq) \\rightarrow \\text{M}^{n+}(aq)+\\text{X}(s)"
+          },
+          {
+            "labelEn": "Magnesium with steam",
+            "labelZh": "鎂與水蒸氣",
+            "latex": "\\text{Mg}(s)+\\text{H}_2\\text{O}(g) \\rightarrow \\text{MgO}(s)+\\text{H}_2(g)"
+          },
+          {
+            "labelEn": "Iron(III) oxide reduction",
+            "labelZh": "氧化鐵(III)還原",
+            "latex": "\\text{Fe}_2\\text{O}_3+3\\text{CO} \\rightarrow 2\\text{Fe}+3\\text{CO}_2"
+          }
+        ],
+        "examTipsEn": [
+          "A displacement reaction occurs only if the added metal is higher in the reactivity series.",
+          "Balance ionic equations for both atoms and charge; cancel spectator ions."
+        ],
+        "examTipsZh": [
+          "只有加入的金屬在活潑性序列中較高，才會發生置換反應。",
+          "配平離子方程式時須同時平衡原子和電荷，並消去旁觀離子。"
+        ],
+        "questions": [
+          {
+            "qId": "chem-5-q1",
+            "difficulty": "Easy",
+            "questionEn": "Which metal oxide can generally be reduced by carbon?",
+            "questionZh": "哪種金屬氧化物一般可用碳還原？",
+            "options": [
+              "Potassium",
+              "Magnesium",
+              "Aluminium",
+              "Zinc"
+            ],
+            "correctIndex": 3,
+            "solutionEn": "Zinc is below carbon in the reactivity series and its oxide can be reduced by carbon.",
+            "solutionZh": "鋅排在碳以下，其氧化物可用碳還原。"
+          },
+          {
+            "qId": "chem-5-q2",
+            "difficulty": "Easy",
+            "questionEn": "Identify the products of magnesium and dilute hydrochloric acid.",
+            "questionZh": "指出鎂與稀鹽酸反應的產物。",
+            "options": [
+              "MgCl2 and H2",
+              "MgO and Cl2",
+              "MgCl2 and O2",
+              "Mg and H2O"
+            ],
+            "correctIndex": 0,
+            "solutionEn": "A metal above hydrogen reacts with acid to form a salt and hydrogen: Mg + 2HCl → MgCl2 + H2.",
+            "solutionZh": "排在氫以上的金屬與酸生成鹽和氫氣：Mg + 2HCl → MgCl2 + H2。"
+          },
+          {
+            "qId": "chem-5-q3",
+            "difficulty": "Medium",
+            "questionEn": "Can copper displace zinc from zinc sulfate solution?",
+            "questionZh": "銅能否從硫酸鋅溶液置換鋅？",
+            "options": [
+              "Yes, copper is more reactive",
+              "Yes, all metals displace zinc",
+              "No, copper is less reactive",
+              "No, zinc is a non-metal"
+            ],
+            "correctIndex": 2,
+            "solutionEn": "Copper is below zinc in the reactivity series and cannot displace it.",
+            "solutionZh": "銅在活潑性序列中排在鋅以下，不能置換鋅。"
+          },
+          {
+            "qId": "chem-5-q4",
+            "difficulty": "Medium",
+            "questionEn": "What products form when calcium reacts with cold water?",
+            "questionZh": "鈣與冷水反應會生成甚麼？",
+            "options": [
+              "Calcium oxide and oxygen",
+              "Calcium hydroxide and hydrogen",
+              "Calcium hydride and oxygen",
+              "Calcium and hydrogen peroxide"
+            ],
+            "correctIndex": 1,
+            "solutionEn": "Calcium reacts with water to form calcium hydroxide and hydrogen.",
+            "solutionZh": "鈣與水反應生成氫氧化鈣和氫氣。"
+          },
+          {
+            "qId": "chem-5-q5",
+            "difficulty": "Hard",
+            "questionEn": "Why can aluminium appear unreactive despite its position in the series?",
+            "questionZh": "儘管鋁在序列中的位置，為何它可能看似不活潑？",
+            "options": [
+              "It is below copper",
+              "A protective oxide layer forms",
+              "It has no electrons",
+              "It is a noble gas"
+            ],
+            "correctIndex": 1,
+            "solutionEn": "A thin aluminium oxide layer protects the underlying metal from further reaction.",
+            "solutionZh": "薄的氧化鋁層保護內部金屬，阻止進一步反應。"
+          }
+        ]
+      },
+      {
+        "topicId": "chem-6",
+        "titleEn": "Metals: Reacting Masses and Corrosion",
+        "titleZh": "金屬：摩爾計算與鏽蝕",
+        "notesEn": "The mole is an amount containing Avogadro's constant, 6.02×10^23 entities. Molar mass in g mol−1 is numerically equal to relative formula/molecular mass. Use a balanced equation to convert mass to moles, apply mole ratios, then convert to requested quantity. Empirical formula is the simplest whole-number atom ratio; molecular formula is an integer multiple of it. Percentage yield compares actual product with theoretical maximum. Rusting of iron requires both oxygen and water; salt and acids accelerate corrosion. Rust is hydrated iron(III) oxide and flakes off, exposing fresh iron. Prevention includes barriers (paint, oil, plastic), galvanizing, alloying, and sacrificial protection using a more reactive metal such as zinc or magnesium. In sacrificial protection, the attached metal oxidizes preferentially.",
+        "notesZh": "一摩爾含阿伏加德羅常數 6.02×10^23 個微粒。摩爾質量（g mol−1）的數值等於相對式量／相對分子質量。使用配平方程式將質量換算為摩爾數，按摩爾比計算，再換算成所求量。實驗式是原子最簡整數比；分子式是實驗式的整數倍。百分產率比較實際產量與理論最高產量。鐵生鏽須同時有氧氣和水；鹽和酸會加快腐蝕。鐵鏽是水合氧化鐵(III)，會剝落並暴露新鮮鐵面。防鏽方法包括屏障（油漆、油、塑膠）、鍍鋅、合金化及用鋅或鎂等較活潑金屬作犧牲保護。犧牲保護中，附加金屬優先氧化。",
+        "formulas": [
+          {
+            "labelEn": "Amount of substance",
+            "labelZh": "物質的量",
+            "latex": "n=\\frac{m}{M}"
+          },
+          {
+            "labelEn": "Number of particles",
+            "labelZh": "粒子數目",
+            "latex": "N=nN_A;\\quad N_A=6.02\\times10^{23}\\,\\text{mol}^{-1}"
+          },
+          {
+            "labelEn": "Percentage yield",
+            "labelZh": "百分產率",
+            "latex": "\\%\\text{ yield}=\\frac{\\text{actual yield}}{\\text{theoretical yield}}\\times100\\%"
+          },
+          {
+            "labelEn": "Molecular formula multiplier",
+            "labelZh": "分子式倍數",
+            "latex": "k=\\frac{M_r(\\text{molecular})}{M_r(\\text{empirical})}"
+          }
+        ],
+        "examTipsEn": [
+          "Always use the balanced equation's mole ratio, not the mass ratio of coefficients.",
+          "Rusting requires both water and oxygen; a barrier prevents contact, while sacrificial metal corrodes instead of iron."
+        ],
+        "examTipsZh": [
+          "必須使用配平方程式的摩爾比，不可把係數當作質量比。",
+          "生鏽需要水和氧氣；屏障阻隔接觸，犧牲金屬則代替鐵腐蝕。"
+        ],
+        "questions": [
+          {
+            "qId": "chem-6-q1",
+            "difficulty": "Easy",
+            "questionEn": "Calculate moles in 12 g of carbon (Ar=12).",
+            "questionZh": "計算 12 g 碳的摩爾數（Ar=12）。",
+            "options": [
+              "0.5",
+              "1.0",
+              "2.0",
+              "12"
+            ],
+            "correctIndex": 1,
+            "solutionEn": "n = m/M = 12/12 = 1.0 mol.",
+            "solutionZh": "n = m/M = 12/12 = 1.0 mol。"
+          },
+          {
+            "qId": "chem-6-q2",
+            "difficulty": "Easy",
+            "questionEn": "Which pair of conditions is necessary for rusting?",
+            "questionZh": "生鏽必須具備哪一組條件？",
+            "options": [
+              "Oxygen and water",
+              "Nitrogen and water",
+              "Carbon dioxide only",
+              "Water only"
+            ],
+            "correctIndex": 0,
+            "solutionEn": "Rusting requires both oxygen and water.",
+            "solutionZh": "生鏽需要氧氣和水兩者。"
+          },
+          {
+            "qId": "chem-6-q3",
+            "difficulty": "Medium",
+            "questionEn": "Actual yield is 8 g and theoretical yield is 10 g. Calculate percentage yield.",
+            "questionZh": "實際產量為 8 g，理論產量為 10 g。計算百分產率。",
+            "options": [
+              "20%",
+              "80%",
+              "100%",
+              "125%"
+            ],
+            "correctIndex": 1,
+            "solutionEn": "Percentage yield = 8/10 × 100% = 80%.",
+            "solutionZh": "百分產率 = 8/10 × 100% = 80%。"
+          },
+          {
+            "qId": "chem-6-q4",
+            "difficulty": "Medium",
+            "questionEn": "A compound has a simplest C:H ratio of 1:2. Give its empirical formula.",
+            "questionZh": "某化合物的最簡 C:H 比為 1:2。寫出其實驗式。",
+            "options": [
+              "CH",
+              "CH2",
+              "C2H4",
+              "C2H2"
+            ],
+            "correctIndex": 1,
+            "solutionEn": "The empirical formula is the simplest whole-number ratio, CH2.",
+            "solutionZh": "實驗式為最簡整數比 CH2。"
+          },
+          {
+            "qId": "chem-6-q5",
+            "difficulty": "Hard",
+            "questionEn": "How does zinc provide sacrificial protection to exposed iron?",
+            "questionZh": "鋅如何犧牲保護裸露的鐵？",
+            "options": [
+              "Zinc is less reactive and blocks all water",
+              "Zinc oxidizes preferentially",
+              "Iron becomes a noble metal",
+              "Zinc neutralizes oxygen"
+            ],
+            "correctIndex": 1,
+            "solutionEn": "Zinc is more reactive and oxidizes in preference to iron, protecting it from oxidation.",
+            "solutionZh": "鋅較活潑，優先氧化，從而保護鐵免被氧化。"
+          }
+        ]
+      },
+      {
+        "topicId": "chem-7",
+        "titleEn": "Acids and Alkalis: Properties, Strength and pH",
+        "titleZh": "酸和鹽基：性質、強弱與 pH 值",
+        "notesEn": "An acid produces H+(aq) (more accurately H3O+) only in water; dry hydrogen chloride does not show acidic properties without water. Acids react with metals, bases/alkalis and carbonates. An alkali is a soluble base producing OH−(aq). Neutralization forms salt and water; net ionic equation H+ + OH− → H2O. Strong acids/alkalis ionize completely; weak ones ionize partially. Strength is degree of ionization, not concentration. Concentration may be expressed in g dm−3 or mol dm−3; c=n/V with V in dm3. pH = −log10[H+]; a one-unit pH decrease means tenfold increase in hydrogen-ion concentration. For strong monoprotic acid, [H+] approximately equals its molar concentration.",
+        "notesZh": "酸只在水中產生 H+(aq)（較準確為 H3O+）；乾燥氯化氫沒有水時不呈酸性。酸與金屬、鹼／鹽基及碳酸鹽反應。鹼是可溶的鹼，能產生 OH−(aq)。中和生成鹽和水；淨離子方程式為 H+ + OH− → H2O。強酸／強鹼完全電離；弱酸／弱鹼只部分電離。強弱指電離程度，不等同濃度。濃度可用 g dm−3 或 mol dm−3 表示；c=n/V，V須以 dm3 計。pH = −log10[H+]；pH下降一個單位表示氫離子濃度增加十倍。對強一元酸，[H+] 約等於其摩爾濃度。",
+        "formulas": [
+          {
+            "labelEn": "Amount concentration",
+            "labelZh": "物質量濃度",
+            "latex": "c=\\frac{n}{V}\\quad(V\\text{ in dm}^3)"
+          },
+          {
+            "labelEn": "Mass concentration",
+            "labelZh": "質量濃度",
+            "latex": "\\text{mass concentration}=\\frac{m}{V}\\quad(\\text{g dm}^{-3})"
+          },
+          {
+            "labelEn": "pH definition",
+            "labelZh": "pH 定義",
+            "latex": "\\text{pH}=-\\log_{10}[\\text{H}^+]"
+          },
+          {
+            "labelEn": "Neutralization ionic equation",
+            "labelZh": "中和離子方程式",
+            "latex": "\\text{H}^+(aq)+\\text{OH}^-(aq) \\rightarrow \\text{H}_2\\text{O}(l)"
+          }
+        ],
+        "examTipsEn": [
+          "A concentrated weak acid is not necessarily stronger than a dilute strong acid; strength and concentration are different.",
+          "Convert cm3 to dm3 before using c=n/V, and use brackets for concentration in mol dm−3."
+        ],
+        "examTipsZh": [
+          "濃弱酸不一定比稀強酸強；酸的強弱與濃度是不同概念。",
+          "使用 c=n/V 前須把 cm3 換算為 dm3，並以方括號表示 mol dm−3 濃度。"
+        ],
+        "questions": [
+          {
+            "qId": "chem-7-q1",
+            "difficulty": "Easy",
+            "questionEn": "Why is dry hydrogen chloride not acidic to dry litmus paper?",
+            "questionZh": "為何乾燥氯化氫對乾燥石蕊紙不呈酸性？",
+            "options": [
+              "It contains no chlorine",
+              "Water is needed to form H+(aq)",
+              "It is an alkali",
+              "It has no covalent bonds"
+            ],
+            "correctIndex": 1,
+            "solutionEn": "Acidic properties require ionization in water to produce aqueous hydrogen ions.",
+            "solutionZh": "酸性須在水中電離產生水溶氫離子。"
+          },
+          {
+            "qId": "chem-7-q2",
+            "difficulty": "Easy",
+            "questionEn": "Find pH for 1.0×10−3 mol dm−3 strong monoprotic acid.",
+            "questionZh": "求 1.0×10−3 mol dm−3 強一元酸的 pH。",
+            "options": [
+              "1",
+              "2",
+              "3",
+              "11"
+            ],
+            "correctIndex": 2,
+            "solutionEn": "[H+] = 1.0×10−3 mol dm−3; pH = −log10(10−3) = 3.",
+            "solutionZh": "[H+] = 1.0×10−3 mol dm−3；pH = −log10(10−3) = 3。"
+          },
+          {
+            "qId": "chem-7-q3",
+            "difficulty": "Medium",
+            "questionEn": "A strong acid is one that…",
+            "questionZh": "強酸是指……",
+            "options": [
+              "has high concentration only",
+              "ionizes completely in water",
+              "has a low pH only",
+              "contains oxygen"
+            ],
+            "correctIndex": 1,
+            "solutionEn": "Acid strength describes extent of ionization; a strong acid ionizes completely.",
+            "solutionZh": "酸的強弱描述電離程度；強酸完全電離。"
+          },
+          {
+            "qId": "chem-7-q4",
+            "difficulty": "Medium",
+            "questionEn": "Choose the net ionic equation for acid-alkali neutralization.",
+            "questionZh": "選出酸鹼中和的淨離子方程式。",
+            "options": [
+              "H+ + OH− → H2O",
+              "Na+ + Cl− → NaCl",
+              "H2 + O2 → H2O",
+              "H+ + Cl− → HCl"
+            ],
+            "correctIndex": 0,
+            "solutionEn": "Hydrogen ions react with hydroxide ions to form water.",
+            "solutionZh": "氫離子與氫氧根離子反應生成水。"
+          },
+          {
+            "qId": "chem-7-q5",
+            "difficulty": "Hard",
+            "questionEn": "Calculate concentration when 0.20 mol is in 0.50 dm3.",
+            "questionZh": "0.50 dm3 溶液含 0.20 mol，計算濃度。",
+            "options": [
+              "0.10 mol dm−3",
+              "0.40 mol dm−3",
+              "2.5 mol dm−3",
+              "10 mol dm−3"
+            ],
+            "correctIndex": 1,
+            "solutionEn": "c = n/V = 0.20/0.50 = 0.40 mol dm−3.",
+            "solutionZh": "c = n/V = 0.20/0.50 = 0.40 mol dm−3。"
+          }
+        ]
+      },
+      {
+        "topicId": "chem-8",
+        "titleEn": "Acids and Alkalis: Salts and Volumetric Analysis",
+        "titleZh": "酸和鹽基：鹽的製備與容量分析",
+        "notesEn": "Prepare soluble salts by reacting an acid with an appropriate insoluble base/carbonate, adding excess solid, filtering, then evaporating and crystallizing. A soluble salt of sodium, potassium or ammonium is commonly prepared by titration of acid and alkali, because excess reactant cannot be filtered off. Insoluble salts are prepared by precipitation: mix suitable soluble solutions, filter, wash and dry the precipitate. A standard solution has accurately known concentration. In titration, rinse the pipette with the solution it will deliver; rinse the burette with the titrant; rinse the conical flask with distilled water (not analyte). Read the burette at eye level and record initial/final readings. Methyl orange is red in acid and yellow in alkali; phenolphthalein is colourless in acid and pink in alkali. Use concordant titres and stoichiometric mole ratios. For dilution, moles of solute remain constant.",
+        "notesZh": "製備可溶鹽時，可用酸與適當的不溶鹼／碳酸鹽反應，加入過量固體、過濾，再蒸發及結晶。鈉、鉀或銨的可溶鹽通常以酸鹼滴定製備，因過量反應物不能用過濾除去。不溶鹽以沉澱法製備：混合合適的可溶溶液，過濾、洗滌並乾燥沉澱。標準溶液的濃度準確已知。滴定時，移液管以將要量取的溶液潤洗；滴定管以滴定劑潤洗；錐形瓶以蒸餾水潤洗（不可用分析物潤洗）。視線與滴定管刻度同高，記錄初讀數和末讀數。甲基橙在酸中呈紅色、在鹼中呈黃色；酚酞在酸中無色、在鹼中呈粉紅色。取相符滴定值並按化學計量摩爾比計算。稀釋時溶質摩爾數不變。",
+        "formulas": [
+          {
+            "labelEn": "Titration mole calculation",
+            "labelZh": "滴定摩爾計算",
+            "latex": "n=cV\\quad(V\\text{ in dm}^3)"
+          },
+          {
+            "labelEn": "Dilution equation",
+            "labelZh": "稀釋方程式",
+            "latex": "c_1V_1=c_2V_2"
+          },
+          {
+            "labelEn": "Acid-base stoichiometry",
+            "labelZh": "酸鹼化學計量",
+            "latex": "\\frac{n(\\text{acid})}{\\nu(\\text{acid})}=\\frac{n(\\text{base})}{\\nu(\\text{base})}"
+          },
+          {
+            "labelEn": "Precipitation example",
+            "labelZh": "沉澱反應例子",
+            "latex": "\\text{AgNO}_3(aq)+\\text{NaCl}(aq) \\rightarrow \\text{AgCl}(s)+\\text{NaNO}_3(aq)"
+          }
+        ],
+        "examTipsEn": [
+          "Rinsing the flask with distilled water does not change analyte moles; rinsing it with analyte would add an unknown amount.",
+          "Use concordant titres, convert cm3 to dm3, and apply the balanced equation mole ratio."
+        ],
+        "examTipsZh": [
+          "用蒸餾水潤洗錐形瓶不會改變分析物摩爾數；用分析物潤洗會加入未知量。",
+          "使用相符滴定值，把 cm3 換成 dm3，並按配平方程式摩爾比計算。"
+        ],
+        "questions": [
+          {
+            "qId": "chem-8-q1",
+            "difficulty": "Easy",
+            "questionEn": "Which apparatus should be rinsed with the solution it is used to deliver?",
+            "questionZh": "哪種儀器應以將要量取的溶液潤洗？",
+            "options": [
+              "Conical flask with analyte",
+              "Pipette with the solution it measures",
+              "Conical flask with acid",
+              "Beaker with distilled water only"
+            ],
+            "correctIndex": 1,
+            "solutionEn": "Rinse the pipette with the solution it delivers to avoid dilution by residual water.",
+            "solutionZh": "移液管以所量取的溶液潤洗，以免殘水稀釋溶液。"
+          },
+          {
+            "qId": "chem-8-q2",
+            "difficulty": "Easy",
+            "questionEn": "What colour is phenolphthalein in alkaline solution?",
+            "questionZh": "酚酞在鹼性溶液中呈甚麼顏色？",
+            "options": [
+              "Red",
+              "Yellow",
+              "Pink",
+              "Colourless"
+            ],
+            "correctIndex": 2,
+            "solutionEn": "Phenolphthalein is pink in alkali and colourless in acid.",
+            "solutionZh": "酚酞在鹼中呈粉紅色，在酸中無色。"
+          },
+          {
+            "qId": "chem-8-q3",
+            "difficulty": "Medium",
+            "questionEn": "Which method is suitable for preparing an insoluble salt?",
+            "questionZh": "哪種方法適合製備不溶鹽？",
+            "options": [
+              "Titration only",
+              "Precipitation by mixing soluble salt solutions",
+              "Evaporating seawater only",
+              "Electrolysis"
+            ],
+            "correctIndex": 1,
+            "solutionEn": "Mixing suitable soluble solutions forms the insoluble salt precipitate, which is filtered and washed.",
+            "solutionZh": "混合合適的可溶溶液形成不溶鹽沉澱，再過濾和洗滌。"
+          },
+          {
+            "qId": "chem-8-q4",
+            "difficulty": "Medium",
+            "questionEn": "Why does rinsing a conical flask with distilled water not affect the titre calculation?",
+            "questionZh": "為何以蒸餾水潤洗錐形瓶不影響滴定計算？",
+            "options": [
+              "It reacts with the acid",
+              "It changes analyte moles",
+              "It adds no analyte, only dilutes it",
+              "It neutralizes the indicator"
+            ],
+            "correctIndex": 2,
+            "solutionEn": "The number of moles of analyte remains unchanged; only its concentration/volume changes.",
+            "solutionZh": "分析物的摩爾數不變；只有濃度／體積改變。"
+          },
+          {
+            "qId": "chem-8-q5",
+            "difficulty": "Hard",
+            "questionEn": "25.0 cm3 of 0.10 mol dm−3 acid neutralizes 25.0 cm3 base in a 1:1 ratio. Find base concentration.",
+            "questionZh": "25.0 cm3、0.10 mol dm−3 酸中和 25.0 cm3 鹼，摩爾比 1:1。求鹼濃度。",
+            "options": [
+              "0.05 mol dm−3",
+              "0.10 mol dm−3",
+              "0.20 mol dm−3",
+              "1.00 mol dm−3"
+            ],
+            "correctIndex": 1,
+            "solutionEn": "Equal volumes and a 1:1 ratio imply equal moles and thus equal concentrations: 0.10 mol dm−3.",
+            "solutionZh": "體積相等且摩爾比為 1:1，表示摩爾數相等，因此濃度相同：0.10 mol dm−3。"
+          }
+        ]
+      }
+    ]
+  }
+}
