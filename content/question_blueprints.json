@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "blueprints": [
+    {
+      "id": "chem-chem5-group1-reactivity-01",
+      "subjectId": "chem",
+      "topicId": "chem-5",
+      "learningObjective": "Explain why the reactivity of Group I metals increases down the group.",
+      "difficulty": "easy",
+      "questionType": "conceptual-multiple-choice",
+      "questionPattern": "Ask the student to explain a periodic trend using atomic structure.",
+      "constraints": [
+        "Test only the stated learning objective and existing syllabus content.",
+        "There must be exactly one correct answer.",
+        "Distractors must be plausible but clearly incorrect.",
+        "Do not copy or lightly reword existing questions."
+      ],
+      "avoid": [
+        "Avoid recently used question wording and contexts.",
+        "Do not invent facts outside the existing syllabus content."
+      ]
+    },
+    {
+      "id": "chem-chem2-atomic-radius-01",
+      "subjectId": "chem",
+      "topicId": "chem-2",
+      "learningObjective": "Explain the trend in atomic radius across a period using nuclear charge and electron shielding.",
+      "difficulty": "medium",
+      "questionType": "conceptual-multiple-choice",
+      "questionPattern": "Ask the student to compare the atomic radii of two elements in the same period and justify the comparison.",
+      "constraints": [
+        "Test only the stated learning objective and existing syllabus content.",
+        "There must be exactly one correct answer.",
+        "Distractors must be plausible but clearly incorrect.",
+        "Do not copy or lightly reword existing questions."
+      ],
+      "avoid": [
+        "Avoid recently used question wording and contexts.",
+        "Do not invent facts outside the existing syllabus content."
+      ]
+    },
+    {
+      "id": "phys-phys5-newton-second-01",
+      "subjectId": "phys",
+      "topicId": "phys-5",
+      "learningObjective": "Apply Newton's second law to a body with forces acting along a straight line.",
+      "difficulty": "medium",
+      "questionType": "calculation-multiple-choice",
+      "questionPattern": "Give the mass and the forces on a body, then ask for the acceleration or the net force.",
+      "constraints": [
+        "Test only the stated learning objective and existing syllabus content.",
+        "There must be exactly one correct answer.",
+        "Distractors must be plausible but clearly incorrect.",
+        "Do not copy or lightly reword existing questions."
+      ],
+      "avoid": [
+        "Avoid recently used question wording and contexts.",
+        "Do not invent facts outside the existing syllabus content."
+      ]
+    },
+    {
+      "id": "phys-phys3-general-gas-law-01",
+      "subjectId": "phys",
+      "topicId": "phys-3",
+      "learningObjective": "Use the general gas law to find the new pressure, volume or temperature of a fixed mass of gas.",
+      "difficulty": "easy",
+      "questionType": "calculation-multiple-choice",
+      "questionPattern": "Give the initial state of a fixed mass of gas and one changed quantity, then ask for the missing quantity.",
+      "constraints": [
+        "Test only the stated learning objective and existing syllabus content.",
+        "There must be exactly one correct answer.",
+        "Distractors must be plausible but clearly incorrect.",
+        "Do not copy or lightly reword existing questions."
+      ],
+      "avoid": [
+        "Avoid recently used question wording and contexts.",
+        "Do not invent facts outside the existing syllabus content."
+      ]
+    },
+    {
+      "id": "math-math1-discriminant-01",
+      "subjectId": "math",
+      "topicId": "math-1",
+      "learningObjective": "Use the discriminant to determine the number of real roots of a quadratic equation.",
+      "difficulty": "easy",
+      "questionType": "calculation-multiple-choice",
+      "questionPattern": "Give a quadratic equation with a parameter and ask for the number of real roots or the range of the parameter.",
+      "constraints": [
+        "Test only the stated learning objective and existing syllabus content.",
+        "There must be exactly one correct answer.",
+        "Distractors must be plausible but clearly incorrect.",
+        "Do not copy or lightly reword existing questions."
+      ],
+      "avoid": [
+        "Avoid recently used question wording and contexts.",
+        "Do not invent facts outside the existing syllabus content."
+      ]
+    },
+    {
+      "id": "math-math7-geometric-sum-01",
+      "subjectId": "math",
+      "topicId": "math-7",
+      "learningObjective": "Find the sum of the first n terms of a geometric sequence and its limiting sum.",
+      "difficulty": "medium",
+      "questionType": "calculation-multiple-choice",
+      "questionPattern": "Give the first term and common ratio of a geometric sequence and ask for a partial sum or the limiting sum.",
+      "constraints": [
+        "Test only the stated learning objective and existing syllabus content.",
+        "There must be exactly one correct answer.",
+        "Distractors must be plausible but clearly incorrect.",
+        "Do not copy or lightly reword existing questions."
+      ],
+      "avoid": [
+        "Avoid recently used question wording and contexts.",
+        "Do not invent facts outside the existing syllabus content."
+      ]
+    },
+    {
+      "id": "m2-m2-1-induction-01",
+      "subjectId": "m2",
+      "topicId": "m2-1",
+      "learningObjective": "Complete a mathematical induction proof for a summation statement.",
+      "difficulty": "medium",
+      "questionType": "conceptual-multiple-choice",
+      "questionPattern": "Present the induction step for a summation statement and ask which expression completes the proof.",
+      "constraints": [
+        "Test only the stated learning objective and existing syllabus content.",
+        "There must be exactly one correct answer.",
+        "Distractors must be plausible but clearly incorrect.",
+        "Do not copy or lightly reword existing questions."
+      ],
+      "avoid": [
+        "Avoid recently used question wording and contexts.",
+        "Do not invent facts outside the existing syllabus content."
+      ]
+    },
+    {
+      "id": "m2-m2-5-chain-rule-01",
+      "subjectId": "m2",
+      "topicId": "m2-5",
+      "learningObjective": "Differentiate a composite function using the chain rule.",
+      "difficulty": "medium",
+      "questionType": "calculation-multiple-choice",
+      "questionPattern": "Give a composite function and ask for its derivative.",
+      "constraints": [
+        "Test only the stated learning objective and existing syllabus content.",
+        "There must be exactly one correct answer.",
+        "Distractors must be plausible but clearly incorrect.",
+        "Do not copy or lightly reword existing questions."
+      ],
+      "avoid": [
+        "Avoid recently used question wording and contexts.",
+        "Do not invent facts outside the existing syllabus content."
+      ]
+    }
+  ]
+}
