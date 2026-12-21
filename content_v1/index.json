@@ -1,0 +1,67 @@
+{
+  "subjects": [
+    {
+      "id": "chem",
+      "nameEn": "Chemistry",
+      "nameZh": "化學",
+      "category": "elective",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/kohzen/hkdse-content@main/content_v1/bank/chemistry/form-4.json"
+    },
+    {
+      "id": "phy",
+      "nameEn": "Physics",
+      "nameZh": "物理",
+      "category": "elective",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/kohzen/hkdse-content@main/content_v1/bank/physics/form-4.json"
+    },
+    {
+      "id": "bio",
+      "nameEn": "Biology",
+      "nameZh": "生物",
+      "category": "elective",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/kohzen/hkdse-content@main/content_v1/bank/biology/form-4.json"
+    },
+    {
+      "id": "math",
+      "nameEn": "Mathematics (Compulsory Part, Form 4)",
+      "nameZh": "數學（必修部分，中四）",
+      "category": "core",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/kohzen/hkdse-content@main/content_v1/bank/mathematics-compulsory/form-4.json"
+    },
+    {
+      "id": "m2",
+      "nameEn": "Mathematics (Extended Part, Module 2, Form 4)",
+      "nameZh": "數學（延伸部分單元二，中四）",
+      "category": "elective",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/kohzen/hkdse-content@main/content_v1/bank/m2/form-4.json"
+    },
+    {
+      "id": "chi",
+      "nameEn": "Chinese Language (Form 4)",
+      "nameZh": "中國語文（中四）",
+      "category": "core",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/kohzen/hkdse-content@main/content_v1/bank/chinese-language/form-4.json"
+    },
+    {
+      "id": "csd",
+      "nameEn": "Citizenship and Social Development (Form 4)",
+      "nameZh": "公民與社會發展科（中四）",
+      "category": "core",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/kohzen/hkdse-content@main/content_v1/bank/citizenship-social-development/form-4.json"
+    },
+    {
+      "id": "m2f5",
+      "nameEn": "Mathematics (Extended Part, Module 2, Form 5)",
+      "nameZh": "數學（延伸部分單元二，中五）",
+      "category": "elective",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/kohzen/hkdse-content@main/content_v1/bank/m2/form-5.json"
+    },
+    {
+      "id": "m2f6",
+      "nameEn": "Mathematics (Extended Part, Module 2, Form 6)",
+      "nameZh": "數學（延伸部分單元二，中六）",
+      "category": "elective",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/kohzen/hkdse-content@main/content_v1/bank/m2/form-6.json"
+    }
+  ]
+}

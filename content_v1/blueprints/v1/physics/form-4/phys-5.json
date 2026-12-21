@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "1.0.0",
+  "blueprintId": "phys-phys5-newton-second-01",
+  "subjectId": "phys",
+  "form": 4,
+  "topicId": "phys-5",
+  "syllabusReference": "Education Bureau, Physics Curriculum and Assessment Guide (Secondary 4–6), 2007 (updates November 2015), Chapter 2, §2.3.1 Compulsory Part, Topic II ‘Force and Motion’, subsection b ‘Force and motion’, ‘Newton’s Second Law of motion’ (guide pp. 23, 25). The syllabus includes determining net force and applying F = ma to one-dimensional motion problems. https://www.edb.gov.hk/attachment/en/curriculum-development/kla/science-edu/Phy_C_and_A_Guide_updated_e_20151126.pdf",
+  "learningObjectives": [
+    "Use Newton’s second law, F = ma, to relate resultant force, mass and acceleration in one-dimensional motion.",
+    "Determine the net force or acceleration when the other quantities and relevant force directions are given."
+  ],
+  "concepts": [
+    "Newton’s second law",
+    "Resultant or net force",
+    "Mass and acceleration",
+    "One-dimensional force vectors and signs"
+  ],
+  "cognitiveDemand": ["application", "reasoning"],
+  "formats": ["single-answer-mcq"],
+  "difficultyRange": [2, 4],
+  "stemRules": [
+    "State the body’s mass and all relevant forces, with directions or a clearly defined positive direction.",
+    "Ask for exactly one quantity: acceleration, including direction, or resultant force.",
+    "Keep the model one-dimensional and supply any assumptions needed to determine the net force.",
+    "Use values and units that permit a uniquely determined result."
+  ],
+  "answerRequirements": [
+    "Show signed force summation to obtain the resultant, as needed.",
+    "Apply F_net = ma with correct substitution and algebra.",
+    "Report the requested quantity with SI units and direction or sign interpretation where applicable.",
+    "Explain briefly why the resultant force, rather than an individual force, determines acceleration."
+  ],
+  "distractorStrategies": [
+    "Use the magnitude of one force instead of the resultant.",
+    "Add opposing force magnitudes without accounting for direction.",
+    "Reverse the sign or direction of the resultant or acceleration.",
+    "Invert the relationship between mass and acceleration for fixed resultant force.",
+    "Make a unit-conversion or arithmetic error while retaining a plausible unit."
+  ],
+  "variationDimensions": [
+    "Vary familiar physical contexts without adding unmodelled forces.",
+    "Vary masses, force magnitudes and orientations along the stated line.",
+    "Vary the requested unknown between resultant force and acceleration.",
+    "Vary signed-number representation and use direct or two-step force summation where suitable."
+  ],
+  "bilingualRequirements": {
+    "requiredLanguages": ["en", "zh-Hant"],
+    "meaningMustMatch": true,
+    "preserveScientificNotation": true
+  },
+  "validationRules": [
+    "Check that every stated force and direction determines a single resultant.",
+    "Independently verify force summation, F_net = ma, answer sign or direction, arithmetic and SI units.",
+    "Ensure distractors are distinct, plausible and not correct under a reasonable reading.",
+    "Check equivalent meaning, quantities, units, signs and notation in en and zh-Hant.",
+    "Treat form=4 as the source-bank grouping, not as an exclusive level assignment by the guide."
+  ],
+  "avoidPatterns": [
+    "Do not introduce two-dimensional resolution, friction or other unstated forces.",
+    "Do not confuse mass with weight or treat an individual force as the net force.",
+    "Do not copy existing bank stems or solutions."
+  ],
+  "examples": []
+}

@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "1.0.0",
+  "blueprintId": "m2-m2-5-chain-rule-01",
+  "subjectId": "m2",
+  "form": 4,
+  "topicId": "m2-5",
+  "syllabusReference": "Education Bureau, Mathematics Curriculum and Assessment Guide (Secondary 4–6), 2007 (updates November 2026), Chapter 2, §2.6 Extended Part, Learning Unit 7 ‘Differentiation’, Learning Objective 7.2, p. 64. The guide explicitly includes the chain rule and dy/dx=(dy/du)(du/dx). https://www.edb.gov.hk/attachment/en/curriculum-development/kla/ma/curr/CA_2017_e_202611.pdf",
+  "learningObjectives": [
+    "Apply the chain rule to differentiate a composite function."
+  ],
+  "concepts": [
+    "Composite functions",
+    "Chain rule",
+    "Derivative notation dy/dx = (dy/du)(du/dx)"
+  ],
+  "cognitiveDemand": ["application", "reasoning"],
+  "formats": ["single-answer-mcq"],
+  "difficultyRange": [2, 4],
+  "stemRules": [
+    "Specify the function and differentiation variable clearly; make the composite structure interpretable.",
+    "Ask for the derivative and provide sufficient context for a unique answer.",
+    "Use cases where applying the chain rule is essential to the intended method; keep unrelated algebraic complexity controlled."
+  ],
+  "answerRequirements": [
+    "Give the derivative in a mathematically equivalent simplified or unsimplified form.",
+    "Include a worked explanation identifying outer and inner functions or equivalent chain-rule steps.",
+    "Ensure exactly one option is correct."
+  ],
+  "distractorStrategies": [
+    "Differentiate the outer function but omit the inner derivative factor.",
+    "Differentiate the inner function but omit the outer derivative factor.",
+    "Use an incorrect exponent or coefficient when differentiating a power composition.",
+    "Apply a product or sum rule to a composition where the chain rule is required."
+  ],
+  "variationDimensions": [
+    "Vary elementary outer and inner functions and numerical constants while staying within the guide’s differentiation content.",
+    "Vary algebraic presentation of the composite function when its structure remains clear.",
+    "Vary whether the task emphasizes direct calculation or explaining the chain-rule factors."
+  ],
+  "bilingualRequirements": {
+    "requiredLanguages": ["en", "zh-Hant"],
+    "meaningMustMatch": true,
+    "preserveScientificNotation": true
+  },
+  "validationRules": [
+    "Independently differentiate the stated function and verify the keyed answer algebraically.",
+    "Check each distractor is incorrect for the stated function and that no distractor is equivalent to the key.",
+    "Check variable, notation, domain assumptions where relevant, and mathematical formatting for clarity.",
+    "Confirm English and Traditional Chinese versions have matching mathematical meaning and notation."
+  ],
+  "avoidPatterns": [
+    "Do not test differentiability, which the guide says is not required.",
+    "Do not introduce techniques or functions beyond the supported objective and intended scope.",
+    "Avoid ambiguous composition, missing differentiation variables, or answer choices that simplify to equivalent expressions."
+  ],
+  "examples": []
+}

@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "1.0.0",
+  "blueprintId": "m2-m2-1-induction-01",
+  "subjectId": "m2",
+  "form": 4,
+  "topicId": "m2-1",
+  "syllabusReference": "Education Bureau, Mathematics Curriculum and Assessment Guide (Secondary 4–6), 2007 (updates November 2026), Module 2: Algebra and Calculus, Foundation Knowledge, Learning Unit 2 ‘Mathematical induction’, Learning Objective 2.1, p. 60. The remarks specify the First Principle of Mathematical Induction and finite-sequence summation propositions; induction proofs of inequalities are not required. https://www.edb.gov.hk/attachment/en/curriculum-development/kla/ma/curr/CA_2017_e_202611.pdf",
+  "learningObjectives": [
+    "Complete the induction step of a mathematical induction proof for a proposition about the sum of a finite sequence."
+  ],
+  "concepts": [
+    "First Principle of Mathematical Induction",
+    "Base case and induction hypothesis",
+    "Induction step from n=k to n=k+1",
+    "Finite-sequence summation propositions"
+  ],
+  "cognitiveDemand": ["application", "reasoning"],
+  "formats": ["single-answer-mcq"],
+  "difficultyRange": [2, 3],
+  "stemRules": [
+    "State the proposition and summation domain clearly, and identify the induction hypothesis for n=k.",
+    "Ask for the expression or justified algebraic step that completes the proof at n=k+1.",
+    "Use finite-sequence summation propositions; do not require induction proofs of inequalities."
+  ],
+  "answerRequirements": [
+    "Exactly one response must validly derive the proposition for n=k+1 from the stated induction hypothesis.",
+    "Provide a worked explanation showing substitution of the induction hypothesis and the algebraic transition to the target case."
+  ],
+  "distractorStrategies": [
+    "Use the induction hypothesis with an incorrect index or upper limit.",
+    "Omit or mishandle the newly added final term when moving from k to k+1.",
+    "Make a sign, factor or simplification error while combining the induction-hypothesis sum with the additional term.",
+    "Assert the target case without using the induction hypothesis or without a valid algebraic link."
+  ],
+  "variationDimensions": [
+    "Vary appropriate finite-sequence summands and index ranges while retaining a valid induction step.",
+    "Vary the representation of the missing step between a symbolic expression and a concise algebraic justification without changing the underlying proof demand."
+  ],
+  "bilingualRequirements": {
+    "requiredLanguages": ["en", "zh-Hant"],
+    "meaningMustMatch": true,
+    "preserveScientificNotation": true
+  },
+  "validationRules": [
+    "Verify the base case and stated induction hypothesis are consistent with the proposition and index range.",
+    "Independently check that the keyed step follows algebraically from the induction hypothesis and establishes the k+1 case.",
+    "Check all distractors are incorrect and that exactly one option is correct.",
+    "Check English and Traditional Chinese versions preserve mathematical meaning, indices, symbols and notation."
+  ],
+  "avoidPatterns": [
+    "Do not copy or reproduce existing bank question stems or solutions.",
+    "Do not make the question depend on unstated index conventions or ambiguous summation bounds.",
+    "Do not require induction proofs involving inequalities; the guide explicitly excludes them.",
+    "Do not treat form=4 as evidence that the guide assigns the topic exclusively to Secondary 4."
+  ],
+  "examples": []
+}

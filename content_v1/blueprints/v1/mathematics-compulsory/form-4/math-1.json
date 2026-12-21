@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "1.0.0",
+  "blueprintId": "math-math1-discriminant-01",
+  "subjectId": "math",
+  "form": 4,
+  "topicId": "math-1",
+  "syllabusReference": "Education Bureau, Mathematics Curriculum and Assessment Guide (Secondary 4–6), 2007 (updates November 2026), Chapter 2, Compulsory Part, Learning Unit 1 ‘Quadratic equations in one unknown’, Learning Objective 1.5: understand the relationship between the discriminant of a quadratic equation and the nature of its roots. https://www.edb.gov.hk/attachment/en/curriculum-development/kla/ma/curr/CA_2017_e_202611.pdf",
+  "learningObjectives": [
+    "Use the discriminant of a quadratic equation to determine whether it has two distinct real roots, one repeated real root or no real roots.",
+    "Determine parameter values or ranges from a specified condition on the number or nature of real roots."
+  ],
+  "concepts": [
+    "For ax²+bx+c=0 with a≠0, Δ=b²−4ac.",
+    "Δ>0 gives two distinct real roots; Δ=0 gives a repeated real root; Δ<0 gives no real roots."
+  ],
+  "cognitiveDemand": ["application", "reasoning"],
+  "formats": ["single-answer-mcq"],
+  "difficultyRange": [2, 3],
+  "stemRules": [
+    "Specify a genuine quadratic equation in one unknown, with nonzero leading coefficient for every parameter value under consideration.",
+    "Ask for the number or nature of real roots, or the complete parameter set satisfying a stated root-count condition.",
+    "Use parameter domains and requested inequality conventions explicitly; make boundary cases relevant and unambiguous."
+  ],
+  "answerRequirements": [
+    "Show the discriminant calculation and the condition applied to it.",
+    "State the root count or nature, or complete parameter range, including endpoints as appropriate.",
+    "Provide a concise worked explanation showing why each boundary case is included or excluded."
+  ],
+  "distractorStrategies": [
+    "Confuse Δ=0 (one repeated real root) with no real roots or two distinct roots.",
+    "Reverse the inequality associated with the requested root count.",
+    "Use b²+4ac instead of b²−4ac, or omit a coefficient or sign when evaluating Δ.",
+    "Include or exclude a parameter boundary incorrectly."
+  ],
+  "variationDimensions": [
+    "Vary integer or rational coefficients and parameter placement while keeping arithmetic suitable for transparent discrimination.",
+    "Vary whether the target is a root count, specified root nature or parameter range.",
+    "Vary reasoning demand between direct discriminant evaluation and translating root conditions into parameter inequalities."
+  ],
+  "bilingualRequirements": {
+    "requiredLanguages": ["en", "zh-Hant"],
+    "meaningMustMatch": true,
+    "preserveScientificNotation": true
+  },
+  "validationRules": [
+    "Check a≠0 throughout the stated parameter domain so the equation remains quadratic.",
+    "Independently recompute Δ=b²−4ac and verify its sign condition and any solved parameter interval.",
+    "Test equality boundaries by substituting them into Δ and confirm the stated root nature.",
+    "Ensure exactly one correct response and that the worked explanation supports it in both languages.",
+    "Keep symbols, variable names, inequality signs and mathematical notation consistent between en and zh-Hant."
+  ],
+  "avoidPatterns": [
+    "Do not apply the discriminant criterion to a degenerate equation with a=0.",
+    "Do not conflate repeated real roots with two distinct real roots.",
+    "Avoid parameter ranges whose endpoint conventions are unspecified or answer choices with overlapping ranges.",
+    "Do not extend the objective to complex-root calculations unless needed to establish the requested real-root classification."
+  ],
+  "examples": []
+}

@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "1.0.0",
+  "blueprintId": "phys-phys3-general-gas-law-01",
+  "subjectId": "phys",
+  "form": 4,
+  "topicId": "phys-3",
+  "syllabusReference": "Education Bureau, Physics Curriculum and Assessment Guide (Secondary 4–6), 2007 (updates November 2015), §2.3.1 Compulsory Part, Topic I ‘Heat and Gases’, subsection d ‘Gases’ — general gas law. The guide lists pV/T as constant for a fixed mass and applies pV=nRT to problems. https://www.edb.gov.hk/attachment/en/curriculum-development/kla/science-edu/Phy_C_and_A_Guide_updated_e_20151126.pdf",
+  "learningObjectives": [
+    "Apply the general gas law to determine an unknown pressure, volume or temperature for a fixed mass of gas when the other state quantities are known."
+  ],
+  "concepts": [
+    "General gas law: pV/T is constant for a fixed amount of gas.",
+    "Absolute temperature must be expressed in kelvin.",
+    "Pressure, volume and temperature change in linked proportion for a fixed mass of gas."
+  ],
+  "cognitiveDemand": ["application", "reasoning"],
+  "formats": ["single-answer-mcq"],
+  "difficultyRange": [1, 3],
+  "stemRules": [
+    "Specify a fixed mass of gas and enough initial and final state information to determine exactly one requested pressure, volume or temperature.",
+    "State units for supplied quantities and identify which state the unknown belongs to.",
+    "Use compatible pressure and volume units; use absolute temperature in kelvin for calculation.",
+    "Keep conditions within the ideal or general-gas-law model and avoid unstated assumptions."
+  ],
+  "answerRequirements": [
+    "Give one unambiguous numerical result with appropriate unit and suitable significant figures.",
+    "Show p₁V₁/T₁ = p₂V₂/T₂, substitution and calculation.",
+    "If temperature is requested, report kelvin unless the stem explicitly also requests Celsius; show any conversion."
+  ],
+  "distractorStrategies": [
+    "Use Celsius directly in the proportional relationship instead of converting to kelvin.",
+    "Invert a pressure or volume ratio when rearranging the relationship.",
+    "Change only one variable while ignoring another supplied state change.",
+    "Use inconsistent units or confuse initial and final state values."
+  ],
+  "variationDimensions": [
+    "Vary which of pressure, volume or temperature is unknown.",
+    "Vary physically plausible values, units and everyday gas-container contexts without adding unstated processes.",
+    "Vary whether the solution requires a temperature conversion or rearrangement, while preserving a single determinate result."
+  ],
+  "bilingualRequirements": {
+    "requiredLanguages": ["en", "zh-Hant"],
+    "meaningMustMatch": true,
+    "preserveScientificNotation": true
+  },
+  "validationRules": [
+    "Check the fixed-mass condition and confirm the data determine one answer.",
+    "Convert temperatures to kelvin before applying the relationship and verify unit consistency.",
+    "Recalculate independently and ensure the numerical answer and worked steps agree.",
+    "Check English and Traditional Chinese versions for equivalent conditions, requested quantity, units and notation.",
+    "Treat the difficulty range as project-defined, not as an official conversion."
+  ],
+  "avoidPatterns": [
+    "Do not treat form=4 as an exclusive guide-assigned level for this syllabus content.",
+    "Avoid data sets that permit multiple interpretations, nonphysical values or unstated assumptions.",
+    "Do not broaden into kinetic theory or unrelated gas-law content.",
+    "Do not copy existing bank stems or solutions."
+  ],
+  "examples": []
+}
