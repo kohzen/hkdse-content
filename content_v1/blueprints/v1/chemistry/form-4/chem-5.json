@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "1.0.0",
+  "blueprintId": "chem-chem5-group1-reactivity-01",
+  "subjectId": "chem",
+  "form": 4,
+  "topicId": "chem-5",
+  "syllabusReference": "Education Bureau, Science Education Key Learning Area: Chemistry Curriculum and Assessment Guide (Secondary 4–6), 2007 (updates June 2018), Chapter 2, §2.3.1 Compulsory Part, Topic II ‘Microscopic World I’, subsection b ‘The Periodic Table’ (printed pp. 19–20). The guide requires relating electronic arrangements to group properties and describing reactivity differences among Group I, II and VII elements. https://www.edb.gov.hk/attachment/en/curriculum-development/kla/science-edu/Chem_C_and_A_Guide_updated_Eng_22082018.pdf",
+  "learningObjectives": [
+    "Explain, using atomic structure, why the reactivity of Group I metals increases down the group."
+  ],
+  "concepts": [
+    "Group I elements have one outer-shell electron.",
+    "Down the group, atoms have additional occupied electron shells and greater outer-shell distance from the nucleus.",
+    "The outer-shell electron is less strongly attracted and is lost more readily down the group; reactivity increases."
+  ],
+  "cognitiveDemand": ["application", "reasoning"],
+  "formats": ["single-answer-mcq"],
+  "difficultyRange": [2, 4],
+  "stemRules": [
+    "Keep the comparison to Group I metals and identify the direction down the group.",
+    "Supply or ask for only syllabus-appropriate atomic-structure information needed to reason about electron loss.",
+    "Avoid implying that the reactivity trend is caused by a change in the number of outer-shell electrons; that count remains one."
+  ],
+  "answerRequirements": [
+    "State that Group I atoms lose one outer-shell electron in reactions.",
+    "Connect increasing shell count and greater distance or shielding down the group to weaker attraction on that electron.",
+    "Conclude that electron loss becomes easier and reactivity increases down the group; explain rather than merely state the trend."
+  ],
+  "distractorStrategies": [
+    "Reverse the trend by claiming reactivity decreases down Group I.",
+    "Claim the outer-shell electron becomes more strongly attracted because nuclear charge increases, omitting added shells and shielding.",
+    "Claim Group I atoms gain an electron or that their number of outer-shell electrons increases down the group.",
+    "Confuse atomic size with ease of electron loss or treat shell count itself as the definition of reactivity."
+  ],
+  "variationDimensions": [
+    "Vary the representation among simple shell diagrams, concise atomic data, and verbal comparisons.",
+    "Vary which adjacent or non-adjacent Group I elements are compared while keeping the same trend and causal reasoning.",
+    "Vary whether students interpret a representation or select the causal sequence; do not introduce unrelated reaction details."
+  ],
+  "bilingualRequirements": {
+    "requiredLanguages": ["en", "zh-Hant"],
+    "meaningMustMatch": true,
+    "preserveScientificNotation": true
+  },
+  "validationRules": [
+    "Check that the key states increasing reactivity down Group I and gives a consistent atomic-structure explanation.",
+    "Ensure exactly one answer is defensible from the supplied information; distractors should each embody a distinct misconception.",
+    "Check English and Traditional Chinese versions for equivalent causal meaning and consistent element symbols, charges, and scientific notation.",
+    "Treat the difficulty range as project-defined, not as an official DSE conversion."
+  ],
+  "avoidPatterns": [
+    "Do not broaden to Groups II or VII, or to general metal extraction and reactivity content.",
+    "Do not require memorised reaction equations, observations, or conditions unrelated to this objective.",
+    "Do not present increasing nuclear charge alone as a sufficient explanation.",
+    "Do not copy existing question stems or solutions."
+  ],
+  "examples": []
+}

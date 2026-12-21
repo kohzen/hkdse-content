@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "1.0.0",
+  "blueprintId": "math-math7-geometric-sum-01",
+  "subjectId": "math",
+  "form": 4,
+  "topicId": "math-7",
+  "syllabusReference": "Education Bureau, Mathematics Curriculum and Assessment Guide (Secondary 4–6), 2007 (updates November 2026), Chapter 2, Compulsory Part, Learning Unit 7 ‘Arithmetic and geometric sequences and their summations’, objectives 7.5–7.6. Objective 7.5 covers finite geometric-sequence sums; objective 7.6 covers sums to infinity for certain geometric sequences. https://www.edb.gov.hk/attachment/en/curriculum-development/kla/ma/curr/CA_2017_e_202611.pdf",
+  "learningObjectives": [
+    "Find the sum of the first n terms of a geometric sequence and its limiting sum."
+  ],
+  "concepts": [
+    "Finite geometric-series sum",
+    "Infinite geometric-series sum and convergence conditions",
+    "Common ratio and term indexing"
+  ],
+  "cognitiveDemand": ["application", "reasoning"],
+  "formats": ["single-answer-mcq"],
+  "difficultyRange": [2, 4],
+  "stemRules": [
+    "Give sufficient information to identify the first term and common ratio or otherwise determine them unambiguously.",
+    "State the requested number of terms for a finite sum; for a limiting sum, specify an infinite geometric sequence or equivalent limiting context.",
+    "Use a convergent sequence for a limiting-sum task and ensure the convergence condition is relevant and checkable.",
+    "Use self-contained wording and avoid unstated assumptions."
+  ],
+  "answerRequirements": [
+    "Give exactly one answer, with exact form preferred where appropriate.",
+    "Include a worked explanation identifying the applicable sum formula and showing substitutions and essential arithmetic.",
+    "For a limiting sum, establish that the common ratio satisfies the convergence condition before giving the sum."
+  ],
+  "distractorStrategies": [
+    "Use the arithmetic-series formula in place of the geometric-series formula.",
+    "Use n rather than n−1 as the exponent in the finite-sum expression.",
+    "Omit the first term or include an extra term when counting a finite sum.",
+    "Reverse the common-ratio quotient or use its reciprocal.",
+    "Apply the infinite-sum formula when the convergence condition is not met.",
+    "Use an incorrect sign or denominator in the infinite-sum expression."
+  ],
+  "variationDimensions": [
+    "Vary integer or rational first terms and common ratios while keeping calculations appropriate for the intended difficulty.",
+    "Vary finite-term counts and, where suitable, use a simple contextual or symbolic representation.",
+    "Vary whether the task tests direct formula use or reasoning about convergence and limiting sums."
+  ],
+  "bilingualRequirements": {
+    "requiredLanguages": ["en", "zh-Hant"],
+    "meaningMustMatch": true,
+    "preserveScientificNotation": true
+  },
+  "validationRules": [
+    "Independently recompute the answer and verify the number of included terms.",
+    "For a finite geometric sum, verify the formula and ratio handling, including the special case r=1 if used.",
+    "For a limiting sum, verify |r|<1 and that the stated limit and answer follow.",
+    "Check that exactly one response is correct and every distractor reflects a plausible identifiable misconception.",
+    "Check the English and Traditional Chinese versions for equivalent mathematical meaning and consistent symbols, notation, units and rounding."
+  ],
+  "avoidPatterns": [
+    "Do not copy or paraphrase existing bank question stems or solutions.",
+    "Do not create question examples in the blueprint.",
+    "Avoid ambiguous indexing, unstated convergence assumptions and gratuitous arithmetic complexity.",
+    "Do not imply that the source-bank grouping form=4 means the guide assigns the topic only to Secondary 4."
+  ],
+  "examples": []
+}

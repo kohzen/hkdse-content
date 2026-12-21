@@ -1,0 +1,890 @@
+{
+  "subjectId": "phys",
+  "subjectNameEn": "Physics (Form 4)",
+  "subjectNameZh": "Physics (Form 4)",
+  "topics": [
+    {
+      "topicId": "phys-1",
+      "titleEn": "Heat and Gases: Temperature, Heat and Internal Energy",
+      "titleZh": "Heat and Gases: Temperature, Heat and Internal Energy",
+      "notesEn": "Temperature indicates the degree of hotness and determines the direction of net thermal energy transfer. On the Celsius scale, water freezes at 0 °C and boils at 100 °C at standard atmospheric pressure; the Kelvin temperature is T(K) = θ(°C) + 273. A thermometer is calibrated using fixed points and a scale between them; a liquid-in-glass thermometer works through thermal expansion. Internal energy is the sum of the random kinetic and potential energies of the particles in a system. Heating may raise temperature by increasing average molecular kinetic energy, or change state by changing particle potential energy while temperature remains constant. Heat capacity C is the energy needed to raise the temperature of an object by 1 K; specific heat capacity c is the energy needed to raise 1 kg of a substance by 1 K. Thus Q = mcΔT, with Q in joules, mass m in kg and temperature change in K or °C. In a method of mixtures, assume negligible heat loss to surroundings and heat capacity of the container unless stated: heat lost by the hotter body equals heat gained by the cooler body. On a heating curve, a sloping segment represents temperature rise; a plateau indicates a change of state, with supplied energy changing potential energy rather than temperature. Cooling curves reverse these processes. Always distinguish heat (energy transfer) from temperature (a state measure).",
+      "notesZh": "Temperature indicates the degree of hotness and determines the direction of net thermal energy transfer. On the Celsius scale, water freezes at 0 °C and boils at 100 °C at standard atmospheric pressure; the Kelvin temperature is T(K) = θ(°C) + 273. A thermometer is calibrated using fixed points and a scale between them; a liquid-in-glass thermometer works through thermal expansion. Internal energy is the sum of the random kinetic and potential energies of the particles in a system. Heating may raise temperature by increasing average molecular kinetic energy, or change state by changing particle potential energy while temperature remains constant. Heat capacity C is the energy needed to raise the temperature of an object by 1 K; specific heat capacity c is the energy needed to raise 1 kg of a substance by 1 K. Thus Q = mcΔT, with Q in joules, mass m in kg and temperature change in K or °C. In a method of mixtures, assume negligible heat loss to surroundings and heat capacity of the container unless stated: heat lost by the hotter body equals heat gained by the cooler body. On a heating curve, a sloping segment represents temperature rise; a plateau indicates a change of state, with supplied energy changing potential energy rather than temperature. Cooling curves reverse these processes. Always distinguish heat (energy transfer) from temperature (a state measure).",
+      "formulas": [
+        {
+          "labelEn": "Celsius-Kelvin conversion",
+          "labelZh": "Celsius-Kelvin conversion",
+          "latex": "\\(T(\\text{K})=\\theta(^{\\circ}\\text{C})+273\\)"
+        },
+        {
+          "labelEn": "Specific heat capacity",
+          "labelZh": "Specific heat capacity",
+          "latex": "\\(Q=mc\\Delta T\\)"
+        },
+        {
+          "labelEn": "Heat capacity",
+          "labelZh": "Heat capacity",
+          "latex": "\\(C=\\frac{Q}{\\Delta T}\\)"
+        }
+      ],
+      "examTipsEn": [
+        "Use mass in kg and temperature change in °C or K in Q=mcΔT.",
+        "During a flat section of a heating curve, temperature is constant while internal potential energy changes.",
+        "For mixtures, state heat lost = heat gained only when heat losses to surroundings are negligible."
+      ],
+      "examTipsZh": [
+        "Use mass in kg and temperature change in °C or K in Q=mcΔT.",
+        "During a flat section of a heating curve, temperature is constant while internal potential energy changes.",
+        "For mixtures, state heat lost = heat gained only when heat losses to surroundings are negligible."
+      ],
+      "questions": [
+        {
+          "qId": "phys-1-q1",
+          "difficulty": "Easy",
+          "questionEn": "A temperature is 27 °C. What is its value on the Kelvin scale?",
+          "questionZh": "A temperature is 27 °C. What is its value on the Kelvin scale?",
+          "options": [
+            "246 K",
+            "273 K",
+            "300 K",
+            "310 K"
+          ],
+          "correctIndex": 2,
+          "solutionEn": "T = θ + 273 = 27 + 273 = 300 K. Kelvin temperature is not found by multiplying by 273; 246 and 310 result from incorrect arithmetic.",
+          "solutionZh": "T = θ + 273 = 27 + 273 = 300 K. Kelvin temperature is not found by multiplying by 273; 246 and 310 result from incorrect arithmetic."
+        },
+        {
+          "qId": "phys-1-q2",
+          "difficulty": "Medium",
+          "questionEn": "A 2.0 kg metal block receives 8.4 kJ of energy and its temperature rises by 10 °C. What is its specific heat capacity?",
+          "questionZh": "A 2.0 kg metal block receives 8.4 kJ of energy and its temperature rises by 10 °C. What is its specific heat capacity?",
+          "options": [
+            "42 J kg⁻¹ K⁻¹",
+            "420 J kg⁻¹ K⁻¹",
+            "4 200 J kg⁻¹ K⁻¹",
+            "42 000 J kg⁻¹ K⁻¹"
+          ],
+          "correctIndex": 2,
+          "solutionEn": "Using Q=mcΔT, c=8400/(2.0×10)=420 J kg⁻¹ K⁻¹. The other choices introduce factors of 10 or 100 through unit or arithmetic errors.",
+          "solutionZh": "Using Q=mcΔT, c=8400/(2.0×10)=420 J kg⁻¹ K⁻¹. The other choices introduce factors of 10 or 100 through unit or arithmetic errors."
+        },
+        {
+          "qId": "phys-1-q3",
+          "difficulty": "Medium",
+          "questionEn": "During the melting of pure ice at its melting point, which change occurs as heat is supplied?",
+          "questionZh": "During the melting of pure ice at its melting point, which change occurs as heat is supplied?",
+          "options": [
+            "Temperature rises while molecular kinetic energy rises.",
+            "Temperature stays constant while molecular potential energy increases.",
+            "Temperature falls as molecules lose kinetic energy.",
+            "Both kinetic and potential energy remain unchanged."
+          ],
+          "correctIndex": 1,
+          "solutionEn": "At the melting plateau the temperature and average kinetic energy remain constant. Energy increases molecular potential energy as the solid structure breaks down. Thus there is no temperature rise or energy-free phase change.",
+          "solutionZh": "At the melting plateau the temperature and average kinetic energy remain constant. Energy increases molecular potential energy as the solid structure breaks down. Thus there is no temperature rise or energy-free phase change."
+        },
+        {
+          "qId": "phys-1-q4",
+          "difficulty": "Easy",
+          "questionEn": "In a properly insulated method-of-mixtures experiment, which relation is used?",
+          "questionZh": "In a properly insulated method-of-mixtures experiment, which relation is used?",
+          "options": [
+            "Heat lost by the hotter object equals heat gained by the cooler object.",
+            "The hotter object always transfers all its mass.",
+            "The final temperature is the arithmetic mean in every case.",
+            "Heat capacity is equal for all materials."
+          ],
+          "correctIndex": 0,
+          "solutionEn": "Energy conservation gives heat lost = heat gained when losses to the surroundings and container are negligible. The final temperature depends on masses and specific heat capacities, not necessarily an arithmetic mean.",
+          "solutionZh": "Energy conservation gives heat lost = heat gained when losses to the surroundings and container are negligible. The final temperature depends on masses and specific heat capacities, not necessarily an arithmetic mean."
+        },
+        {
+          "qId": "phys-1-q5",
+          "difficulty": "Medium",
+          "questionEn": "A body has a heat capacity of 150 J K⁻¹. How much energy is needed to raise its temperature by 4 K?",
+          "questionZh": "A body has a heat capacity of 150 J K⁻¹. How much energy is needed to raise its temperature by 4 K?",
+          "options": [
+            "37.5 J",
+            "154 J",
+            "600 J",
+            "6 000 J"
+          ],
+          "correctIndex": 2,
+          "solutionEn": "Q=CΔT=150×4=600 J. Dividing instead of multiplying gives 37.5 J, while the other values do not follow the heat-capacity definition.",
+          "solutionZh": "Q=CΔT=150×4=600 J. Dividing instead of multiplying gives 37.5 J, while the other values do not follow the heat-capacity definition."
+        }
+      ]
+    },
+    {
+      "topicId": "phys-2",
+      "titleEn": "Heat and Gases: Change of State and Heat Transfer",
+      "titleZh": "Heat and Gases: Change of State and Heat Transfer",
+      "notesEn": "Specific latent heat is the energy needed to change the state of 1 kg of a substance without temperature change. For mass m, Q=mL, where L is specific latent heat of fusion or vaporisation in J kg⁻¹. Melting and boiling occur throughout the substance at fixed temperatures (for a pure substance at fixed pressure); evaporation occurs only at a liquid surface and can occur below the boiling point. Faster, higher-energy surface molecules escape during evaporation, lowering the average kinetic energy and cooling the remaining liquid. Conduction transfers energy through particle interactions, especially effectively in metals because mobile electrons also carry energy. Convection occurs in fluids: heating causes expansion and lower density, so warmer fluid rises while cooler fluid sinks, establishing circulation. Thermal radiation is electromagnetic, mainly infrared, and requires no medium. Dull black surfaces are good absorbers and emitters; shiny light surfaces are poor absorbers and emitters. Greenhouse gases absorb and re-emit outgoing infrared radiation, warming the lower atmosphere; they do not prevent incoming visible sunlight from reaching Earth. A vacuum flask reduces conduction and convection across its evacuated gap, while silvered surfaces reduce radiation. A stopper reduces convection and evaporation at the neck; insulating supports and a narrow neck limit conduction. Explain each design feature by naming the transfer mechanism it reduces. In energy calculations, keep latent heat distinct from specific heat capacity: no mcΔT term applies across an ideal phase-change plateau.",
+      "notesZh": "Specific latent heat is the energy needed to change the state of 1 kg of a substance without temperature change. For mass m, Q=mL, where L is specific latent heat of fusion or vaporisation in J kg⁻¹. Melting and boiling occur throughout the substance at fixed temperatures (for a pure substance at fixed pressure); evaporation occurs only at a liquid surface and can occur below the boiling point. Faster, higher-energy surface molecules escape during evaporation, lowering the average kinetic energy and cooling the remaining liquid. Conduction transfers energy through particle interactions, especially effectively in metals because mobile electrons also carry energy. Convection occurs in fluids: heating causes expansion and lower density, so warmer fluid rises while cooler fluid sinks, establishing circulation. Thermal radiation is electromagnetic, mainly infrared, and requires no medium. Dull black surfaces are good absorbers and emitters; shiny light surfaces are poor absorbers and emitters. Greenhouse gases absorb and re-emit outgoing infrared radiation, warming the lower atmosphere; they do not prevent incoming visible sunlight from reaching Earth. A vacuum flask reduces conduction and convection across its evacuated gap, while silvered surfaces reduce radiation. A stopper reduces convection and evaporation at the neck; insulating supports and a narrow neck limit conduction. Explain each design feature by naming the transfer mechanism it reduces. In energy calculations, keep latent heat distinct from specific heat capacity: no mcΔT term applies across an ideal phase-change plateau.",
+      "formulas": [
+        {
+          "labelEn": "Latent heat",
+          "labelZh": "Latent heat",
+          "latex": "\\(Q=mL\\)"
+        },
+        {
+          "labelEn": "Heat transfer by temperature change",
+          "labelZh": "Heat transfer by temperature change",
+          "latex": "\\(Q=mc\\Delta T\\)"
+        }
+      ],
+      "examTipsEn": [
+        "Evaporation can occur at any temperature and causes cooling; boiling occurs throughout a liquid at its boiling point.",
+        "A vacuum prevents conduction and convection through the gap, but radiation can still cross it.",
+        "Do not use Q=mcΔT for energy absorbed during a constant-temperature change of state."
+      ],
+      "examTipsZh": [
+        "Evaporation can occur at any temperature and causes cooling; boiling occurs throughout a liquid at its boiling point.",
+        "A vacuum prevents conduction and convection through the gap, but radiation can still cross it.",
+        "Do not use Q=mcΔT for energy absorbed during a constant-temperature change of state."
+      ],
+      "questions": [
+        {
+          "qId": "phys-2-q1",
+          "difficulty": "Easy",
+          "questionEn": "How much energy is required to melt 0.20 kg of a substance with specific latent heat of fusion 3.0×10⁵ J kg⁻¹?",
+          "questionZh": "How much energy is required to melt 0.20 kg of a substance with specific latent heat of fusion 3.0×10⁵ J kg⁻¹?",
+          "options": [
+            "6.0×10⁴ J",
+            "1.5×10⁶ J",
+            "3.0×10⁵ J",
+            "6.0×10⁵ J"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "Q=mL=0.20×3.0×10⁵=6.0×10⁴ J. Dividing by mass gives 1.5×10⁶; the remaining options fail to multiply by the given mass correctly.",
+          "solutionZh": "Q=mL=0.20×3.0×10⁵=6.0×10⁴ J. Dividing by mass gives 1.5×10⁶; the remaining options fail to multiply by the given mass correctly."
+        },
+        {
+          "qId": "phys-2-q2",
+          "difficulty": "Medium",
+          "questionEn": "Why does evaporation cool the liquid left behind?",
+          "questionZh": "Why does evaporation cool the liquid left behind?",
+          "options": [
+            "The slowest molecules escape first.",
+            "Higher-energy molecules escape, lowering the average kinetic energy of those remaining.",
+            "The liquid absorbs heat from the surroundings during every collision.",
+            "Evaporation increases the liquid temperature until it boils."
+          ],
+          "correctIndex": 1,
+          "solutionEn": "The fastest, higher-energy surface molecules escape, so the remaining liquid has lower average kinetic energy and temperature. Evaporation does not require boiling and does not selectively remove the slowest molecules.",
+          "solutionZh": "The fastest, higher-energy surface molecules escape, so the remaining liquid has lower average kinetic energy and temperature. Evaporation does not require boiling and does not selectively remove the slowest molecules."
+        },
+        {
+          "qId": "phys-2-q3",
+          "difficulty": "Medium",
+          "questionEn": "Which process is the main mechanism carrying energy from a hot radiator through circulating air in a room?",
+          "questionZh": "Which process is the main mechanism carrying energy from a hot radiator through circulating air in a room?",
+          "options": [
+            "Conduction",
+            "Convection",
+            "Reflection",
+            "Nuclear radiation"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Warm air expands, becomes less dense and rises; cooler air sinks, forming convection currents that transport energy. Conduction also occurs locally but is not the bulk circulation mechanism.",
+          "solutionZh": "Warm air expands, becomes less dense and rises; cooler air sinks, forming convection currents that transport energy. Conduction also occurs locally but is not the bulk circulation mechanism."
+        },
+        {
+          "qId": "phys-2-q4",
+          "difficulty": "Easy",
+          "questionEn": "Which transfer mechanism can carry thermal energy across the vacuum between the Sun and Earth?",
+          "questionZh": "Which transfer mechanism can carry thermal energy across the vacuum between the Sun and Earth?",
+          "options": [
+            "Conduction",
+            "Convection",
+            "Thermal radiation",
+            "Evaporation"
+          ],
+          "correctIndex": 2,
+          "solutionEn": "Thermal radiation is electromagnetic and does not require a material medium. Conduction and convection require matter, and evaporation is a liquid-to-gas process.",
+          "solutionZh": "Thermal radiation is electromagnetic and does not require a material medium. Conduction and convection require matter, and evaporation is a liquid-to-gas process."
+        },
+        {
+          "qId": "phys-2-q5",
+          "difficulty": "Medium",
+          "questionEn": "Which vacuum-flask feature principally reduces heat transfer by radiation?",
+          "questionZh": "Which vacuum-flask feature principally reduces heat transfer by radiation?",
+          "options": [
+            "A vacuum between the walls",
+            "Silvered surfaces facing the gap",
+            "A tight stopper",
+            "A narrow neck"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Silvered surfaces reflect infrared radiation and are poor emitters, reducing radiative transfer. The vacuum reduces conduction and convection; the stopper and narrow neck limit transfer at the opening.",
+          "solutionZh": "Silvered surfaces reflect infrared radiation and are poor emitters, reducing radiative transfer. The vacuum reduces conduction and convection; the stopper and narrow neck limit transfer at the opening."
+        }
+      ]
+    },
+    {
+      "topicId": "phys-3",
+      "titleEn": "Heat and Gases: General Gas Law and Kinetic Theory",
+      "titleZh": "Heat and Gases: General Gas Law and Kinetic Theory",
+      "notesEn": "Gas laws describe a fixed amount of gas and must specify which variables are held constant. Boyle’s law states pV = constant at constant temperature; pressure is inversely proportional to volume. Charles’s law states V/T = constant at constant pressure, and the pressure law states p/T = constant at constant volume. Temperature in these relations must be in kelvin. The ideal gas equation is pV=nRT, where p is in Pa, V in m³, n in mol, T in K and R≈8.31 J mol⁻¹ K⁻¹. Kinetic theory models gas particles as tiny particles in continuous random motion, with negligible particle volume compared with the container, negligible intermolecular forces except during collisions, and elastic collisions. Gas pressure arises from particle collisions with container walls, which change particle momentum and exert force. Raising temperature increases mean molecular kinetic energy; for an ideal gas, average translational kinetic energy is proportional to absolute temperature. The microscopic relation pV=(1/3)N m⟨c²⟩ links pressure and volume to number of molecules N, molecular mass m and mean square speed ⟨c²⟩. At fixed volume, heating raises particle speeds and collision rate/force, increasing pressure. At fixed temperature, compressing a gas raises collision frequency per unit wall area and pressure. When using proportionalities, identify the constant variable and compare ratios rather than assuming a linear relationship between all quantities. Convert Celsius to kelvin before any gas-law calculation.",
+      "notesZh": "Gas laws describe a fixed amount of gas and must specify which variables are held constant. Boyle’s law states pV = constant at constant temperature; pressure is inversely proportional to volume. Charles’s law states V/T = constant at constant pressure, and the pressure law states p/T = constant at constant volume. Temperature in these relations must be in kelvin. The ideal gas equation is pV=nRT, where p is in Pa, V in m³, n in mol, T in K and R≈8.31 J mol⁻¹ K⁻¹. Kinetic theory models gas particles as tiny particles in continuous random motion, with negligible particle volume compared with the container, negligible intermolecular forces except during collisions, and elastic collisions. Gas pressure arises from particle collisions with container walls, which change particle momentum and exert force. Raising temperature increases mean molecular kinetic energy; for an ideal gas, average translational kinetic energy is proportional to absolute temperature. The microscopic relation pV=(1/3)N m⟨c²⟩ links pressure and volume to number of molecules N, molecular mass m and mean square speed ⟨c²⟩. At fixed volume, heating raises particle speeds and collision rate/force, increasing pressure. At fixed temperature, compressing a gas raises collision frequency per unit wall area and pressure. When using proportionalities, identify the constant variable and compare ratios rather than assuming a linear relationship between all quantities. Convert Celsius to kelvin before any gas-law calculation.",
+      "formulas": [
+        {
+          "labelEn": "Boyle law",
+          "labelZh": "Boyle law",
+          "latex": "\\(p_1V_1=p_2V_2\\quad(T\\text{ constant})\\)"
+        },
+        {
+          "labelEn": "Ideal gas equation",
+          "labelZh": "Ideal gas equation",
+          "latex": "\\(pV=nRT\\)"
+        },
+        {
+          "labelEn": "Kinetic theory relation",
+          "labelZh": "Kinetic theory relation",
+          "latex": "\\(pV=\\frac{1}{3}Nm\\langle c^2\\rangle\\)"
+        }
+      ],
+      "examTipsEn": [
+        "Use kelvin for every gas-law temperature, including ratios.",
+        "For Boyle’s law, state temperature is constant; pressure and volume vary inversely.",
+        "Gas pressure is caused by momentum-changing collisions of molecules with container walls."
+      ],
+      "examTipsZh": [
+        "Use kelvin for every gas-law temperature, including ratios.",
+        "For Boyle’s law, state temperature is constant; pressure and volume vary inversely.",
+        "Gas pressure is caused by momentum-changing collisions of molecules with container walls."
+      ],
+      "questions": [
+        {
+          "qId": "phys-3-q1",
+          "difficulty": "Easy",
+          "questionEn": "A gas occupies 600 cm³ at 100 kPa. It is compressed to 300 cm³ at constant temperature. What is its final pressure?",
+          "questionZh": "A gas occupies 600 cm³ at 100 kPa. It is compressed to 300 cm³ at constant temperature. What is its final pressure?",
+          "options": [
+            "50 kPa",
+            "100 kPa",
+            "200 kPa",
+            "300 kPa"
+          ],
+          "correctIndex": 2,
+          "solutionEn": "Boyle’s law gives p₁V₁=p₂V₂, so p₂=100×600/300=200 kPa. Halving volume doubles pressure; 50 kPa would reverse the relation.",
+          "solutionZh": "Boyle’s law gives p₁V₁=p₂V₂, so p₂=100×600/300=200 kPa. Halving volume doubles pressure; 50 kPa would reverse the relation."
+        },
+        {
+          "qId": "phys-3-q2",
+          "difficulty": "Medium",
+          "questionEn": "A gas at constant pressure has volume 2.0 L at 300 K. What is its volume at 450 K?",
+          "questionZh": "A gas at constant pressure has volume 2.0 L at 300 K. What is its volume at 450 K?",
+          "options": [
+            "1.3 L",
+            "2.0 L",
+            "3.0 L",
+            "4.5 L"
+          ],
+          "correctIndex": 2,
+          "solutionEn": "Charles’s law gives V₂=V₁T₂/T₁=2.0×450/300=3.0 L. The temperature must be absolute; this is a 1.5-fold rise in kelvin, so volume also rises 1.5-fold.",
+          "solutionZh": "Charles’s law gives V₂=V₁T₂/T₁=2.0×450/300=3.0 L. The temperature must be absolute; this is a 1.5-fold rise in kelvin, so volume also rises 1.5-fold."
+        },
+        {
+          "qId": "phys-3-q3",
+          "difficulty": "Medium",
+          "questionEn": "A sealed rigid container of gas is heated. What happens to its pressure and why?",
+          "questionZh": "A sealed rigid container of gas is heated. What happens to its pressure and why?",
+          "options": [
+            "Pressure falls because molecules move more slowly.",
+            "Pressure rises because faster molecules transfer momentum to the walls more frequently and strongly.",
+            "Pressure stays fixed because volume is constant.",
+            "Pressure rises because the number of molecules increases."
+          ],
+          "correctIndex": 1,
+          "solutionEn": "At fixed volume and amount, higher absolute temperature increases molecular mean kinetic energy and collision effects at the walls, raising pressure. The amount does not increase merely by heating.",
+          "solutionZh": "At fixed volume and amount, higher absolute temperature increases molecular mean kinetic energy and collision effects at the walls, raising pressure. The amount does not increase merely by heating."
+        },
+        {
+          "qId": "phys-3-q4",
+          "difficulty": "Easy",
+          "questionEn": "Which pair of conditions describes Boyle’s law?",
+          "questionZh": "Which pair of conditions describes Boyle’s law?",
+          "options": [
+            "Pressure proportional to temperature at fixed volume",
+            "Volume proportional to absolute temperature at fixed pressure",
+            "Pressure inversely proportional to volume at fixed temperature",
+            "Volume inversely proportional to temperature at fixed pressure"
+          ],
+          "correctIndex": 2,
+          "solutionEn": "Boyle’s law applies at constant temperature and amount of gas, with pV constant. The second choice is Charles’s law and the first is the pressure law.",
+          "solutionZh": "Boyle’s law applies at constant temperature and amount of gas, with pV constant. The second choice is Charles’s law and the first is the pressure law."
+        },
+        {
+          "qId": "phys-3-q5",
+          "difficulty": "Hard",
+          "questionEn": "In the kinetic-theory equation pV=(1/3)Nm⟨c²⟩, what does an increase in ⟨c²⟩ indicate for a fixed gas sample?",
+          "questionZh": "In the kinetic-theory equation pV=(1/3)Nm⟨c²⟩, what does an increase in ⟨c²⟩ indicate for a fixed gas sample?",
+          "options": [
+            "A decrease in molecular mean-square speed and temperature",
+            "An increase in mean-square molecular speed and hence temperature",
+            "An increase in molecular mass",
+            "A change in the number of molecules"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "For a fixed sample, N and m are unchanged. A larger mean-square speed means larger average translational kinetic energy, and hence higher absolute temperature. It does not imply a change in mass or particle count.",
+          "solutionZh": "For a fixed sample, N and m are unchanged. A larger mean-square speed means larger average translational kinetic energy, and hence higher absolute temperature. It does not imply a change in mass or particle count."
+        }
+      ]
+    },
+    {
+      "topicId": "phys-4",
+      "titleEn": "Force and Motion: Position, Movement and Motion Graphs",
+      "titleZh": "Force and Motion: Position, Movement and Motion Graphs",
+      "notesEn": "Distance is the total path length and is a scalar; displacement is the directed change in position and is a vector. Average speed = distance/time, whereas average velocity = displacement/time. Acceleration is the rate of change of velocity: a=Δv/Δt. On a displacement-time (s-t) graph, gradient gives velocity; on a distance-time graph, gradient gives speed. On a velocity-time (v-t) graph, gradient gives acceleration and signed area gives displacement. Area under a speed-time graph gives distance. On an acceleration-time graph, area gives change in velocity. For constant acceleration, the equations v=u+at, s=ut+½at², v²=u²+2as and s=(u+v)t/2 apply; use consistent units and define positive direction. A horizontal s-t graph means stationary; a straight line of constant gradient means constant velocity. A horizontal v-t graph means constant velocity, not zero velocity unless it lies on v=0. Free fall is motion under gravity alone; near Earth’s surface g≈9.8 m s⁻² downward, ignoring air resistance. A dropped object has initial velocity zero only if released from rest; an object thrown downward has non-zero initial velocity. Signs on graphs and in equations depend on the chosen direction. For a round trip returning to its starting position, displacement and average velocity are zero, although total distance and average speed are positive. Interpret the requested quantity before selecting a graph gradient or area.",
+      "notesZh": "Distance is the total path length and is a scalar; displacement is the directed change in position and is a vector. Average speed = distance/time, whereas average velocity = displacement/time. Acceleration is the rate of change of velocity: a=Δv/Δt. On a displacement-time (s-t) graph, gradient gives velocity; on a distance-time graph, gradient gives speed. On a velocity-time (v-t) graph, gradient gives acceleration and signed area gives displacement. Area under a speed-time graph gives distance. On an acceleration-time graph, area gives change in velocity. For constant acceleration, the equations v=u+at, s=ut+½at², v²=u²+2as and s=(u+v)t/2 apply; use consistent units and define positive direction. A horizontal s-t graph means stationary; a straight line of constant gradient means constant velocity. A horizontal v-t graph means constant velocity, not zero velocity unless it lies on v=0. Free fall is motion under gravity alone; near Earth’s surface g≈9.8 m s⁻² downward, ignoring air resistance. A dropped object has initial velocity zero only if released from rest; an object thrown downward has non-zero initial velocity. Signs on graphs and in equations depend on the chosen direction. For a round trip returning to its starting position, displacement and average velocity are zero, although total distance and average speed are positive. Interpret the requested quantity before selecting a graph gradient or area.",
+      "formulas": [
+        {
+          "labelEn": "Acceleration",
+          "labelZh": "Acceleration",
+          "latex": "\\(a=\\frac{v-u}{t}\\)"
+        },
+        {
+          "labelEn": "Uniform acceleration",
+          "labelZh": "Uniform acceleration",
+          "latex": "\\(v=u+at,\\quad s=ut+\\frac{1}{2}at^2,\\quad v^2=u^2+2as\\)"
+        },
+        {
+          "labelEn": "Velocity from displacement-time graph",
+          "labelZh": "Velocity from displacement-time graph",
+          "latex": "\\(\\text{gradient of }s\\text{-}t\\text{ graph}=v\\)"
+        }
+      ],
+      "examTipsEn": [
+        "Gradient of a displacement-time graph is velocity; gradient of a velocity-time graph is acceleration.",
+        "Signed area under a velocity-time graph gives displacement; use absolute areas for total distance.",
+        "Choose a positive direction and keep signs consistent, especially for free-fall motion."
+      ],
+      "examTipsZh": [
+        "Gradient of a displacement-time graph is velocity; gradient of a velocity-time graph is acceleration.",
+        "Signed area under a velocity-time graph gives displacement; use absolute areas for total distance.",
+        "Choose a positive direction and keep signs consistent, especially for free-fall motion."
+      ],
+      "questions": [
+        {
+          "qId": "phys-4-q1",
+          "difficulty": "Easy",
+          "questionEn": "A runner completes one 400 m lap and returns to the starting point in 80 s. What are the average speed and average velocity?",
+          "questionZh": "A runner completes one 400 m lap and returns to the starting point in 80 s. What are the average speed and average velocity?",
+          "options": [
+            "5 m s⁻¹ and 5 m s⁻¹",
+            "0 m s⁻¹ and 5 m s⁻¹",
+            "5 m s⁻¹ and 0 m s⁻¹",
+            "0 m s⁻¹ and 0 m s⁻¹"
+          ],
+          "correctIndex": 2,
+          "solutionEn": "Average speed=400/80=5 m s⁻¹. Net displacement is zero, so average velocity=0/80=0. Distance is not zero on a completed lap.",
+          "solutionZh": "Average speed=400/80=5 m s⁻¹. Net displacement is zero, so average velocity=0/80=0. Distance is not zero on a completed lap."
+        },
+        {
+          "qId": "phys-4-q2",
+          "difficulty": "Medium",
+          "questionEn": "A displacement-time graph is a straight line rising from 2 m at 0 s to 14 m at 4 s. What is the object’s velocity?",
+          "questionZh": "A displacement-time graph is a straight line rising from 2 m at 0 s to 14 m at 4 s. What is the object’s velocity?",
+          "options": [
+            "2 m s⁻¹",
+            "3 m s⁻¹",
+            "4 m s⁻¹",
+            "12 m s⁻¹"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "The gradient is Δs/Δt=(14−2)/4=3 m s⁻¹. The displacement at the start is not a distance travelled during the interval; 12 m is the change in displacement.",
+          "solutionZh": "The gradient is Δs/Δt=(14−2)/4=3 m s⁻¹. The displacement at the start is not a distance travelled during the interval; 12 m is the change in displacement."
+        },
+        {
+          "qId": "phys-4-q3",
+          "difficulty": "Medium",
+          "questionEn": "A velocity-time graph shows velocity increasing uniformly from 4 m s⁻¹ to 16 m s⁻¹ in 3 s. What is the acceleration?",
+          "questionZh": "A velocity-time graph shows velocity increasing uniformly from 4 m s⁻¹ to 16 m s⁻¹ in 3 s. What is the acceleration?",
+          "options": [
+            "4 m s⁻²",
+            "5 m s⁻²",
+            "6.7 m s⁻²",
+            "20 m s⁻²"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "Acceleration is the gradient: (16−4)/3=4 m s⁻². The area under the graph would give displacement, not acceleration.",
+          "solutionZh": "Acceleration is the gradient: (16−4)/3=4 m s⁻². The area under the graph would give displacement, not acceleration."
+        },
+        {
+          "qId": "phys-4-q4",
+          "difficulty": "Easy",
+          "questionEn": "A ball is released from rest and falls freely for 2.0 s. Taking g=9.8 m s⁻², what is its speed just before impact?",
+          "questionZh": "A ball is released from rest and falls freely for 2.0 s. Taking g=9.8 m s⁻², what is its speed just before impact?",
+          "options": [
+            "4.9 m s⁻¹",
+            "9.8 m s⁻¹",
+            "19.6 m s⁻¹",
+            "39.2 m s⁻¹"
+          ],
+          "correctIndex": 2,
+          "solutionEn": "Using v=u+at with u=0 and a=g=9.8 m s⁻², v=19.6 m s⁻¹ downward. 9.8 is the acceleration, not the final speed.",
+          "solutionZh": "Using v=u+at with u=0 and a=g=9.8 m s⁻², v=19.6 m s⁻¹ downward. 9.8 is the acceleration, not the final speed."
+        },
+        {
+          "qId": "phys-4-q5",
+          "difficulty": "Medium",
+          "questionEn": "A velocity-time graph is horizontal at −3 m s⁻¹ for 5 s. What is the displacement during this interval?",
+          "questionZh": "A velocity-time graph is horizontal at −3 m s⁻¹ for 5 s. What is the displacement during this interval?",
+          "options": [
+            "−15 m",
+            "−3 m",
+            "0 m",
+            "15 m"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "The signed area under the v-t graph is displacement: (−3)(5)=−15 m. The negative sign indicates direction; 15 m is the distance travelled.",
+          "solutionZh": "The signed area under the v-t graph is displacement: (−3)(5)=−15 m. The negative sign indicates direction; 15 m is the distance travelled."
+        }
+      ]
+    },
+    {
+      "topicId": "phys-5",
+      "titleEn": "Force and Motion: Newton’s Laws and Resolution of Forces",
+      "titleZh": "Force and Motion: Newton’s Laws and Resolution of Forces",
+      "notesEn": "Newton’s first law states that an object remains at rest or moves with constant velocity unless acted on by a resultant external force. Inertia is resistance to a change in motion and increases with mass. Newton’s second law gives resultant force F_net=ma; acceleration is in the direction of the net force. Mass is the measure of inertia in kg, while weight is gravitational force W=mg in newtons and varies with g. Newton’s third-law forces are equal in magnitude, opposite in direction, of the same type, and act on different bodies; therefore they do not cancel on one free-body diagram. Balanced forces act on the same body and give zero resultant force. A free-body diagram shows only forces acting on the selected object, such as weight, normal contact force, tension, thrust and resistance. Fluid resistance opposes relative motion and generally increases with speed. A falling object reaches terminal velocity when upward drag plus upthrust balances weight, so resultant force and acceleration are zero while velocity is non-zero. Resolve a force into perpendicular components: for a force F at angle θ above the horizontal, horizontal component is F cos θ and vertical component is F sin θ. On an inclined plane of angle θ, weight components are mg sin θ down the slope and mg cos θ perpendicular into the plane. The normal reaction is not always equal to weight; it balances only the perpendicular component when no other perpendicular forces act. For equilibrium, resultant force is zero in each direction.",
+      "notesZh": "Newton’s first law states that an object remains at rest or moves with constant velocity unless acted on by a resultant external force. Inertia is resistance to a change in motion and increases with mass. Newton’s second law gives resultant force F_net=ma; acceleration is in the direction of the net force. Mass is the measure of inertia in kg, while weight is gravitational force W=mg in newtons and varies with g. Newton’s third-law forces are equal in magnitude, opposite in direction, of the same type, and act on different bodies; therefore they do not cancel on one free-body diagram. Balanced forces act on the same body and give zero resultant force. A free-body diagram shows only forces acting on the selected object, such as weight, normal contact force, tension, thrust and resistance. Fluid resistance opposes relative motion and generally increases with speed. A falling object reaches terminal velocity when upward drag plus upthrust balances weight, so resultant force and acceleration are zero while velocity is non-zero. Resolve a force into perpendicular components: for a force F at angle θ above the horizontal, horizontal component is F cos θ and vertical component is F sin θ. On an inclined plane of angle θ, weight components are mg sin θ down the slope and mg cos θ perpendicular into the plane. The normal reaction is not always equal to weight; it balances only the perpendicular component when no other perpendicular forces act. For equilibrium, resultant force is zero in each direction.",
+      "formulas": [
+        {
+          "labelEn": "Newton’s second law",
+          "labelZh": "Newton’s second law",
+          "latex": "\\(F_{\\text{net}}=ma\\)"
+        },
+        {
+          "labelEn": "Weight",
+          "labelZh": "Weight",
+          "latex": "\\(W=mg\\)"
+        },
+        {
+          "labelEn": "Force components",
+          "labelZh": "Force components",
+          "latex": "\\(F_x=F\\cos\\theta,\\quad F_y=F\\sin\\theta\\)"
+        }
+      ],
+      "examTipsEn": [
+        "Draw forces on one selected body; action-reaction pairs act on different bodies and do not cancel in its diagram.",
+        "Zero resultant force means zero acceleration, not necessarily zero velocity.",
+        "At terminal velocity, drag and upthrust together balance weight; speed is constant, not zero."
+      ],
+      "examTipsZh": [
+        "Draw forces on one selected body; action-reaction pairs act on different bodies and do not cancel in its diagram.",
+        "Zero resultant force means zero acceleration, not necessarily zero velocity.",
+        "At terminal velocity, drag and upthrust together balance weight; speed is constant, not zero."
+      ],
+      "questions": [
+        {
+          "qId": "phys-5-q1",
+          "difficulty": "Easy",
+          "questionEn": "A 3.0 kg trolley experiences a resultant force of 12 N. What is its acceleration?",
+          "questionZh": "A 3.0 kg trolley experiences a resultant force of 12 N. What is its acceleration?",
+          "options": [
+            "0.25 m s⁻²",
+            "4.0 m s⁻²",
+            "9.0 m s⁻²",
+            "36 m s⁻²"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Newton’s second law gives a=F/m=12/3.0=4.0 m s⁻². The other choices result from reversing or multiplying the force and mass.",
+          "solutionZh": "Newton’s second law gives a=F/m=12/3.0=4.0 m s⁻². The other choices result from reversing or multiplying the force and mass."
+        },
+        {
+          "qId": "phys-5-q2",
+          "difficulty": "Medium",
+          "questionEn": "A book rests on a table. Which statement correctly identifies the normal contact force and the book’s weight?",
+          "questionZh": "A book rests on a table. Which statement correctly identifies the normal contact force and the book’s weight?",
+          "options": [
+            "They are a third-law pair acting on the same book.",
+            "They act on the book in opposite directions and balance, but are not a third-law pair.",
+            "They both act downward on the book.",
+            "The normal force is the reaction to the book’s gravitational force on Earth."
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Both forces act on the book and balance in this resting situation. A third-law partner to the book’s weight is the gravitational force exerted by the book on Earth, not the normal force.",
+          "solutionZh": "Both forces act on the book and balance in this resting situation. A third-law partner to the book’s weight is the gravitational force exerted by the book on Earth, not the normal force."
+        },
+        {
+          "qId": "phys-5-q3",
+          "difficulty": "Medium",
+          "questionEn": "A skydiver falls at terminal velocity. Which condition holds?",
+          "questionZh": "A skydiver falls at terminal velocity. Which condition holds?",
+          "options": [
+            "Weight is zero.",
+            "Drag is greater than weight, so acceleration is downward.",
+            "Resultant force is zero although the skydiver moves downward.",
+            "The skydiver is stationary relative to the ground."
+          ],
+          "correctIndex": 2,
+          "solutionEn": "At terminal velocity, upward drag (and any upthrust) balances weight. Net force and acceleration are zero, but the downward velocity is non-zero.",
+          "solutionZh": "At terminal velocity, upward drag (and any upthrust) balances weight. Net force and acceleration are zero, but the downward velocity is non-zero."
+        },
+        {
+          "qId": "phys-5-q4",
+          "difficulty": "Easy",
+          "questionEn": "A 10 N force acts at 30° above the horizontal. What is its horizontal component?",
+          "questionZh": "A 10 N force acts at 30° above the horizontal. What is its horizontal component?",
+          "options": [
+            "5.0 N",
+            "8.7 N",
+            "10 N",
+            "17.3 N"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "The horizontal component is F cos 30° = 10×0.866 ≈ 8.7 N. The 5.0 N value is the vertical component F sin 30°.",
+          "solutionZh": "The horizontal component is F cos 30° = 10×0.866 ≈ 8.7 N. The 5.0 N value is the vertical component F sin 30°."
+        },
+        {
+          "qId": "phys-5-q5",
+          "difficulty": "Medium",
+          "questionEn": "A box moves in a straight line at constant velocity. What can be concluded about the forces on it?",
+          "questionZh": "A box moves in a straight line at constant velocity. What can be concluded about the forces on it?",
+          "options": [
+            "There are no forces acting.",
+            "The resultant force is zero.",
+            "Its weight must be zero.",
+            "The forward force must exceed resistance."
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Constant velocity means zero acceleration, hence zero resultant force. Individual forces may act and balance; no force or weight needs to be zero.",
+          "solutionZh": "Constant velocity means zero acceleration, hence zero resultant force. Individual forces may act and balance; no force or weight needs to be zero."
+        }
+      ]
+    },
+    {
+      "topicId": "phys-6",
+      "titleEn": "Force and Motion: Moment, Work, Energy and Power",
+      "titleZh": "Force and Motion: Moment, Work, Energy and Power",
+      "notesEn": "The moment of a force about a pivot is the turning effect: moment = force × perpendicular distance from the pivot to the force’s line of action, in N m. For rotational equilibrium, total clockwise moment equals total anticlockwise moment; translational equilibrium also requires resultant force zero. The centre of gravity is the point through which the resultant gravitational force on a body acts. Work is done when a force causes displacement: W=Fs cos θ, where θ is the angle between force and displacement; work is measured in joules. A force perpendicular to displacement does no work. Kinetic energy is Ek=½mv² and gravitational potential energy change near Earth is ΔEp=mgΔh. In the absence of dissipative forces, mechanical energy is conserved: loss of gravitational potential energy equals gain in kinetic energy. With friction or air resistance, some mechanical energy is transferred to internal energy and sound; total energy is conserved. Power is the rate of doing work or energy transfer, P=W/t; for a force parallel to velocity, P=Fv. Efficiency = useful energy output / total energy input ×100%, or corresponding power ratio. Efficiency is less than 100% when energy is dissipated or transferred in unwanted forms. For lever problems, use perpendicular distance, not distance along the lever unless the force is perpendicular. For energy calculations, use SI units and distinguish work from power: work is energy transferred, while power is transfer per unit time.",
+      "notesZh": "The moment of a force about a pivot is the turning effect: moment = force × perpendicular distance from the pivot to the force’s line of action, in N m. For rotational equilibrium, total clockwise moment equals total anticlockwise moment; translational equilibrium also requires resultant force zero. The centre of gravity is the point through which the resultant gravitational force on a body acts. Work is done when a force causes displacement: W=Fs cos θ, where θ is the angle between force and displacement; work is measured in joules. A force perpendicular to displacement does no work. Kinetic energy is Ek=½mv² and gravitational potential energy change near Earth is ΔEp=mgΔh. In the absence of dissipative forces, mechanical energy is conserved: loss of gravitational potential energy equals gain in kinetic energy. With friction or air resistance, some mechanical energy is transferred to internal energy and sound; total energy is conserved. Power is the rate of doing work or energy transfer, P=W/t; for a force parallel to velocity, P=Fv. Efficiency = useful energy output / total energy input ×100%, or corresponding power ratio. Efficiency is less than 100% when energy is dissipated or transferred in unwanted forms. For lever problems, use perpendicular distance, not distance along the lever unless the force is perpendicular. For energy calculations, use SI units and distinguish work from power: work is energy transferred, while power is transfer per unit time.",
+      "formulas": [
+        {
+          "labelEn": "Moment",
+          "labelZh": "Moment",
+          "latex": "\\(\\tau=F d_{\\perp}\\)"
+        },
+        {
+          "labelEn": "Work",
+          "labelZh": "Work",
+          "latex": "\\(W=Fs\\cos\\theta\\)"
+        },
+        {
+          "labelEn": "Kinetic energy and power",
+          "labelZh": "Kinetic energy and power",
+          "latex": "\\(E_k=\\frac{1}{2}mv^2,\\quad P=\\frac{W}{t}=Fv\\)"
+        }
+      ],
+      "examTipsEn": [
+        "Moment uses perpendicular distance to the force’s line of action, not an arbitrary length.",
+        "Work is zero when force is perpendicular to displacement; include cos θ when needed.",
+        "Power is energy transferred per unit time; efficiency compares useful output with total input."
+      ],
+      "examTipsZh": [
+        "Moment uses perpendicular distance to the force’s line of action, not an arbitrary length.",
+        "Work is zero when force is perpendicular to displacement; include cos θ when needed.",
+        "Power is energy transferred per unit time; efficiency compares useful output with total input."
+      ],
+      "questions": [
+        {
+          "qId": "phys-6-q1",
+          "difficulty": "Easy",
+          "questionEn": "A 20 N force acts perpendicularly at a point 0.30 m from a pivot. What is its moment?",
+          "questionZh": "A 20 N force acts perpendicularly at a point 0.30 m from a pivot. What is its moment?",
+          "options": [
+            "0.067 N m",
+            "6.0 N m",
+            "20.3 N m",
+            "60 N m"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Moment=F×perpendicular distance=20×0.30=6.0 N m. The distance is multiplied by force; other options use division or addition.",
+          "solutionZh": "Moment=F×perpendicular distance=20×0.30=6.0 N m. The distance is multiplied by force; other options use division or addition."
+        },
+        {
+          "qId": "phys-6-q2",
+          "difficulty": "Medium",
+          "questionEn": "A 50 N force moves an object 4.0 m at 60° to the direction of motion. How much work is done by the force?",
+          "questionZh": "A 50 N force moves an object 4.0 m at 60° to the direction of motion. How much work is done by the force?",
+          "options": [
+            "0 J",
+            "100 J",
+            "200 J",
+            "400 J"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "W=Fs cos θ=50×4.0×cos60°=100 J. The full product 200 J applies only when force is parallel; 400 J omits the angle and also miscalculates.",
+          "solutionZh": "W=Fs cos θ=50×4.0×cos60°=100 J. The full product 200 J applies only when force is parallel; 400 J omits the angle and also miscalculates."
+        },
+        {
+          "qId": "phys-6-q3",
+          "difficulty": "Easy",
+          "questionEn": "What is the kinetic energy of a 2.0 kg object moving at 3.0 m s⁻¹?",
+          "questionZh": "What is the kinetic energy of a 2.0 kg object moving at 3.0 m s⁻¹?",
+          "options": [
+            "3.0 J",
+            "6.0 J",
+            "9.0 J",
+            "18 J"
+          ],
+          "correctIndex": 2,
+          "solutionEn": "Ek=½mv²=0.5×2.0×(3.0)²=9.0 J. Squaring speed is essential; 6 J omits the square and 18 J omits the half factor.",
+          "solutionZh": "Ek=½mv²=0.5×2.0×(3.0)²=9.0 J. Squaring speed is essential; 6 J omits the square and 18 J omits the half factor."
+        },
+        {
+          "qId": "phys-6-q4",
+          "difficulty": "Medium",
+          "questionEn": "An object falls 5.0 m with negligible air resistance. What happens to its mechanical energy?",
+          "questionZh": "An object falls 5.0 m with negligible air resistance. What happens to its mechanical energy?",
+          "options": [
+            "Its total mechanical energy increases.",
+            "Its gravitational potential energy is converted into kinetic energy while the sum stays constant.",
+            "Its kinetic energy is converted into gravitational potential energy.",
+            "All its energy disappears as it falls."
+          ],
+          "correctIndex": 1,
+          "solutionEn": "With negligible dissipative forces, mechanical energy is conserved. Gravitational potential energy decreases and kinetic energy increases by the same amount.",
+          "solutionZh": "With negligible dissipative forces, mechanical energy is conserved. Gravitational potential energy decreases and kinetic energy increases by the same amount."
+        },
+        {
+          "qId": "phys-6-q5",
+          "difficulty": "Medium",
+          "questionEn": "A motor transfers 600 J of useful energy from 1 000 J input. What is its efficiency?",
+          "questionZh": "A motor transfers 600 J of useful energy from 1 000 J input. What is its efficiency?",
+          "options": [
+            "40%",
+            "60%",
+            "100%",
+            "160%"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Efficiency=(useful output/input)×100%=600/1000×100%=60%. The other choices miscalculate the ratio; efficiency cannot exceed 100% for this energy accounting.",
+          "solutionZh": "Efficiency=(useful output/input)×100%=600/1000×100%=60%. The other choices miscalculate the ratio; efficiency cannot exceed 100% for this energy accounting."
+        }
+      ]
+    },
+    {
+      "topicId": "phys-7",
+      "titleEn": "Force and Motion: Momentum and Projectile Motion",
+      "titleZh": "Force and Motion: Momentum and Projectile Motion",
+      "notesEn": "Linear momentum is p=mv, a vector measured in kg m s⁻¹. Impulse is the change in momentum, Δp=FΔt for constant resultant force; more generally, impulse equals the area under a force-time graph. For an isolated system with negligible external resultant force, total momentum is conserved in a collision, explosion or interaction. In a collision, momentum before equals momentum after, with signs for direction. Kinetic energy is conserved only in an elastic collision; in an inelastic collision some kinetic energy is transformed to internal energy, sound or deformation, although total energy remains conserved. An explosion from rest has zero initial total momentum, so its products recoil with equal and opposite total momenta if external forces are negligible. Increasing collision time for the same momentum change reduces average force, which explains cushioning and crumple zones. A projectile’s horizontal and vertical motions are independent when air resistance is negligible. Horizontal acceleration is zero, so horizontal velocity is constant; vertical acceleration is g downward. The vertical motion determines time of flight, which can then be used with horizontal speed to obtain range. At the highest point of a projectile’s path, vertical velocity is zero momentarily, but horizontal velocity remains non-zero. If launched horizontally, initial vertical velocity is zero and vertical displacement follows s=½gt². Always choose axes, keep vector signs consistent, and distinguish a scalar speed from a signed velocity. Momentum conservation applies to the system, not necessarily to each object individually.",
+      "notesZh": "Linear momentum is p=mv, a vector measured in kg m s⁻¹. Impulse is the change in momentum, Δp=FΔt for constant resultant force; more generally, impulse equals the area under a force-time graph. For an isolated system with negligible external resultant force, total momentum is conserved in a collision, explosion or interaction. In a collision, momentum before equals momentum after, with signs for direction. Kinetic energy is conserved only in an elastic collision; in an inelastic collision some kinetic energy is transformed to internal energy, sound or deformation, although total energy remains conserved. An explosion from rest has zero initial total momentum, so its products recoil with equal and opposite total momenta if external forces are negligible. Increasing collision time for the same momentum change reduces average force, which explains cushioning and crumple zones. A projectile’s horizontal and vertical motions are independent when air resistance is negligible. Horizontal acceleration is zero, so horizontal velocity is constant; vertical acceleration is g downward. The vertical motion determines time of flight, which can then be used with horizontal speed to obtain range. At the highest point of a projectile’s path, vertical velocity is zero momentarily, but horizontal velocity remains non-zero. If launched horizontally, initial vertical velocity is zero and vertical displacement follows s=½gt². Always choose axes, keep vector signs consistent, and distinguish a scalar speed from a signed velocity. Momentum conservation applies to the system, not necessarily to each object individually.",
+      "formulas": [
+        {
+          "labelEn": "Momentum and impulse",
+          "labelZh": "Momentum and impulse",
+          "latex": "\\(p=mv,\\quad J=\\Delta p=F\\Delta t\\)"
+        },
+        {
+          "labelEn": "Momentum conservation",
+          "labelZh": "Momentum conservation",
+          "latex": "\\(\\sum p_{\\text{before}}=\\sum p_{\\text{after}}\\)"
+        },
+        {
+          "labelEn": "Projectile vertical motion",
+          "labelZh": "Projectile vertical motion",
+          "latex": "\\(s_y=u_y t+\\frac{1}{2}gt^2\\)"
+        }
+      ],
+      "examTipsEn": [
+        "Impulse is the signed area under an F-t graph and equals change in momentum.",
+        "Conserve momentum for the whole system when external resultant impulse is negligible.",
+        "At a projectile’s highest point, vertical velocity is zero but horizontal velocity generally is not."
+      ],
+      "examTipsZh": [
+        "Impulse is the signed area under an F-t graph and equals change in momentum.",
+        "Conserve momentum for the whole system when external resultant impulse is negligible.",
+        "At a projectile’s highest point, vertical velocity is zero but horizontal velocity generally is not."
+      ],
+      "questions": [
+        {
+          "qId": "phys-7-q1",
+          "difficulty": "Easy",
+          "questionEn": "A 0.15 kg ball moves at 20 m s⁻¹. What is its momentum?",
+          "questionZh": "A 0.15 kg ball moves at 20 m s⁻¹. What is its momentum?",
+          "options": [
+            "0.0075 kg m s⁻¹",
+            "3.0 kg m s⁻¹",
+            "19.85 kg m s⁻¹",
+            "133 kg m s⁻¹"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "p=mv=0.15×20=3.0 kg m s⁻¹. Dividing mass by speed or subtracting them gives incorrect quantities.",
+          "solutionZh": "p=mv=0.15×20=3.0 kg m s⁻¹. Dividing mass by speed or subtracting them gives incorrect quantities."
+        },
+        {
+          "qId": "phys-7-q2",
+          "difficulty": "Medium",
+          "questionEn": "A force-time graph is a rectangle of height 8 N and duration 0.25 s. What impulse does it represent?",
+          "questionZh": "A force-time graph is a rectangle of height 8 N and duration 0.25 s. What impulse does it represent?",
+          "options": [
+            "0.5 N s",
+            "2.0 N s",
+            "8.25 N s",
+            "32 N s"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Impulse equals area under the graph: FΔt=8×0.25=2.0 N s. The height alone is force, not impulse.",
+          "solutionZh": "Impulse equals area under the graph: FΔt=8×0.25=2.0 N s. The height alone is force, not impulse."
+        },
+        {
+          "qId": "phys-7-q3",
+          "difficulty": "Medium",
+          "questionEn": "A 2 kg trolley moving at 3 m s⁻¹ collides and sticks to a stationary 1 kg trolley. What is their common velocity after collision?",
+          "questionZh": "A 2 kg trolley moving at 3 m s⁻¹ collides and sticks to a stationary 1 kg trolley. What is their common velocity after collision?",
+          "options": [
+            "1 m s⁻¹",
+            "2 m s⁻¹",
+            "3 m s⁻¹",
+            "6 m s⁻¹"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Momentum conservation gives (2×3)+(1×0)=(2+1)v, so v=2 m s⁻¹. Since they stick, the collision is inelastic; kinetic energy need not be conserved.",
+          "solutionZh": "Momentum conservation gives (2×3)+(1×0)=(2+1)v, so v=2 m s⁻¹. Since they stick, the collision is inelastic; kinetic energy need not be conserved."
+        },
+        {
+          "qId": "phys-7-q4",
+          "difficulty": "Easy",
+          "questionEn": "A stationary object explodes into two fragments in an isolated system. What relation holds for the fragments’ momenta?",
+          "questionZh": "A stationary object explodes into two fragments in an isolated system. What relation holds for the fragments’ momenta?",
+          "options": [
+            "They have equal momenta in the same direction.",
+            "Their vector momenta sum to zero.",
+            "Each fragment has zero momentum.",
+            "The more massive fragment must move faster."
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Initial total momentum is zero, so conservation requires the vector sum of fragment momenta to remain zero: they have equal and opposite momenta. Individual fragments can move.",
+          "solutionZh": "Initial total momentum is zero, so conservation requires the vector sum of fragment momenta to remain zero: they have equal and opposite momenta. Individual fragments can move."
+        },
+        {
+          "qId": "phys-7-q5",
+          "difficulty": "Medium",
+          "questionEn": "A projectile is at the highest point of its trajectory. Ignoring air resistance, which statement is correct?",
+          "questionZh": "A projectile is at the highest point of its trajectory. Ignoring air resistance, which statement is correct?",
+          "options": [
+            "Both horizontal and vertical velocity are zero.",
+            "Vertical velocity is zero but horizontal velocity is unchanged.",
+            "Horizontal acceleration is g and vertical acceleration is zero.",
+            "Its acceleration is zero."
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Gravity acts vertically throughout the flight. At the top only the vertical component of velocity is momentarily zero; horizontal velocity remains constant and acceleration remains g downward.",
+          "solutionZh": "Gravity acts vertically throughout the flight. At the top only the vertical component of velocity is momentarily zero; horizontal velocity remains constant and acceleration remains g downward."
+        }
+      ]
+    },
+    {
+      "topicId": "phys-8",
+      "titleEn": "Wave Motion: Nature, Reflection, Refraction and Diffraction",
+      "titleZh": "Wave Motion: Nature, Reflection, Refraction and Diffraction",
+      "notesEn": "A wave transfers energy without net transfer of matter. In a transverse wave, oscillations are perpendicular to the direction of energy transfer; in a longitudinal wave, they are parallel, producing compressions and rarefactions. Amplitude is maximum displacement from equilibrium; wavelength λ is the distance between successive points in phase; period T is time for one oscillation; frequency f=1/T. Wave speed v=fλ. A displacement-distance graph is a snapshot along the wave, while a displacement-time graph follows one point over time. Points separated by one wavelength are in phase; points separated by half a wavelength are in antiphase. Reflection obeys angle of incidence = angle of reflection, measured from the normal. During refraction, frequency remains constant as a wave enters a different medium, while speed and wavelength change; the wave bends towards the normal if its speed decreases. Snell’s law for light is n₁ sin i=n₂ sin r; refractive index n=c/v in a medium. Diffraction is spreading around an obstacle or through an aperture, strongest when aperture size is comparable to wavelength. Interference is superposition: coherent waves produce constructive interference for path difference mλ and destructive interference for (m+½)λ, where m is an integer. Phase, not just displacement direction at one instant, determines interference. In calculations, use consistent units and distinguish frequency (Hz) from angular measures or period (s).",
+      "notesZh": "A wave transfers energy without net transfer of matter. In a transverse wave, oscillations are perpendicular to the direction of energy transfer; in a longitudinal wave, they are parallel, producing compressions and rarefactions. Amplitude is maximum displacement from equilibrium; wavelength λ is the distance between successive points in phase; period T is time for one oscillation; frequency f=1/T. Wave speed v=fλ. A displacement-distance graph is a snapshot along the wave, while a displacement-time graph follows one point over time. Points separated by one wavelength are in phase; points separated by half a wavelength are in antiphase. Reflection obeys angle of incidence = angle of reflection, measured from the normal. During refraction, frequency remains constant as a wave enters a different medium, while speed and wavelength change; the wave bends towards the normal if its speed decreases. Snell’s law for light is n₁ sin i=n₂ sin r; refractive index n=c/v in a medium. Diffraction is spreading around an obstacle or through an aperture, strongest when aperture size is comparable to wavelength. Interference is superposition: coherent waves produce constructive interference for path difference mλ and destructive interference for (m+½)λ, where m is an integer. Phase, not just displacement direction at one instant, determines interference. In calculations, use consistent units and distinguish frequency (Hz) from angular measures or period (s).",
+      "formulas": [
+        {
+          "labelEn": "Wave equation",
+          "labelZh": "Wave equation",
+          "latex": "\\(v=f\\lambda\\)"
+        },
+        {
+          "labelEn": "Snell’s law",
+          "labelZh": "Snell’s law",
+          "latex": "\\(n_1\\sin i=n_2\\sin r\\)"
+        },
+        {
+          "labelEn": "Interference conditions",
+          "labelZh": "Interference conditions",
+          "latex": "\\(\\Delta x=m\\lambda\\ (\\text{constructive}),\\quad \\Delta x=(m+\\frac{1}{2})\\lambda\\ (\\text{destructive})\\)"
+        }
+      ],
+      "examTipsEn": [
+        "Frequency is fixed by the source during refraction; speed and wavelength change in the new medium.",
+        "Measure angles of incidence and refraction from the normal, not from the surface.",
+        "Diffraction is most noticeable when the gap or obstacle dimension is comparable to the wavelength."
+      ],
+      "examTipsZh": [
+        "Frequency is fixed by the source during refraction; speed and wavelength change in the new medium.",
+        "Measure angles of incidence and refraction from the normal, not from the surface.",
+        "Diffraction is most noticeable when the gap or obstacle dimension is comparable to the wavelength."
+      ],
+      "questions": [
+        {
+          "qId": "phys-8-q1",
+          "difficulty": "Easy",
+          "questionEn": "A wave has frequency 12 Hz and wavelength 0.50 m. What is its speed?",
+          "questionZh": "A wave has frequency 12 Hz and wavelength 0.50 m. What is its speed?",
+          "options": [
+            "6.0 m s⁻¹",
+            "12.5 m s⁻¹",
+            "24 m s⁻¹",
+            "0.042 m s⁻¹"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "v=fλ=12×0.50=6.0 m s⁻¹. Multiplying frequency by the inverse wavelength or adding the quantities gives incorrect results.",
+          "solutionZh": "v=fλ=12×0.50=6.0 m s⁻¹. Multiplying frequency by the inverse wavelength or adding the quantities gives incorrect results."
+        },
+        {
+          "qId": "phys-8-q2",
+          "difficulty": "Medium",
+          "questionEn": "A sound wave travels from air into water. Which quantity remains unchanged at the boundary?",
+          "questionZh": "A sound wave travels from air into water. Which quantity remains unchanged at the boundary?",
+          "options": [
+            "Wave speed",
+            "Wavelength",
+            "Frequency",
+            "Amplitude in all cases"
+          ],
+          "correctIndex": 2,
+          "solutionEn": "The frequency is set by the source and remains constant across the boundary. Since sound speed changes between media, its wavelength changes according to v=fλ.",
+          "solutionZh": "The frequency is set by the source and remains constant across the boundary. Since sound speed changes between media, its wavelength changes according to v=fλ."
+        },
+        {
+          "qId": "phys-8-q3",
+          "difficulty": "Medium",
+          "questionEn": "A ray of light enters a medium in which its speed decreases. How does it refract if it enters obliquely?",
+          "questionZh": "A ray of light enters a medium in which its speed decreases. How does it refract if it enters obliquely?",
+          "options": [
+            "It bends towards the normal.",
+            "It bends away from the normal.",
+            "It continues undeviated because frequency is constant.",
+            "It reflects completely in every case."
+          ],
+          "correctIndex": 0,
+          "solutionEn": "When light slows on entering the second medium, it bends towards the normal (for an oblique incident ray). Frequency remains constant but does not imply unchanged direction or wavelength.",
+          "solutionZh": "When light slows on entering the second medium, it bends towards the normal (for an oblique incident ray). Frequency remains constant but does not imply unchanged direction or wavelength."
+        },
+        {
+          "qId": "phys-8-q4",
+          "difficulty": "Easy",
+          "questionEn": "Through which opening will diffraction of a given wave be most pronounced?",
+          "questionZh": "Through which opening will diffraction of a given wave be most pronounced?",
+          "options": [
+            "An opening much wider than its wavelength",
+            "An opening with width comparable to its wavelength",
+            "An opening infinitely wide",
+            "An opening with zero wavelength"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Diffraction spreading is strongest when the aperture width is comparable to the wavelength. A very wide opening produces relatively little spreading.",
+          "solutionZh": "Diffraction spreading is strongest when the aperture width is comparable to the wavelength. A very wide opening produces relatively little spreading."
+        },
+        {
+          "qId": "phys-8-q5",
+          "difficulty": "Medium",
+          "questionEn": "Two coherent waves of wavelength 0.40 m arrive with a path difference of 0.60 m. What interference occurs?",
+          "questionZh": "Two coherent waves of wavelength 0.40 m arrive with a path difference of 0.60 m. What interference occurs?",
+          "options": [
+            "Constructive, because the path difference is 1.5λ",
+            "Destructive, because the path difference is 1.5λ",
+            "Constructive, because the path difference is 2λ",
+            "No interference because their frequencies match"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "The path difference is 0.60/0.40=1.5λ=(1+½)λ, satisfying the destructive-interference condition. An integer multiple of λ would give constructive interference.",
+          "solutionZh": "The path difference is 0.60/0.40=1.5λ=(1+½)λ, satisfying the destructive-interference condition. An integer multiple of λ would give constructive interference."
+        }
+      ]
+    }
+  ]
+}

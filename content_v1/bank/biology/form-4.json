@@ -1,0 +1,855 @@
+{
+  "subjectId": "bio",
+  "subjectNameEn": "Biology (Form 4)",
+  "subjectNameZh": "Biology (Form 4)",
+  "topics": [
+    {
+      "topicId": "bio-1",
+      "titleEn": "Cells and Molecules of Life: Molecules and Cellular Organisation",
+      "titleZh": "Cells and Molecules of Life: Molecules and Cellular Organisation",
+      "notesEn": "Living things contain organic molecules, including carbohydrates, lipids, proteins and nucleic acids, as well as water and inorganic ions. Water is a good solvent, participates in reactions, transports substances and has a high specific heat capacity that buffers temperature change. Carbohydrates provide energy and include sugars and starch; lipids store energy and form cell membranes; proteins function as enzymes, structural materials and transport molecules; DNA stores hereditary information. Food tests include iodine solution (blue-black for starch), Benedict’s solution with heating (green to brick-red precipitate for reducing sugar), biuret reagent (violet for protein) and ethanol emulsion (milky white for lipid). A light microscope resolves cells and can show nuclei, chloroplasts and cell walls; an electron microscope has greater resolving power and reveals ultrastructure. Magnification = image size / actual size; use the same units before dividing. Prokaryotic cells lack a membrane-bound nucleus and membrane-bound organelles; their DNA lies in a nucleoid and they may contain plasmids. Eukaryotic cells have a nucleus and organelles. Plant cells typically have a cellulose cell wall, chloroplasts and a large central vacuole; animal cells lack these structures. Both have a cell-surface membrane, cytoplasm, mitochondria and ribosomes. The nucleus contains chromosomes; mitochondria are sites of aerobic respiration, and ribosomes synthesise proteins. Do not claim that all plant cells contain chloroplasts: root cells usually do not.",
+      "notesZh": "Living things contain organic molecules, including carbohydrates, lipids, proteins and nucleic acids, as well as water and inorganic ions. Water is a good solvent, participates in reactions, transports substances and has a high specific heat capacity that buffers temperature change. Carbohydrates provide energy and include sugars and starch; lipids store energy and form cell membranes; proteins function as enzymes, structural materials and transport molecules; DNA stores hereditary information. Food tests include iodine solution (blue-black for starch), Benedict’s solution with heating (green to brick-red precipitate for reducing sugar), biuret reagent (violet for protein) and ethanol emulsion (milky white for lipid). A light microscope resolves cells and can show nuclei, chloroplasts and cell walls; an electron microscope has greater resolving power and reveals ultrastructure. Magnification = image size / actual size; use the same units before dividing. Prokaryotic cells lack a membrane-bound nucleus and membrane-bound organelles; their DNA lies in a nucleoid and they may contain plasmids. Eukaryotic cells have a nucleus and organelles. Plant cells typically have a cellulose cell wall, chloroplasts and a large central vacuole; animal cells lack these structures. Both have a cell-surface membrane, cytoplasm, mitochondria and ribosomes. The nucleus contains chromosomes; mitochondria are sites of aerobic respiration, and ribosomes synthesise proteins. Do not claim that all plant cells contain chloroplasts: root cells usually do not.",
+      "formulas": [
+        {
+          "labelEn": "Magnification",
+          "labelZh": "Magnification",
+          "latex": "\\(\\text{Magnification}=\\frac{\\text{image size}}{\\text{actual size}}\\)"
+        },
+        {
+          "labelEn": "Unit conversion",
+          "labelZh": "Unit conversion",
+          "latex": "\\(1\\text{ mm}=1000\\,\\mu\\text{m}\\)"
+        }
+      ],
+      "examTipsEn": [
+        "State the positive colour/precipitate and reagent conditions for each food test.",
+        "Convert image and actual sizes to the same unit before calculating magnification.",
+        "Cell walls are not selectively permeable membranes; distinguish plant cell wall from cell-surface membrane."
+      ],
+      "examTipsZh": [
+        "State the positive colour/precipitate and reagent conditions for each food test.",
+        "Convert image and actual sizes to the same unit before calculating magnification.",
+        "Cell walls are not selectively permeable membranes; distinguish plant cell wall from cell-surface membrane."
+      ],
+      "questions": [
+        {
+          "qId": "bio-1-q1",
+          "difficulty": "Easy",
+          "questionEn": "Which reagent and result identify starch in a food sample?",
+          "questionZh": "Which reagent and result identify starch in a food sample?",
+          "options": [
+            "Benedict’s solution; brick-red precipitate",
+            "Iodine solution; blue-black colour",
+            "Biuret reagent; violet colour",
+            "Ethanol; clear solution"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Iodine solution changes from yellow-brown to blue-black when starch is present. Benedict’s tests reducing sugar after heating; biuret tests protein; the lipid emulsion test gives milky white cloudiness.",
+          "solutionZh": "Iodine solution changes from yellow-brown to blue-black when starch is present. Benedict’s tests reducing sugar after heating; biuret tests protein; the lipid emulsion test gives milky white cloudiness."
+        },
+        {
+          "qId": "bio-1-q2",
+          "difficulty": "Medium",
+          "questionEn": "An image of a cell is 36 mm long and the actual cell is 12 μm long. What is the magnification?",
+          "questionZh": "An image of a cell is 36 mm long and the actual cell is 12 μm long. What is the magnification?",
+          "options": [
+            "3×",
+            "300×",
+            "3 000×",
+            "30 000×"
+          ],
+          "correctIndex": 2,
+          "solutionEn": "Convert 36 mm to 36 000 μm, then magnification=36 000/12=3 000. Magnification has no units; failing to convert mm to μm produces a wrong ratio.",
+          "solutionZh": "Convert 36 mm to 36 000 μm, then magnification=36 000/12=3 000. Magnification has no units; failing to convert mm to μm produces a wrong ratio."
+        },
+        {
+          "qId": "bio-1-q3",
+          "difficulty": "Easy",
+          "questionEn": "Which feature is found in a typical prokaryotic cell but not in a typical eukaryotic cell?",
+          "questionZh": "Which feature is found in a typical prokaryotic cell but not in a typical eukaryotic cell?",
+          "options": [
+            "A membrane-bound nucleus",
+            "A nucleoid region containing DNA",
+            "Mitochondria",
+            "A Golgi apparatus"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Prokaryotes have DNA in a nucleoid and no membrane-bound nucleus or organelles such as mitochondria and Golgi apparatus.",
+          "solutionZh": "Prokaryotes have DNA in a nucleoid and no membrane-bound nucleus or organelles such as mitochondria and Golgi apparatus."
+        },
+        {
+          "qId": "bio-1-q4",
+          "difficulty": "Medium",
+          "questionEn": "Which cell structure is the main site of aerobic respiration?",
+          "questionZh": "Which cell structure is the main site of aerobic respiration?",
+          "options": [
+            "Ribosome",
+            "Mitochondrion",
+            "Cell wall",
+            "Vacuole"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Mitochondria are the main sites of aerobic respiration and ATP production. Ribosomes synthesise proteins; cell walls provide support; vacuoles store cell sap.",
+          "solutionZh": "Mitochondria are the main sites of aerobic respiration and ATP production. Ribosomes synthesise proteins; cell walls provide support; vacuoles store cell sap."
+        },
+        {
+          "qId": "bio-1-q5",
+          "difficulty": "Medium",
+          "questionEn": "A student adds biuret reagent to a food extract and observes a violet colour. What does this indicate?",
+          "questionZh": "A student adds biuret reagent to a food extract and observes a violet colour. What does this indicate?",
+          "options": [
+            "Reducing sugar is present.",
+            "Starch is present.",
+            "Protein is present.",
+            "Lipid is present."
+          ],
+          "correctIndex": 2,
+          "solutionEn": "A violet or lilac result with biuret reagent indicates protein. Reducing sugar needs Benedict’s solution and heating; iodine tests starch; ethanol emulsion tests lipid.",
+          "solutionZh": "A violet or lilac result with biuret reagent indicates protein. Reducing sugar needs Benedict’s solution and heating; iodine tests starch; ethanol emulsion tests lipid."
+        }
+      ]
+    },
+    {
+      "topicId": "bio-2",
+      "titleEn": "Cells and Molecules of Life: Movement Across Membranes",
+      "titleZh": "Cells and Molecules of Life: Movement Across Membranes",
+      "notesEn": "The fluid mosaic model describes a cell-surface membrane as a phospholipid bilayer with embedded proteins and other molecules. Hydrophilic phosphate heads face aqueous environments; hydrophobic fatty-acid tails face inwards. The selectively permeable membrane allows some substances to cross more readily than others. Diffusion is the net movement of particles from higher to lower concentration down a concentration gradient due to random motion. Osmosis is the net movement of water molecules through a selectively permeable membrane from higher water potential (more dilute solution) to lower water potential (more concentrated solution). Water potential is reduced by dissolved solutes. Plant cells in a dilute solution gain water, become turgid, and the cell wall prevents bursting; in a concentrated solution, water leaves and the protoplast pulls away from the wall (plasmolysis). Animal cells may swell and haemolyse in a dilute solution, or shrink (crenate) in a concentrated solution because they lack a cell wall. Active transport moves substances against a concentration gradient using energy from respiration and carrier proteins. Phagocytosis is engulfment of large particles by the cell membrane, forming a vesicle. Do not confuse active transport with facilitated diffusion: facilitated diffusion uses membrane proteins but moves down a gradient without energy. In osmosis questions, specify direction of net water movement and compare water potentials, rather than saying water moves towards higher solute concentration without explaining the membrane.",
+      "notesZh": "The fluid mosaic model describes a cell-surface membrane as a phospholipid bilayer with embedded proteins and other molecules. Hydrophilic phosphate heads face aqueous environments; hydrophobic fatty-acid tails face inwards. The selectively permeable membrane allows some substances to cross more readily than others. Diffusion is the net movement of particles from higher to lower concentration down a concentration gradient due to random motion. Osmosis is the net movement of water molecules through a selectively permeable membrane from higher water potential (more dilute solution) to lower water potential (more concentrated solution). Water potential is reduced by dissolved solutes. Plant cells in a dilute solution gain water, become turgid, and the cell wall prevents bursting; in a concentrated solution, water leaves and the protoplast pulls away from the wall (plasmolysis). Animal cells may swell and haemolyse in a dilute solution, or shrink (crenate) in a concentrated solution because they lack a cell wall. Active transport moves substances against a concentration gradient using energy from respiration and carrier proteins. Phagocytosis is engulfment of large particles by the cell membrane, forming a vesicle. Do not confuse active transport with facilitated diffusion: facilitated diffusion uses membrane proteins but moves down a gradient without energy. In osmosis questions, specify direction of net water movement and compare water potentials, rather than saying water moves towards higher solute concentration without explaining the membrane.",
+      "formulas": [
+        {
+          "labelEn": "Water potential direction",
+          "labelZh": "Water potential direction",
+          "latex": "\\(\\text{net water movement: higher }\\Psi\\rightarrow\\text{lower }\\Psi\\)"
+        },
+        {
+          "labelEn": "Diffusion gradient",
+          "labelZh": "Diffusion gradient",
+          "latex": "\\(\\text{net diffusion: high concentration}\\rightarrow\\text{low concentration}\\)"
+        }
+      ],
+      "examTipsEn": [
+        "Osmosis concerns water molecules and requires a selectively permeable membrane.",
+        "Active transport is against the concentration gradient and requires energy and carrier proteins.",
+        "Plant turgor and plasmolysis refer to the protoplast relative to the cell wall."
+      ],
+      "examTipsZh": [
+        "Osmosis concerns water molecules and requires a selectively permeable membrane.",
+        "Active transport is against the concentration gradient and requires energy and carrier proteins.",
+        "Plant turgor and plasmolysis refer to the protoplast relative to the cell wall."
+      ],
+      "questions": [
+        {
+          "qId": "bio-2-q1",
+          "difficulty": "Easy",
+          "questionEn": "Which description defines osmosis?",
+          "questionZh": "Which description defines osmosis?",
+          "options": [
+            "Movement of solute from low to high concentration using ATP",
+            "Net movement of water through a selectively permeable membrane from higher to lower water potential",
+            "Random movement of particles with no net direction",
+            "Engulfment of a large particle by a cell"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Osmosis is the net movement of water molecules through a selectively permeable membrane down a water-potential gradient. Active transport moves solutes against a gradient; phagocytosis engulfs particles.",
+          "solutionZh": "Osmosis is the net movement of water molecules through a selectively permeable membrane down a water-potential gradient. Active transport moves solutes against a gradient; phagocytosis engulfs particles."
+        },
+        {
+          "qId": "bio-2-q2",
+          "difficulty": "Medium",
+          "questionEn": "A plant cell is placed in a concentrated salt solution. What is likely to happen?",
+          "questionZh": "A plant cell is placed in a concentrated salt solution. What is likely to happen?",
+          "options": [
+            "Water enters and the cell becomes turgid.",
+            "Water leaves and the protoplast pulls away from the cell wall.",
+            "The cell bursts because it has no wall.",
+            "Salt is actively converted into water."
+          ],
+          "correctIndex": 1,
+          "solutionEn": "The concentrated solution has lower water potential, so water leaves by osmosis. The protoplast shrinks away from the cell wall, a process called plasmolysis.",
+          "solutionZh": "The concentrated solution has lower water potential, so water leaves by osmosis. The protoplast shrinks away from the cell wall, a process called plasmolysis."
+        },
+        {
+          "qId": "bio-2-q3",
+          "difficulty": "Easy",
+          "questionEn": "A red blood cell is placed in distilled water. Which outcome is most likely?",
+          "questionZh": "A red blood cell is placed in distilled water. Which outcome is most likely?",
+          "options": [
+            "It becomes plasmolysed.",
+            "It becomes crenated.",
+            "It gains water and may haemolyse.",
+            "It remains unchanged because water cannot cross its membrane."
+          ],
+          "correctIndex": 2,
+          "solutionEn": "Distilled water has higher water potential than the cell cytoplasm, so water enters by osmosis. Lacking a cell wall, the red blood cell may swell and haemolyse.",
+          "solutionZh": "Distilled water has higher water potential than the cell cytoplasm, so water enters by osmosis. Lacking a cell wall, the red blood cell may swell and haemolyse."
+        },
+        {
+          "qId": "bio-2-q4",
+          "difficulty": "Medium",
+          "questionEn": "Which process uses energy to move mineral ions into a root hair cell when their concentration is already higher inside the cell?",
+          "questionZh": "Which process uses energy to move mineral ions into a root hair cell when their concentration is already higher inside the cell?",
+          "options": [
+            "Diffusion",
+            "Osmosis",
+            "Active transport",
+            "Simple filtration"
+          ],
+          "correctIndex": 2,
+          "solutionEn": "Movement from lower concentration outside to higher concentration inside is against the concentration gradient and requires active transport, ATP and carrier proteins.",
+          "solutionZh": "Movement from lower concentration outside to higher concentration inside is against the concentration gradient and requires active transport, ATP and carrier proteins."
+        },
+        {
+          "qId": "bio-2-q5",
+          "difficulty": "Medium",
+          "questionEn": "A white blood cell surrounds and takes in a bacterium. What is this process called?",
+          "questionZh": "A white blood cell surrounds and takes in a bacterium. What is this process called?",
+          "options": [
+            "Plasmolysis",
+            "Phagocytosis",
+            "Crenation",
+            "Facilitated diffusion"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Phagocytosis is engulfment of a large particle by the cell-surface membrane, enclosing it in a vesicle. Other terms describe water loss from cells or passive membrane transport.",
+          "solutionZh": "Phagocytosis is engulfment of a large particle by the cell-surface membrane, enclosing it in a vesicle. Other terms describe water loss from cells or passive membrane transport."
+        }
+      ]
+    },
+    {
+      "topicId": "bio-3",
+      "titleEn": "Cells and Molecules of Life: Cell Cycle, Division and Enzymes",
+      "titleZh": "Cells and Molecules of Life: Cell Cycle, Division and Enzymes",
+      "notesEn": "The cell cycle includes interphase, when the cell grows, synthesises materials and replicates DNA, followed by nuclear division and cytokinesis. Mitosis produces two genetically identical daughter cells with the same chromosome number as the parent; it supports growth, repair and asexual reproduction. Meiosis involves two divisions and produces four genetically different haploid cells, reducing chromosome number by half for sexual reproduction. Enzymes are biological catalysts, usually proteins, that lower activation energy and are not used up. A substrate binds at an enzyme’s active site to form an enzyme-substrate complex; the active site is complementary to the substrate, with induced fit allowing slight shape adjustment. Temperature increases collision frequency up to an optimum; above the optimum, bonds maintaining enzyme structure break and the active site changes shape (denaturation). Each enzyme has an optimum pH; extreme pH changes ionic interactions and can denature it. Increasing substrate concentration raises rate until active sites are saturated; increasing enzyme concentration raises rate when substrate is in excess. Competitive inhibitors occupy the active site and compete with substrate; non-competitive inhibitors bind elsewhere and alter the active site. Enzymes have commercial uses in biological detergents, food processing and production of lactose-free milk. In graphs, distinguish rate from total product: a plateau may indicate substrate depletion or enzyme denaturation. Mitosis does not halve chromosome number, whereas meiosis does; do not confuse cell division stages with DNA replication in interphase.",
+      "notesZh": "The cell cycle includes interphase, when the cell grows, synthesises materials and replicates DNA, followed by nuclear division and cytokinesis. Mitosis produces two genetically identical daughter cells with the same chromosome number as the parent; it supports growth, repair and asexual reproduction. Meiosis involves two divisions and produces four genetically different haploid cells, reducing chromosome number by half for sexual reproduction. Enzymes are biological catalysts, usually proteins, that lower activation energy and are not used up. A substrate binds at an enzyme’s active site to form an enzyme-substrate complex; the active site is complementary to the substrate, with induced fit allowing slight shape adjustment. Temperature increases collision frequency up to an optimum; above the optimum, bonds maintaining enzyme structure break and the active site changes shape (denaturation). Each enzyme has an optimum pH; extreme pH changes ionic interactions and can denature it. Increasing substrate concentration raises rate until active sites are saturated; increasing enzyme concentration raises rate when substrate is in excess. Competitive inhibitors occupy the active site and compete with substrate; non-competitive inhibitors bind elsewhere and alter the active site. Enzymes have commercial uses in biological detergents, food processing and production of lactose-free milk. In graphs, distinguish rate from total product: a plateau may indicate substrate depletion or enzyme denaturation. Mitosis does not halve chromosome number, whereas meiosis does; do not confuse cell division stages with DNA replication in interphase.",
+      "formulas": [
+        {
+          "labelEn": "Enzyme reaction",
+          "labelZh": "Enzyme reaction",
+          "latex": "\\(E+S\\rightleftharpoons ES\\rightarrow E+P\\)"
+        },
+        {
+          "labelEn": "Magnification-independent mitotic outcome",
+          "labelZh": "Magnification-independent mitotic outcome",
+          "latex": "\\(1\\text{ parent cell}\\xrightarrow{\\text{mitosis}}2\\text{ genetically identical daughter cells}\\)"
+        }
+      ],
+      "examTipsEn": [
+        "DNA replication occurs before mitosis during interphase, not during cytokinesis.",
+        "Denaturation changes the active-site shape; enzymes are not killed or used up.",
+        "In meiosis, chromosome number is halved and daughter cells are genetically different."
+      ],
+      "examTipsZh": [
+        "DNA replication occurs before mitosis during interphase, not during cytokinesis.",
+        "Denaturation changes the active-site shape; enzymes are not killed or used up.",
+        "In meiosis, chromosome number is halved and daughter cells are genetically different."
+      ],
+      "questions": [
+        {
+          "qId": "bio-3-q1",
+          "difficulty": "Easy",
+          "questionEn": "Which outcome is characteristic of mitosis in a diploid organism?",
+          "questionZh": "Which outcome is characteristic of mitosis in a diploid organism?",
+          "options": [
+            "Four haploid daughter cells",
+            "Two genetically identical daughter cells with the same chromosome number",
+            "Two genetically different cells with half the chromosome number",
+            "One cell with twice the chromosome number"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Mitosis produces two genetically identical daughter cells and maintains chromosome number. Four haploid cells result from meiosis; the other choices do not describe mitosis.",
+          "solutionZh": "Mitosis produces two genetically identical daughter cells and maintains chromosome number. Four haploid cells result from meiosis; the other choices do not describe mitosis."
+        },
+        {
+          "qId": "bio-3-q2",
+          "difficulty": "Medium",
+          "questionEn": "An enzyme is heated well above its optimum temperature. Why does its activity fall?",
+          "questionZh": "An enzyme is heated well above its optimum temperature. Why does its activity fall?",
+          "options": [
+            "The substrate is permanently converted into enzyme.",
+            "The active site changes shape as the enzyme is denatured.",
+            "The enzyme gains additional active sites.",
+            "The enzyme is consumed in the reaction."
+          ],
+          "correctIndex": 1,
+          "solutionEn": "High temperature disrupts bonds maintaining the enzyme’s structure, denaturing it and changing the active site so substrate binding is reduced. Enzymes are catalysts and are not consumed.",
+          "solutionZh": "High temperature disrupts bonds maintaining the enzyme’s structure, denaturing it and changing the active site so substrate binding is reduced. Enzymes are catalysts and are not consumed."
+        },
+        {
+          "qId": "bio-3-q3",
+          "difficulty": "Medium",
+          "questionEn": "A competitive inhibitor is added to an enzyme reaction. How does it reduce the reaction rate?",
+          "questionZh": "A competitive inhibitor is added to an enzyme reaction. How does it reduce the reaction rate?",
+          "options": [
+            "It competes with substrate for the active site.",
+            "It destroys all substrate molecules.",
+            "It supplies energy to the enzyme.",
+            "It binds to the product and changes temperature."
+          ],
+          "correctIndex": 0,
+          "solutionEn": "A competitive inhibitor has a shape that allows it to occupy the active site, reducing substrate binding. It does not destroy substrate or provide energy.",
+          "solutionZh": "A competitive inhibitor has a shape that allows it to occupy the active site, reducing substrate binding. It does not destroy substrate or provide energy."
+        },
+        {
+          "qId": "bio-3-q4",
+          "difficulty": "Easy",
+          "questionEn": "What is the usual product of meiosis in humans?",
+          "questionZh": "What is the usual product of meiosis in humans?",
+          "options": [
+            "Two diploid cells",
+            "Four haploid cells",
+            "Four diploid identical cells",
+            "One haploid cell"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Meiosis consists of two divisions and produces four haploid cells, each with half the chromosome number of the original diploid cell.",
+          "solutionZh": "Meiosis consists of two divisions and produces four haploid cells, each with half the chromosome number of the original diploid cell."
+        },
+        {
+          "qId": "bio-3-q5",
+          "difficulty": "Medium",
+          "questionEn": "An enzyme reaction rate stops increasing when more substrate is added, while enzyme concentration remains fixed. What best explains this?",
+          "questionZh": "An enzyme reaction rate stops increasing when more substrate is added, while enzyme concentration remains fixed. What best explains this?",
+          "options": [
+            "All enzyme active sites are occupied at a given time.",
+            "The enzyme has become a substrate.",
+            "The substrate has become an inhibitor at every concentration.",
+            "The reaction has stopped because enzymes are used up."
+          ],
+          "correctIndex": 0,
+          "solutionEn": "At substrate saturation, active sites are occupied and enzyme concentration limits the rate. Enzymes are not used up; additional substrate cannot raise the maximum rate without more enzyme.",
+          "solutionZh": "At substrate saturation, active sites are occupied and enzyme concentration limits the rate. Enzymes are not used up; additional substrate cannot raise the maximum rate without more enzyme."
+        }
+      ]
+    },
+    {
+      "topicId": "bio-4",
+      "titleEn": "Organisms and Environment: Essential Life Processes in Plants",
+      "titleZh": "Organisms and Environment: Essential Life Processes in Plants",
+      "notesEn": "Photosynthesis converts light energy into chemical energy stored in carbohydrate: carbon dioxide and water form glucose and oxygen in chloroplasts containing chlorophyll. Plants also require mineral ions: nitrate for amino acids and proteins, phosphate for ATP and nucleic acids, potassium for enzyme activity and healthy growth, and magnesium to make chlorophyll. A leaf is adapted for photosynthesis by a broad, thin lamina, transparent epidermis, palisade cells rich in chloroplasts, air spaces for gas diffusion, and stomata controlled by guard cells. At the compensation point, the rate of photosynthesis equals the rate of respiration, so there is no net gas exchange or net carbohydrate gain. Transpiration is water loss as vapour, mainly through stomata. Evaporation from mesophyll cell walls lowers water potential and draws water from xylem; cohesion between water molecules and adhesion to xylem walls maintain a continuous transpiration stream (transpiration pull). Light intensity, temperature, humidity and wind affect transpiration rate. A potometer estimates water uptake, not transpiration directly, because some absorbed water is used or retained. In a potometer, a bubble’s movement along a capillary tube estimates uptake rate; cut the shoot under water and seal joints to reduce errors. Xylem transports water and mineral ions mainly upwards and is made of dead, lignified vessels; phloem translocates sucrose and amino acids between sources and sinks and consists of living sieve tubes with companion cells. Do not state that phloem only transports downwards.",
+      "notesZh": "Photosynthesis converts light energy into chemical energy stored in carbohydrate: carbon dioxide and water form glucose and oxygen in chloroplasts containing chlorophyll. Plants also require mineral ions: nitrate for amino acids and proteins, phosphate for ATP and nucleic acids, potassium for enzyme activity and healthy growth, and magnesium to make chlorophyll. A leaf is adapted for photosynthesis by a broad, thin lamina, transparent epidermis, palisade cells rich in chloroplasts, air spaces for gas diffusion, and stomata controlled by guard cells. At the compensation point, the rate of photosynthesis equals the rate of respiration, so there is no net gas exchange or net carbohydrate gain. Transpiration is water loss as vapour, mainly through stomata. Evaporation from mesophyll cell walls lowers water potential and draws water from xylem; cohesion between water molecules and adhesion to xylem walls maintain a continuous transpiration stream (transpiration pull). Light intensity, temperature, humidity and wind affect transpiration rate. A potometer estimates water uptake, not transpiration directly, because some absorbed water is used or retained. In a potometer, a bubble’s movement along a capillary tube estimates uptake rate; cut the shoot under water and seal joints to reduce errors. Xylem transports water and mineral ions mainly upwards and is made of dead, lignified vessels; phloem translocates sucrose and amino acids between sources and sinks and consists of living sieve tubes with companion cells. Do not state that phloem only transports downwards.",
+      "formulas": [
+        {
+          "labelEn": "Photosynthesis equation",
+          "labelZh": "Photosynthesis equation",
+          "latex": "\\(6\\text{CO}_2+6\\text{H}_2\\text{O}\\xrightarrow{\\text{light, chlorophyll}}\\text{C}_6\\text{H}_{12}\\text{O}_6+6\\text{O}_2\\)"
+        },
+        {
+          "labelEn": "Potometer uptake rate",
+          "labelZh": "Potometer uptake rate",
+          "latex": "\\(\\text{rate of water uptake}=\\frac{\\text{distance moved by bubble}}{\\text{time}}\\)"
+        }
+      ],
+      "examTipsEn": [
+        "A potometer measures water uptake as an estimate of transpiration, not water vapour loss directly.",
+        "Distinguish xylem water/mineral transport from phloem translocation of organic solutes.",
+        "At compensation point, photosynthesis and respiration rates are equal; net gas exchange is zero."
+      ],
+      "examTipsZh": [
+        "A potometer measures water uptake as an estimate of transpiration, not water vapour loss directly.",
+        "Distinguish xylem water/mineral transport from phloem translocation of organic solutes.",
+        "At compensation point, photosynthesis and respiration rates are equal; net gas exchange is zero."
+      ],
+      "questions": [
+        {
+          "qId": "bio-4-q1",
+          "difficulty": "Easy",
+          "questionEn": "A plant shows yellowing of older leaves because it cannot make enough chlorophyll. Which mineral deficiency is most likely?",
+          "questionZh": "A plant shows yellowing of older leaves because it cannot make enough chlorophyll. Which mineral deficiency is most likely?",
+          "options": [
+            "Magnesium",
+            "Phosphate",
+            "Potassium",
+            "Calcium"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "Magnesium is required to make chlorophyll, so deficiency causes chlorosis or yellowing. Phosphate, potassium and calcium have other key roles and are not the central chlorophyll component.",
+          "solutionZh": "Magnesium is required to make chlorophyll, so deficiency causes chlorosis or yellowing. Phosphate, potassium and calcium have other key roles and are not the central chlorophyll component."
+        },
+        {
+          "qId": "bio-4-q2",
+          "difficulty": "Medium",
+          "questionEn": "What does a potometer directly measure in a typical setup?",
+          "questionZh": "What does a potometer directly measure in a typical setup?",
+          "options": [
+            "Carbon dioxide uptake by leaves",
+            "Water uptake by a cut shoot",
+            "Oxygen release from chloroplasts",
+            "Water vapour lost from each stoma"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Movement of the air bubble indicates water uptake by the shoot. Not all water taken up is transpired, so the apparatus only estimates transpiration rate.",
+          "solutionZh": "Movement of the air bubble indicates water uptake by the shoot. Not all water taken up is transpired, so the apparatus only estimates transpiration rate."
+        },
+        {
+          "qId": "bio-4-q3",
+          "difficulty": "Easy",
+          "questionEn": "Which plant tissue transports sucrose from a source leaf to a sink such as a growing root?",
+          "questionZh": "Which plant tissue transports sucrose from a source leaf to a sink such as a growing root?",
+          "options": [
+            "Xylem",
+            "Phloem",
+            "Epidermis",
+            "Palisade mesophyll"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Phloem translocates organic solutes such as sucrose between sources and sinks. Xylem chiefly carries water and mineral ions; mesophyll and epidermis are not long-distance translocation tissues.",
+          "solutionZh": "Phloem translocates organic solutes such as sucrose between sources and sinks. Xylem chiefly carries water and mineral ions; mesophyll and epidermis are not long-distance translocation tissues."
+        },
+        {
+          "qId": "bio-4-q4",
+          "difficulty": "Medium",
+          "questionEn": "At the compensation point, which statement is correct?",
+          "questionZh": "At the compensation point, which statement is correct?",
+          "options": [
+            "Photosynthesis stops completely.",
+            "Respiration stops completely.",
+            "Photosynthesis and respiration occur at equal rates.",
+            "The plant has no gas exchange at the cellular level."
+          ],
+          "correctIndex": 2,
+          "solutionEn": "At compensation point, photosynthesis and respiration occur at equal rates, so there is no net exchange of CO₂ or O₂ overall. Both processes continue.",
+          "solutionZh": "At compensation point, photosynthesis and respiration occur at equal rates, so there is no net exchange of CO₂ or O₂ overall. Both processes continue."
+        },
+        {
+          "qId": "bio-4-q5",
+          "difficulty": "Medium",
+          "questionEn": "Which sequence best explains transpiration pull in a leaf?",
+          "questionZh": "Which sequence best explains transpiration pull in a leaf?",
+          "options": [
+            "Water evaporates from mesophyll walls, lowering their water potential and drawing water up the xylem.",
+            "Stomata pump water vapour down the phloem.",
+            "Photosynthesis pushes liquid water from roots into the atmosphere.",
+            "Mineral ions evaporate and pull xylem walls apart."
+          ],
+          "correctIndex": 0,
+          "solutionEn": "Evaporation from mesophyll cell walls lowers water potential. Water moves from xylem into mesophyll, and cohesion in the continuous water column transmits tension up the xylem.",
+          "solutionZh": "Evaporation from mesophyll cell walls lowers water potential. Water moves from xylem into mesophyll, and cohesion in the continuous water column transmits tension up the xylem."
+        }
+      ]
+    },
+    {
+      "topicId": "bio-5",
+      "titleEn": "Organisms and Environment: Nutrition in Humans",
+      "titleZh": "Organisms and Environment: Nutrition in Humans",
+      "notesEn": "A balanced diet provides appropriate amounts of carbohydrate, protein, lipid, vitamins, minerals, water and fibre. Vitamin A deficiency can cause night blindness; vitamin C deficiency causes scurvy and poor collagen formation; vitamin D deficiency causes rickets in children by impairing calcium absorption and bone mineralisation. Digestion is mechanical breakdown and chemical hydrolysis of large insoluble molecules into small soluble molecules. In the mouth, teeth mechanically break food and salivary amylase digests starch to maltose. Peristalsis moves food along the alimentary canal. In the stomach, hydrochloric acid provides an acidic pH for pepsin, which digests proteins into peptides. In the small intestine, bile from the liver is alkaline and emulsifies fats, increasing surface area; it is not an enzyme. Pancreatic and intestinal enzymes complete digestion: amylases act on starch, proteases on proteins/peptides, and lipases on lipids to fatty acids and glycerol. Villi and microvilli provide a large surface area; thin epithelium and rich blood supply enable rapid absorption. Glucose and amino acids enter blood capillaries; fatty acids and glycerol enter lacteals. Assimilation is incorporation and use of absorbed nutrients by cells, while egestion is removal of undigested material as faeces. It is not excretion, which removes metabolic waste. Include the substrate and products when describing enzyme action, and distinguish bile’s physical emulsification and neutralisation from enzymatic hydrolysis.",
+      "notesZh": "A balanced diet provides appropriate amounts of carbohydrate, protein, lipid, vitamins, minerals, water and fibre. Vitamin A deficiency can cause night blindness; vitamin C deficiency causes scurvy and poor collagen formation; vitamin D deficiency causes rickets in children by impairing calcium absorption and bone mineralisation. Digestion is mechanical breakdown and chemical hydrolysis of large insoluble molecules into small soluble molecules. In the mouth, teeth mechanically break food and salivary amylase digests starch to maltose. Peristalsis moves food along the alimentary canal. In the stomach, hydrochloric acid provides an acidic pH for pepsin, which digests proteins into peptides. In the small intestine, bile from the liver is alkaline and emulsifies fats, increasing surface area; it is not an enzyme. Pancreatic and intestinal enzymes complete digestion: amylases act on starch, proteases on proteins/peptides, and lipases on lipids to fatty acids and glycerol. Villi and microvilli provide a large surface area; thin epithelium and rich blood supply enable rapid absorption. Glucose and amino acids enter blood capillaries; fatty acids and glycerol enter lacteals. Assimilation is incorporation and use of absorbed nutrients by cells, while egestion is removal of undigested material as faeces. It is not excretion, which removes metabolic waste. Include the substrate and products when describing enzyme action, and distinguish bile’s physical emulsification and neutralisation from enzymatic hydrolysis.",
+      "formulas": [
+        {
+          "labelEn": "Starch hydrolysis",
+          "labelZh": "Starch hydrolysis",
+          "latex": "\\(\\text{starch}+\\text{water}\\xrightarrow{\\text{amylase}}\\text{maltose}\\)"
+        },
+        {
+          "labelEn": "Lipid digestion",
+          "labelZh": "Lipid digestion",
+          "latex": "\\(\\text{lipid}+\\text{water}\\xrightarrow{\\text{lipase}}\\text{fatty acids}+\\text{glycerol}\\)"
+        }
+      ],
+      "examTipsEn": [
+        "Bile emulsifies fat and neutralises acidic chyme; it is not a digestive enzyme.",
+        "Absorption moves digested nutrients into blood or lymph; assimilation is their use by body cells.",
+        "Egestion removes undigested food; excretion removes metabolic waste products."
+      ],
+      "examTipsZh": [
+        "Bile emulsifies fat and neutralises acidic chyme; it is not a digestive enzyme.",
+        "Absorption moves digested nutrients into blood or lymph; assimilation is their use by body cells.",
+        "Egestion removes undigested food; excretion removes metabolic waste products."
+      ],
+      "questions": [
+        {
+          "qId": "bio-5-q1",
+          "difficulty": "Easy",
+          "questionEn": "Deficiency of which vitamin is associated with scurvy?",
+          "questionZh": "Deficiency of which vitamin is associated with scurvy?",
+          "options": [
+            "Vitamin A",
+            "Vitamin C",
+            "Vitamin D",
+            "Vitamin K"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Vitamin C is needed for collagen formation; deficiency causes scurvy. Vitamin A deficiency is associated with night blindness and vitamin D deficiency with rickets.",
+          "solutionZh": "Vitamin C is needed for collagen formation; deficiency causes scurvy. Vitamin A deficiency is associated with night blindness and vitamin D deficiency with rickets."
+        },
+        {
+          "qId": "bio-5-q2",
+          "difficulty": "Medium",
+          "questionEn": "What is the main role of bile in fat digestion?",
+          "questionZh": "What is the main role of bile in fat digestion?",
+          "options": [
+            "Hydrolyse fat into fatty acids and glycerol",
+            "Emulsify fat into small droplets and provide alkaline conditions",
+            "Convert amino acids into protein",
+            "Absorb fatty acids directly into the stomach"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Bile physically emulsifies fats, increasing surface area for lipase, and its alkaline nature helps neutralise acidic chyme. It is not an enzyme and does not hydrolyse lipid.",
+          "solutionZh": "Bile physically emulsifies fats, increasing surface area for lipase, and its alkaline nature helps neutralise acidic chyme. It is not an enzyme and does not hydrolyse lipid."
+        },
+        {
+          "qId": "bio-5-q3",
+          "difficulty": "Easy",
+          "questionEn": "Which adaptation of small-intestinal villi increases the rate of absorption?",
+          "questionZh": "Which adaptation of small-intestinal villi increases the rate of absorption?",
+          "options": [
+            "Thick outer wall and no blood vessels",
+            "Large surface area, thin epithelium and rich capillary supply",
+            "Low surface area and slow blood flow",
+            "Lignified cell walls"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Villi and microvilli provide a large surface area, the epithelium is thin, and capillaries maintain concentration gradients for rapid nutrient absorption. Lignified walls are characteristic of xylem.",
+          "solutionZh": "Villi and microvilli provide a large surface area, the epithelium is thin, and capillaries maintain concentration gradients for rapid nutrient absorption. Lignified walls are characteristic of xylem."
+        },
+        {
+          "qId": "bio-5-q4",
+          "difficulty": "Medium",
+          "questionEn": "Where do the products of lipid digestion primarily enter the villus?",
+          "questionZh": "Where do the products of lipid digestion primarily enter the villus?",
+          "options": [
+            "Blood capillaries as intact triglycerides",
+            "Lacteals as fatty acids and glycerol",
+            "The stomach wall as starch",
+            "The large intestine as amino acids"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Fatty acids and glycerol are absorbed into the lacteal, part of the lymphatic system. Glucose and amino acids enter blood capillaries; triglycerides are not absorbed intact as stated.",
+          "solutionZh": "Fatty acids and glycerol are absorbed into the lacteal, part of the lymphatic system. Glucose and amino acids enter blood capillaries; triglycerides are not absorbed intact as stated."
+        },
+        {
+          "qId": "bio-5-q5",
+          "difficulty": "Medium",
+          "questionEn": "Which process is the removal of undigested food from the alimentary canal?",
+          "questionZh": "Which process is the removal of undigested food from the alimentary canal?",
+          "options": [
+            "Assimilation",
+            "Excretion",
+            "Egestion",
+            "Absorption"
+          ],
+          "correctIndex": 2,
+          "solutionEn": "Egestion is elimination of undigested material as faeces. Excretion removes metabolic wastes; absorption transfers digested nutrients, and assimilation is their incorporation into cells.",
+          "solutionZh": "Egestion is elimination of undigested material as faeces. Excretion removes metabolic wastes; absorption transfers digested nutrients, and assimilation is their incorporation into cells."
+        }
+      ]
+    },
+    {
+      "topicId": "bio-6",
+      "titleEn": "Organisms and Environment: Gas Exchange in Humans",
+      "titleZh": "Organisms and Environment: Gas Exchange in Humans",
+      "notesEn": "Air passes through the nasal cavity, trachea, bronchi and bronchioles to alveoli. Cartilage supports the trachea and bronchi, preventing collapse; mucus traps particles and cilia move mucus towards the throat. Alveoli provide a large surface area, thin moist walls, dense capillary networks and continuous ventilation, maintaining steep concentration gradients for diffusion of oxygen into blood and carbon dioxide out. During inhalation, external intercostal muscles contract and ribs move up and out; the diaphragm contracts and flattens. Thoracic volume increases, lung pressure falls below atmospheric pressure, and air enters. During quiet exhalation, these muscles relax, thoracic volume decreases, lung pressure rises, and air leaves. Oxygen diffuses into red blood cells and combines reversibly with haemoglobin to form oxyhaemoglobin; in tissues it dissociates where oxygen concentration is lower. Most carbon dioxide is transported in plasma as hydrogencarbonate ions, with some bound to haemoglobin or dissolved. On a lung-volume trace, inhalation increases volume and exhalation decreases it; identify the axes and distinguish tidal volume from vital capacity. Exercise raises ventilation rate and depth to meet increased oxygen demand and remove carbon dioxide. Smoking damages cilia and alveolar walls, increases mucus and carbon monoxide reduces oxygen transport by binding haemoglobin. Do not say the diaphragm moves upwards during inhalation; it flattens downwards, increasing thoracic volume. Gas exchange is diffusion, whereas ventilation is bulk movement of air.",
+      "notesZh": "Air passes through the nasal cavity, trachea, bronchi and bronchioles to alveoli. Cartilage supports the trachea and bronchi, preventing collapse; mucus traps particles and cilia move mucus towards the throat. Alveoli provide a large surface area, thin moist walls, dense capillary networks and continuous ventilation, maintaining steep concentration gradients for diffusion of oxygen into blood and carbon dioxide out. During inhalation, external intercostal muscles contract and ribs move up and out; the diaphragm contracts and flattens. Thoracic volume increases, lung pressure falls below atmospheric pressure, and air enters. During quiet exhalation, these muscles relax, thoracic volume decreases, lung pressure rises, and air leaves. Oxygen diffuses into red blood cells and combines reversibly with haemoglobin to form oxyhaemoglobin; in tissues it dissociates where oxygen concentration is lower. Most carbon dioxide is transported in plasma as hydrogencarbonate ions, with some bound to haemoglobin or dissolved. On a lung-volume trace, inhalation increases volume and exhalation decreases it; identify the axes and distinguish tidal volume from vital capacity. Exercise raises ventilation rate and depth to meet increased oxygen demand and remove carbon dioxide. Smoking damages cilia and alveolar walls, increases mucus and carbon monoxide reduces oxygen transport by binding haemoglobin. Do not say the diaphragm moves upwards during inhalation; it flattens downwards, increasing thoracic volume. Gas exchange is diffusion, whereas ventilation is bulk movement of air.",
+      "formulas": [
+        {
+          "labelEn": "Oxygen transport",
+          "labelZh": "Oxygen transport",
+          "latex": "\\(\\text{haemoglobin}+\\text{O}_2\\rightleftharpoons\\text{oxyhaemoglobin}\\)"
+        },
+        {
+          "labelEn": "Ventilation pressure relation",
+          "labelZh": "Ventilation pressure relation",
+          "latex": "\\(\\text{thoracic volume}\\uparrow\\Rightarrow\\text{lung pressure}\\downarrow\\Rightarrow\\text{air in}\\)"
+        }
+      ],
+      "examTipsEn": [
+        "Ventilation moves air; gas exchange occurs by diffusion across the alveolar-capillary surface.",
+        "Inhalation: thoracic volume increases and lung pressure falls below atmospheric pressure.",
+        "Most carbon dioxide is transported in blood plasma as hydrogencarbonate ions."
+      ],
+      "examTipsZh": [
+        "Ventilation moves air; gas exchange occurs by diffusion across the alveolar-capillary surface.",
+        "Inhalation: thoracic volume increases and lung pressure falls below atmospheric pressure.",
+        "Most carbon dioxide is transported in blood plasma as hydrogencarbonate ions."
+      ],
+      "questions": [
+        {
+          "qId": "bio-6-q1",
+          "difficulty": "Easy",
+          "questionEn": "Which feature of alveoli most directly provides a large surface area for gas exchange?",
+          "questionZh": "Which feature of alveoli most directly provides a large surface area for gas exchange?",
+          "options": [
+            "Many tiny air sacs",
+            "A thick layer of cartilage",
+            "Ciliated lining throughout the alveoli",
+            "A single central chamber"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "Numerous alveoli create a very large surface area. Thin walls and capillary supply also aid diffusion; cartilage supports larger airways rather than alveolar exchange surfaces.",
+          "solutionZh": "Numerous alveoli create a very large surface area. Thin walls and capillary supply also aid diffusion; cartilage supports larger airways rather than alveolar exchange surfaces."
+        },
+        {
+          "qId": "bio-6-q2",
+          "difficulty": "Medium",
+          "questionEn": "During inhalation, what happens to the diaphragm and thoracic pressure?",
+          "questionZh": "During inhalation, what happens to the diaphragm and thoracic pressure?",
+          "options": [
+            "Diaphragm relaxes and pressure falls.",
+            "Diaphragm contracts and flattens; pressure falls below atmospheric pressure.",
+            "Diaphragm contracts and pressure rises above atmospheric pressure.",
+            "Diaphragm moves upward and lung volume increases."
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Contraction flattens the diaphragm and increases thoracic volume. Lung pressure falls below atmospheric pressure, drawing air into the lungs.",
+          "solutionZh": "Contraction flattens the diaphragm and increases thoracic volume. Lung pressure falls below atmospheric pressure, drawing air into the lungs."
+        },
+        {
+          "qId": "bio-6-q3",
+          "difficulty": "Easy",
+          "questionEn": "In what form is most carbon dioxide transported from body tissues to the lungs?",
+          "questionZh": "In what form is most carbon dioxide transported from body tissues to the lungs?",
+          "options": [
+            "As oxygen bound to haemoglobin",
+            "As hydrogencarbonate ions in plasma",
+            "As solid carbon dioxide in red cells",
+            "As glucose in plasma"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Most carbon dioxide is converted to hydrogencarbonate ions and carried in plasma. Some binds to haemoglobin or is dissolved, but it is not transported as oxygen or solid carbon dioxide.",
+          "solutionZh": "Most carbon dioxide is converted to hydrogencarbonate ions and carried in plasma. Some binds to haemoglobin or is dissolved, but it is not transported as oxygen or solid carbon dioxide."
+        },
+        {
+          "qId": "bio-6-q4",
+          "difficulty": "Medium",
+          "questionEn": "How does carbon monoxide in cigarette smoke reduce oxygen transport?",
+          "questionZh": "How does carbon monoxide in cigarette smoke reduce oxygen transport?",
+          "options": [
+            "It destroys alveoli instantly.",
+            "It binds strongly to haemoglobin, reducing oxygen binding.",
+            "It converts oxygen into nitrogen.",
+            "It increases the oxygen concentration in red blood cells."
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Carbon monoxide binds strongly to haemoglobin, occupying binding sites and reducing the blood’s oxygen-carrying capacity. It does not convert oxygen into another gas.",
+          "solutionZh": "Carbon monoxide binds strongly to haemoglobin, occupying binding sites and reducing the blood’s oxygen-carrying capacity. It does not convert oxygen into another gas."
+        },
+        {
+          "qId": "bio-6-q5",
+          "difficulty": "Medium",
+          "questionEn": "On a lung-volume graph, which quantity is represented by the increase in lung volume during a normal quiet inhalation?",
+          "questionZh": "On a lung-volume graph, which quantity is represented by the increase in lung volume during a normal quiet inhalation?",
+          "options": [
+            "Tidal volume",
+            "Residual volume",
+            "Vital capacity",
+            "Total lung capacity"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "Tidal volume is the volume of air inhaled or exhaled during a normal quiet breath. Vital capacity is the maximum volume exhaled after maximal inhalation; residual volume remains after forced expiration.",
+          "solutionZh": "Tidal volume is the volume of air inhaled or exhaled during a normal quiet breath. Vital capacity is the maximum volume exhaled after maximal inhalation; residual volume remains after forced expiration."
+        }
+      ]
+    },
+    {
+      "topicId": "bio-7",
+      "titleEn": "Organisms and Environment: Transport in Humans",
+      "titleZh": "Organisms and Environment: Transport in Humans",
+      "notesEn": "Blood consists of plasma, red blood cells, white blood cells and platelets. Plasma transports dissolved nutrients, hormones, carbon dioxide (mainly as hydrogencarbonate), urea and heat. Red cells contain haemoglobin for oxygen transport and lack a nucleus when mature, providing more space for haemoglobin. White cells defend against pathogens by phagocytosis and antibody production; platelets aid clotting. ABO blood groups depend on A and B antigens on red-cell membranes and corresponding antibodies in plasma. Incompatible transfusion can cause antigen-antibody agglutination; group O red cells lack A/B antigens, while group AB plasma lacks anti-A and anti-B antibodies (Rh factor is a separate consideration). Arteries carry blood away from the heart under high pressure and have thick muscular elastic walls; veins return blood at lower pressure, have thinner walls and valves; capillaries have one-cell-thick walls for exchange. The heart has four chambers and valves that prevent backflow. Double circulation means blood passes through the heart twice per complete circuit: pulmonary circulation to lungs and systemic circulation to body. Tissue fluid forms when high hydrostatic pressure at the arterial end of capillaries forces plasma out through gaps; cells and most plasma proteins remain in blood. At the venous end, lower pressure allows much fluid to return by osmosis; excess enters lymph vessels and eventually rejoins blood. In diagrams, identify the direction of blood flow and distinguish pulmonary artery (deoxygenated) from pulmonary vein (oxygenated). Do not equate artery with oxygenated blood in every case.",
+      "notesZh": "Blood consists of plasma, red blood cells, white blood cells and platelets. Plasma transports dissolved nutrients, hormones, carbon dioxide (mainly as hydrogencarbonate), urea and heat. Red cells contain haemoglobin for oxygen transport and lack a nucleus when mature, providing more space for haemoglobin. White cells defend against pathogens by phagocytosis and antibody production; platelets aid clotting. ABO blood groups depend on A and B antigens on red-cell membranes and corresponding antibodies in plasma. Incompatible transfusion can cause antigen-antibody agglutination; group O red cells lack A/B antigens, while group AB plasma lacks anti-A and anti-B antibodies (Rh factor is a separate consideration). Arteries carry blood away from the heart under high pressure and have thick muscular elastic walls; veins return blood at lower pressure, have thinner walls and valves; capillaries have one-cell-thick walls for exchange. The heart has four chambers and valves that prevent backflow. Double circulation means blood passes through the heart twice per complete circuit: pulmonary circulation to lungs and systemic circulation to body. Tissue fluid forms when high hydrostatic pressure at the arterial end of capillaries forces plasma out through gaps; cells and most plasma proteins remain in blood. At the venous end, lower pressure allows much fluid to return by osmosis; excess enters lymph vessels and eventually rejoins blood. In diagrams, identify the direction of blood flow and distinguish pulmonary artery (deoxygenated) from pulmonary vein (oxygenated). Do not equate artery with oxygenated blood in every case.",
+      "formulas": [
+        {
+          "labelEn": "Double circulation",
+          "labelZh": "Double circulation",
+          "latex": "\\(\\text{heart}\\rightarrow\\text{lungs}\\rightarrow\\text{heart}\\rightarrow\\text{body}\\rightarrow\\text{heart}\\)"
+        },
+        {
+          "labelEn": "ABO transfusion principle",
+          "labelZh": "ABO transfusion principle",
+          "latex": "\\(\\text{donor red-cell antigens must not react with recipient plasma antibodies}\\)"
+        }
+      ],
+      "examTipsEn": [
+        "Arteries and veins are defined by direction relative to the heart, not oxygen content.",
+        "Incompatible ABO blood can agglutinate when donor antigens react with recipient antibodies.",
+        "Tissue fluid forms by filtration at the arterial end; excess fluid drains into lymphatic vessels."
+      ],
+      "examTipsZh": [
+        "Arteries and veins are defined by direction relative to the heart, not oxygen content.",
+        "Incompatible ABO blood can agglutinate when donor antigens react with recipient antibodies.",
+        "Tissue fluid forms by filtration at the arterial end; excess fluid drains into lymphatic vessels."
+      ],
+      "questions": [
+        {
+          "qId": "bio-7-q1",
+          "difficulty": "Easy",
+          "questionEn": "Which blood component is primarily responsible for oxygen transport?",
+          "questionZh": "Which blood component is primarily responsible for oxygen transport?",
+          "options": [
+            "Platelets",
+            "Red blood cells",
+            "Plasma proteins",
+            "Phagocytes"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Red blood cells contain haemoglobin, which binds oxygen reversibly. Platelets aid clotting; plasma transports many dissolved substances; phagocytes defend against pathogens.",
+          "solutionZh": "Red blood cells contain haemoglobin, which binds oxygen reversibly. Platelets aid clotting; plasma transports many dissolved substances; phagocytes defend against pathogens."
+        },
+        {
+          "qId": "bio-7-q2",
+          "difficulty": "Medium",
+          "questionEn": "Why can a person with blood group A not safely receive group B red cells in a basic ABO transfusion?",
+          "questionZh": "Why can a person with blood group A not safely receive group B red cells in a basic ABO transfusion?",
+          "options": [
+            "Their red cells contain anti-B antigens.",
+            "The recipient’s anti-B antibodies can bind donor B antigens and cause agglutination.",
+            "Donor plasma has no water.",
+            "Group B cells cannot carry oxygen."
+          ],
+          "correctIndex": 1,
+          "solutionEn": "A group A recipient has anti-B antibodies in plasma. These can bind B antigens on donor red cells, causing agglutination. The incompatibility is antigen-antibody interaction, not oxygen transport failure.",
+          "solutionZh": "A group A recipient has anti-B antibodies in plasma. These can bind B antigens on donor red cells, causing agglutination. The incompatibility is antigen-antibody interaction, not oxygen transport failure."
+        },
+        {
+          "qId": "bio-7-q3",
+          "difficulty": "Easy",
+          "questionEn": "Which vessel carries blood away from the heart to the lungs?",
+          "questionZh": "Which vessel carries blood away from the heart to the lungs?",
+          "options": [
+            "Pulmonary vein",
+            "Pulmonary artery",
+            "Vena cava",
+            "Aorta"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "The pulmonary artery carries blood from the right ventricle to the lungs. It is an artery because it carries blood away from the heart, although its blood is deoxygenated.",
+          "solutionZh": "The pulmonary artery carries blood from the right ventricle to the lungs. It is an artery because it carries blood away from the heart, although its blood is deoxygenated."
+        },
+        {
+          "qId": "bio-7-q4",
+          "difficulty": "Medium",
+          "questionEn": "Which structural feature is characteristic of a vein and helps prevent backflow of blood?",
+          "questionZh": "Which structural feature is characteristic of a vein and helps prevent backflow of blood?",
+          "options": [
+            "Thick elastic wall with no lumen",
+            "Valves",
+            "One-cell-thick exchange wall",
+            "A high-pressure pulse from the heart"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Veins contain valves that prevent backflow because blood pressure is relatively low. Thick elastic walls are characteristic of arteries; thin exchange walls belong to capillaries.",
+          "solutionZh": "Veins contain valves that prevent backflow because blood pressure is relatively low. Thick elastic walls are characteristic of arteries; thin exchange walls belong to capillaries."
+        },
+        {
+          "qId": "bio-7-q5",
+          "difficulty": "Medium",
+          "questionEn": "How does excess tissue fluid return to the blood circulation?",
+          "questionZh": "How does excess tissue fluid return to the blood circulation?",
+          "options": [
+            "It evaporates from the skin.",
+            "It enters lymphatic vessels and is returned to the bloodstream.",
+            "It is converted directly into red blood cells.",
+            "It drains into arteries through their thick walls."
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Excess tissue fluid enters lymph capillaries, travels in lymphatic vessels and is eventually returned to the blood. It is not evaporated or converted into blood cells.",
+          "solutionZh": "Excess tissue fluid enters lymph capillaries, travels in lymphatic vessels and is eventually returned to the blood. It is not evaporated or converted into blood cells."
+        }
+      ]
+    },
+    {
+      "topicId": "bio-8",
+      "titleEn": "Organisms and Environment: Reproduction, Growth and Development",
+      "titleZh": "Organisms and Environment: Reproduction, Growth and Development",
+      "notesEn": "Asexual reproduction involves one parent and no fusion of gametes; offspring are genetically similar clones, except for mutations. Sexual reproduction involves meiosis to produce haploid gametes and fertilisation to restore diploid chromosome number, generating genetic variation. A flower’s anther produces pollen and the stigma receives it; the ovary contains ovules. Insect-pollinated flowers often have conspicuous petals, nectar and sticky pollen; wind-pollinated flowers commonly have exposed anthers, feathery stigmas and abundant light pollen. After pollination, a pollen tube grows to an ovule; flowering plants undergo double fertilisation: one male nucleus fuses with the egg to form a diploid zygote and another fuses with polar nuclei to form endosperm. The ovule develops into a seed and ovary into fruit. Germination requires water, oxygen and a suitable temperature; enzymes mobilise stored food to support embryo growth. In humans, testes produce sperm and testosterone; ovaries produce ova, oestrogen and progesterone. FSH promotes follicle development, oestrogen rebuilds the endometrium, an LH surge triggers ovulation, and progesterone maintains the uterine lining. Fertilisation usually occurs in the oviduct. The placenta allows exchange of oxygen, nutrients and wastes between maternal and fetal blood without their direct mixing. Contraceptive methods include barrier, hormonal and intrauterine approaches. Growth curves show change in size or mass over time; state the measured variable and units. Do not confuse pollination (pollen transfer to stigma) with fertilisation (fusion of gamete nuclei).",
+      "notesZh": "Asexual reproduction involves one parent and no fusion of gametes; offspring are genetically similar clones, except for mutations. Sexual reproduction involves meiosis to produce haploid gametes and fertilisation to restore diploid chromosome number, generating genetic variation. A flower’s anther produces pollen and the stigma receives it; the ovary contains ovules. Insect-pollinated flowers often have conspicuous petals, nectar and sticky pollen; wind-pollinated flowers commonly have exposed anthers, feathery stigmas and abundant light pollen. After pollination, a pollen tube grows to an ovule; flowering plants undergo double fertilisation: one male nucleus fuses with the egg to form a diploid zygote and another fuses with polar nuclei to form endosperm. The ovule develops into a seed and ovary into fruit. Germination requires water, oxygen and a suitable temperature; enzymes mobilise stored food to support embryo growth. In humans, testes produce sperm and testosterone; ovaries produce ova, oestrogen and progesterone. FSH promotes follicle development, oestrogen rebuilds the endometrium, an LH surge triggers ovulation, and progesterone maintains the uterine lining. Fertilisation usually occurs in the oviduct. The placenta allows exchange of oxygen, nutrients and wastes between maternal and fetal blood without their direct mixing. Contraceptive methods include barrier, hormonal and intrauterine approaches. Growth curves show change in size or mass over time; state the measured variable and units. Do not confuse pollination (pollen transfer to stigma) with fertilisation (fusion of gamete nuclei).",
+      "formulas": [
+        {
+          "labelEn": "Fertilisation",
+          "labelZh": "Fertilisation",
+          "latex": "\\(n+n\\rightarrow 2n\\)"
+        },
+        {
+          "labelEn": "Plant fertilisation outcomes",
+          "labelZh": "Plant fertilisation outcomes",
+          "latex": "\\(\\text{ovule}\\rightarrow\\text{seed},\\quad\\text{ovary}\\rightarrow\\text{fruit}\\)"
+        }
+      ],
+      "examTipsEn": [
+        "Pollination is pollen transfer; fertilisation is fusion of nuclei from male and female gametes.",
+        "Germination requires water, oxygen and suitable temperature, not light for all seeds.",
+        "The placenta permits exchange but maternal and fetal blood normally do not mix directly."
+      ],
+      "examTipsZh": [
+        "Pollination is pollen transfer; fertilisation is fusion of nuclei from male and female gametes.",
+        "Germination requires water, oxygen and suitable temperature, not light for all seeds.",
+        "The placenta permits exchange but maternal and fetal blood normally do not mix directly."
+      ],
+      "questions": [
+        {
+          "qId": "bio-8-q1",
+          "difficulty": "Easy",
+          "questionEn": "Which structure receives pollen grains during pollination?",
+          "questionZh": "Which structure receives pollen grains during pollination?",
+          "options": [
+            "Anther",
+            "Stigma",
+            "Ovary wall",
+            "Filament"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "The stigma receives pollen. Anthers produce pollen; the ovary contains ovules and the filament supports the anther.",
+          "solutionZh": "The stigma receives pollen. Anthers produce pollen; the ovary contains ovules and the filament supports the anther."
+        },
+        {
+          "qId": "bio-8-q2",
+          "difficulty": "Medium",
+          "questionEn": "What is the role of progesterone after ovulation in the human menstrual cycle?",
+          "questionZh": "What is the role of progesterone after ovulation in the human menstrual cycle?",
+          "options": [
+            "Trigger development of male gametes",
+            "Maintain the uterine lining",
+            "Cause pollen tube growth",
+            "Digest the endometrium immediately"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Progesterone, secreted by the corpus luteum, maintains the endometrium for possible implantation. FSH and LH have other roles; pollen tube growth is a plant process.",
+          "solutionZh": "Progesterone, secreted by the corpus luteum, maintains the endometrium for possible implantation. FSH and LH have other roles; pollen tube growth is a plant process."
+        },
+        {
+          "qId": "bio-8-q3",
+          "difficulty": "Easy",
+          "questionEn": "Which set of conditions is generally required for seed germination?",
+          "questionZh": "Which set of conditions is generally required for seed germination?",
+          "options": [
+            "Water, oxygen and suitable temperature",
+            "Light, carbon dioxide and mineral salts only",
+            "Oxygen, no water and freezing temperature",
+            "Water and darkness only for every seed"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "Seeds generally need water to activate enzymes, oxygen for respiration and a suitable temperature. Light is not essential for germination in all species.",
+          "solutionZh": "Seeds generally need water to activate enzymes, oxygen for respiration and a suitable temperature. Light is not essential for germination in all species."
+        },
+        {
+          "qId": "bio-8-q4",
+          "difficulty": "Medium",
+          "questionEn": "What are the two products of double fertilisation in flowering plants?",
+          "questionZh": "What are the two products of double fertilisation in flowering plants?",
+          "options": [
+            "Two diploid embryos",
+            "A diploid zygote and triploid endosperm",
+            "A haploid seed and diploid fruit",
+            "Two pollen grains"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "One sperm nucleus fuses with the egg to form a diploid zygote; the other fuses with polar nuclei to form triploid endosperm. This is the defining double fertilisation process.",
+          "solutionZh": "One sperm nucleus fuses with the egg to form a diploid zygote; the other fuses with polar nuclei to form triploid endosperm. This is the defining double fertilisation process."
+        },
+        {
+          "qId": "bio-8-q5",
+          "difficulty": "Medium",
+          "questionEn": "What is a key role of the placenta in human pregnancy?",
+          "questionZh": "What is a key role of the placenta in human pregnancy?",
+          "options": [
+            "Allow direct mixing of maternal and fetal blood in all cases",
+            "Exchange oxygen, nutrients and wastes between maternal and fetal circulations",
+            "Produce sperm for the fetus",
+            "Prevent all substances from crossing between mother and fetus"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "The placenta enables exchange of oxygen, nutrients and waste products between maternal and fetal blood while the circulations normally remain separate. It does not form sperm or block every substance.",
+          "solutionZh": "The placenta enables exchange of oxygen, nutrients and waste products between maternal and fetal blood while the circulations normally remain separate. It does not form sperm or block every substance."
+        }
+      ]
+    }
+  ]
+}

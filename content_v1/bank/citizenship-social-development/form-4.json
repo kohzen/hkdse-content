@@ -1,0 +1,767 @@
+{
+  "subjectId": "csd",
+  "subjectNameEn": "Citizenship and Social Development (Form 4)",
+  "subjectNameZh": "公民與社會發展科（中四）",
+  "topics": [
+    {
+      "topicId": "csd-1",
+      "titleEn": "Hong Kong under One Country, Two Systems",
+      "titleZh": "「一國兩制」下的香港",
+      "notesEn": "The implementation of the principle of One Country, Two Systems in Hong Kong represents a unique constitutional arrangement established upon the resumption of the exercise of sovereignty by the People's Republic of China in 1997. Under this framework, the socialist system and policies are not practiced in the Hong Kong Special Administrative Region, and Hong Kong's previous capitalist system and way of life shall remain unchanged for fifty years. The constitutional basis of the HKSAR is rooted in the Constitution of the People's Republic of China and the Basic Law of the Hong Kong Special Administrative Region. The relationship between the central authorities and the HKSAR is characterized by both subordination and authorization. The central authorities exercise overall jurisdiction over the HKSAR, while the HKSAR enjoys a high degree of autonomy, including executive, legislative and independent judicial power, including final adjudication, as authorized under the Basic Law. Understanding this constitutional relationship requires distinguishing clearly between verifiable historical facts, institutional provisions within legal texts, and value judgements regarding governance effectiveness. Students must examine primary documents such as the Sino-British Joint Declaration and the Basic Law to analyze how executive-led governance operates in practice under the principle of patriots administering Hong Kong, ensuring the steady and sustained implementation of One Country, Two Systems while maintaining the rule of law, protecting fundamental rights and freedoms, and fostering social harmony and sustainable long-term economic development within the region.",
+      "notesZh": "「一國兩制」原則在香港的落實，標誌著中華人民共和國於一九九七年恢復對香港行使主權後建立的獨特憲制安排。在此框架下，香港特別行政區不實行社會主義制度與政策，原有的資本主義制度和生活方式五十年不變。香港特區的憲制基礎根植於《中華人民共和國憲法》與《香港特別行政區基本法》。中央與香港特區的關係體現為全面管治權與高度自治權的有機結合。中央對特區擁有全面管治權，而特區則享有全國人大所授予的高度自治權，包括行政管理權、立法權、獨立的司法權和終審權。理解此一憲制關係，必須明確區分可核實的歷史事實、法律條文中的制度規定，以及對管治效能的價值判斷。學生必須檢視《中英聯合聲明》與《基本法》等原始文件，分析在「愛國者治港」原則下行政主導管治體制如何實際運作，確保「一國兩制」行穩致遠，同時維護法治、保障基本權利與自由，並在區內促進社會和諧與經濟的可持續長期發展。",
+      "formulas": [],
+      "examTipsEn": [
+        "Clearly distinguish between facts derived from legal texts and personal opinions on governance.",
+        "Use accurate constitutional terminology such as comprehensive jurisdiction and high degree of autonomy.",
+        "Support arguments with direct references to the Basic Law articles when analyzing local administration."
+      ],
+      "examTipsZh": [
+        "清楚區分源自法律條文的事實與對管治效能的個人意見。",
+        "使用準確的憲制術語，例如全面管治權與高度自治權。",
+        "在分析地方行政時，引用《基本法》相關條文以支持論點。"
+      ],
+      "questions": [
+        {
+          "qId": "csd-1-q1",
+          "difficulty": "Easy",
+          "questionEn": "Which document was adopted by the National People’s Congress on 4 April 1990 and provides the constitutional basis for the HKSAR’s systems and policies?",
+          "questionZh": "哪份文件於一九九零年四月四日由全國人民代表大會通過，並為香港特區的制度與政策提供憲制依據？",
+          "options": [
+            "The Sino-British Joint Declaration",
+            "The Basic Law of the Hong Kong Special Administrative Region",
+            "The Bill of Rights Ordinance",
+            "The Common Law Act"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "The Basic Law was adopted at the Third Session of the Seventh National People’s Congress on 4 April 1990 and took effect on 1 July 1997. Article 11 provides that the HKSAR’s systems and policies shall be based on its provisions.",
+          "solutionZh": "《基本法》於一九九零年四月四日由第七屆全國人民代表大會第三次會議通過，並於一九九七年七月一日生效。第十一條訂明香港特區的制度與政策須以《基本法》規定為依據。"
+        },
+        {
+          "qId": "csd-1-q2",
+          "difficulty": "Medium",
+          "questionEn": "What is the nature of the relationship between the central authorities and the Hong Kong Special Administrative Region?",
+          "questionZh": "中央政府與香港特別行政區之間的關係性質為何？",
+          "options": [
+            "A federal arrangement where power is divided equally.",
+            "A relationship of complete independence in all domestic affairs.",
+            "A relationship where comprehensive jurisdiction by the central authorities is combined with a high degree of autonomy for the HKSAR.",
+            "A temporary administrative delegation with no constitutional backing."
+          ],
+          "correctIndex": 2,
+          "solutionEn": "The central authorities exercise overall jurisdiction over the HKSAR, while the HKSAR enjoys a high degree of autonomy authorized by the NPC.",
+          "solutionZh": "中央對香港特區行使全面管治權，而特區則享有由全國人大授權的高度自治權。"
+        },
+        {
+          "qId": "csd-1-q3",
+          "difficulty": "Medium",
+          "questionEn": "Which level of court in Hong Kong holds the power of final adjudication under the Basic Law?",
+          "questionZh": "根據《基本法》，香港哪一級法院擁有終審權？",
+          "options": [
+            "The High Court",
+            "The District Court",
+            "The Court of Final Appeal",
+            "The Magistracy"
+          ],
+          "correctIndex": 2,
+          "solutionEn": "Article 82 of the Basic Law stipulates that the power of final adjudication of the HKSAR shall be vested in the Court of Final Appeal.",
+          "solutionZh": "《基本法》第八十二條訂明，香港特別行政區的終審權歸屬於終審法院。"
+        },
+        {
+          "qId": "csd-1-q4",
+          "difficulty": "Hard",
+          "questionEn": "When analyzing the implementation of 'One Country, Two Systems', which approach best distinguishes fact from value judgement?",
+          "questionZh": "在分析「一國兩制」的落實時，哪種方法最能區分事實與價值判斷？",
+          "options": [
+            "Treating all media editorials as objective constitutional facts.",
+            "Separating verifiable legal provisions in the Basic Law from subjective political opinions on governance.",
+            "Rejecting historical documents in favor of contemporary social media commentary.",
+            "Assuming economic growth indicators automatically prove legal compliance."
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Separating legal provisions from subjective opinions ensures objective historical and constitutional analysis.",
+          "solutionZh": "將法律條文與主觀意見分開，能確保客觀的歷史與憲制分析。"
+        },
+        {
+          "qId": "csd-1-q5",
+          "difficulty": "Hard",
+          "questionEn": "Which principle emphasizes that individuals managing the governance structure of Hong Kong must be loyal to the country and the HKSAR?",
+          "questionZh": "哪一原則強調管理香港管治架構的人士必須效忠國家和香港特區？",
+          "options": [
+            "Executive-led government",
+            "Patriots administering Hong Kong",
+            "Judicial independence",
+            "High degree of autonomy"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "The principle of patriots administering Hong Kong ensures that those holding governing power are loyal to the nation and the HKSAR.",
+          "solutionZh": "「愛國者治港」原則確保掌握管治權的人士效忠國家與香港特區。"
+        }
+      ]
+    },
+    {
+      "topicId": "csd-2",
+      "titleEn": "Basic Law, Rule of Law, Rights and Duties",
+      "titleZh": "《基本法》、法治、權利與義務",
+      "notesEn": "The rule of law is a cornerstone of Hong Kong's core values, ensuring fairness, predictability, and justice within society. It requires that all government actions, public institutions, and individuals are subject to and accountable under the law. The Basic Law explicitly protects a comprehensive range of fundamental rights and freedoms enjoyed by Hong Kong residents, including freedom of speech, of the press, of publication, of association, of assembly, of procession, and of demonstration, as well as freedom of religious belief and the right to confidential legal advice. However, rights and freedoms are not absolute; their exercise is subject to legal restrictions necessary for the protection of national security, public safety, public order, public health, or morals, or the protection of the rights and freedoms of others. Alongside these rights, residents and other persons in Hong Kong have legal duties to abide by the laws in force in the HKSAR, pay taxes according to law, and respect public order. Understanding the rule of law involves examining judicial independence, where judges adjudicate cases impartially based strictly on the law and evidence, free from improper interference. Students must analyze legal cases and scenarios to evaluate how fundamental rights are balanced against societal duties and collective security, fostering a balanced perspective on civil responsibilities.",
+      "notesZh": "法治是香港核心價值的基石，確保社會的公平、可預測性與正義。法治要求所有政府機關、公營機構及個人均須遵從法律並受其約束。香港居民享有的各項基本權利與自由受到《基本法》的全面保障，包括言論、新聞、出版、結社、集會、遊行、示威的自由，以及宗教信仰自由和享有保密法律諮詢的權利。然而，權利與自由並非絕對；其行使受制於維護國家安全、公共安全、公共秩序、公共衛生或風化，或保障他人權利與自由所需的法律限制。在享有這些權利的同時，香港居民及其他人亦有遵守香港特區法律、依法納稅及尊重公共秩序的法律義務。理解法治涉及審視司法獨立，即法官嚴格依據法律與證據公正審判，不受不當干預。學生必須分析法律案例與情境，評估基本權利如何在社會義務與集體安全之間取得平衡，從而培養對公民責任的全面視角。",
+      "formulas": [],
+      "examTipsEn": [
+        "In structured questions, always discuss both rights and corresponding duties.",
+        "Explain that rights are subject to lawful restrictions for public interest and national security.",
+        "Emphasize the independence of the judiciary as vital for upholding the rule of law."
+      ],
+      "examTipsZh": [
+        "在結構題中，應同時討論權利與相應的義務。",
+        "解釋權利會受制於基於公眾利益與國家安全的合法限制。",
+        "強調司法獨立對維護法治至關重要。"
+      ],
+      "questions": [
+        {
+          "qId": "csd-2-q1",
+          "difficulty": "Easy",
+          "questionEn": "Which of the following best describes a core characteristic of the rule of law in Hong Kong?",
+          "questionZh": "下列哪項最能描述香港法治的核心特徵？",
+          "options": [
+            "Government officials are exempt from legal prosecution.",
+            "All individuals and institutions are subject to and accountable under the law.",
+            "Laws can be changed arbitrarily without legislative procedures.",
+            "Judges take direct instructions from the executive branch."
+          ],
+          "correctIndex": 1,
+          "solutionEn": "The rule of law requires that no person or government institution is above the law and all are accountable.",
+          "solutionZh": "法治要求任何人或政府機關均不得凌駕於法律之上，且全體均須受法律約束。"
+        },
+        {
+          "qId": "csd-2-q2",
+          "difficulty": "Medium",
+          "questionEn": "Are fundamental rights and freedoms enjoyed by Hong Kong residents absolute?",
+          "questionZh": "香港居民享有的基本權利與自由是否絕對？",
+          "options": [
+            "Yes, they can never be restricted under any circumstances.",
+            "No, they may be restricted by law when necessary for public safety, national security, or public order.",
+            "Yes, provided the individual pays taxes.",
+            "No, they can be suspended at any time by police officers."
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Fundamental rights are protected by the Basic Law but can be legally restricted for reasons such as national security and public order.",
+          "solutionZh": "基本權利受《基本法》保障，但在基於國家安全及公共秩序等需要時，可依法受到限制。"
+        },
+        {
+          "qId": "csd-2-q3",
+          "difficulty": "Medium",
+          "questionEn": "Which of the following is considered a legal duty of Hong Kong residents?",
+          "questionZh": "下列哪項被視為香港居民的法律義務？",
+          "options": [
+            "Participating in political party elections",
+            "Abiding by the laws in force in the HKSAR",
+            "Donating to charitable organizations annually",
+            "Owning private residential property"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Abiding by the laws in force in the HKSAR is a fundamental legal duty for all residents.",
+          "solutionZh": "遵守香港特區現行法律是所有居民的基本法律義務。"
+        },
+        {
+          "qId": "csd-2-q4",
+          "difficulty": "Hard",
+          "questionEn": "Why is judicial independence essential for maintaining the rule of law in Hong Kong?",
+          "questionZh": "為什麼司法獨立對維護香港法治至關重要？",
+          "options": [
+            "It allows judges to amend the Basic Law whenever societal values shift.",
+            "It ensures that judicial decisions are made impartially based strictly on law and evidence without external interference.",
+            "It grants the judiciary absolute power to veto all executive policy decisions.",
+            "It exempts lawyers from paying professional taxes."
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Judicial independence ensures impartial adjudication based solely on legal principles and evidence.",
+          "solutionZh": "司法獨立確保法庭純粹基於法律與證據公正審判，不受外界干擾。"
+        },
+        {
+          "qId": "csd-2-q5",
+          "difficulty": "Hard",
+          "questionEn": "When evaluating a dispute regarding freedom of speech and public safety, how should a reasoned judgment be formed?",
+          "questionZh": "在評估有關言論自由與公眾安全的爭議時，應如何作出理性判斷？",
+          "options": [
+            "By prioritizing individual speech above all laws without exception.",
+            "By balancing the protection of civil liberties against legally prescribed limits necessary for public safety and order.",
+            "By dismissing all claims of freedom of speech immediately.",
+            "By relying exclusively on unverified social media commentary."
+          ],
+          "correctIndex": 1,
+          "solutionEn": "A reasoned judgment requires balancing individual liberties against necessary legal restrictions for public safety.",
+          "solutionZh": "理性判斷要求在個人自由與公眾安全的必要法律限制之間取得平衡。"
+        }
+      ]
+    },
+    {
+      "topicId": "csd-3",
+      "titleEn": "National Identity, Cultural Diversity and National Affairs",
+      "titleZh": "國民身份認同、文化多樣性與國家事務",
+      "notesEn": "National identity encompasses a sense of belonging, affection, and responsibility towards one's country, grounded in shared history, culture, language, and constitutional ties. For students in Hong Kong, national identity is deeply intertwined with Chinese culture, history, and modern national development. At the same time, Hong Kong is characterized by cultural diversity, where traditional Chinese customs blend harmoniously with Western influences, creating a unique cosmopolitan identity. Understanding national affairs requires examining China's historical trajectory, modernization achievements, and global contributions. Hong Kong citizens, particularly the younger generation, participate in national affairs through various channels, including educational exchanges, economic cooperation, technological collaboration, and cultural preservation projects. National security education and Chinese history education play vital roles in strengthening national consciousness and civic responsibility. Students must evaluate how individuals navigate multiple roles as local residents, Chinese nationals, and global citizens. By examining concrete examples of mainland-Hong Kong collaboration in science, arts, and humanitarian relief, learners develop a balanced, evidence-based understanding of the country's development and Hong Kong's active integration into overall national strategies, such as the Greater Bay Area development. National identity and cultural belonging can be discussed without assuming that every person feels the same. Use examples of participation, shared history or cultural exchange, and explain what each illustrates. If a prompt supplies evidence, quote or summarize it accurately. Acknowledge diversity of experience while linking it to community or national development.",
+      "notesZh": "國民身份認同包含對國家的歸屬感、情感與責任感，根基於共同的歷史、文化、語言及憲制聯繫。對於香港學生而言，國民身份認同與中華文化、歷史及現代國家發展緊密相連。同時，香港以文化多樣性見稱，傳統中華習俗與西方影響交融，孕育出獨特的國際大都會身份。理解國家事務需要審視中國的歷史發展軌跡、現代化成就及對全球的貢獻。香港市民尤其是年輕一代，透過教育交流、經濟合作、科技協同及文化保育等多元渠道參與國家事務。國家安全教育與中國歷史教育在加強國家意識與公民責任方面發揮重要作用。學生必須評估個人如何在本地居民、中國公民與世界公民等多重角色之間作出調適。透過檢視內地與香港在科學、藝術及人道救援等方面協作的具體例子，學習者得以建立平衡且建基於證據的理解，認識國家的發展以及香港主動融入國家整體發展大局（如大灣區建設）。 討論國民身份認同和文化歸屬時，不應假設人人感受相同。可運用參與、共同歷史或文化交流的例子，並解釋各例所展示的意義。題目如提供證據，引用或概述時要準確。承認經驗多元之餘，亦要連繫社群或國家發展。",
+      "formulas": [],
+      "examTipsEn": [
+        "Connect national identity discussions to cultural heritage and historical understanding.",
+        "Provide concrete examples of Hong Kong's participation in national initiatives.",
+        "Demonstrate respect for cultural diversity while affirming national belonging."
+      ],
+      "examTipsZh": [
+        "將國民身份認同的討論與文化傳承及歷史理解聯繫起來。",
+        "提供香港參與國家倡議的具體例子。",
+        "在肯定國民歸屬感的同時，展現對文化多樣性的尊重。"
+      ],
+      "questions": [
+        {
+          "qId": "csd-3-q1",
+          "difficulty": "Easy",
+          "questionEn": "What is a key element that helps foster a student's national identity?",
+          "questionZh": "下列哪項是助長學生培養國民身份認同的關鍵要素？",
+          "options": [
+            "Exclusive focus on foreign pop culture",
+            "Understanding Chinese history, culture, and national development",
+            "Ignoring local community traditions",
+            "Rejecting constitutional obligations"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Understanding Chinese history and culture is foundational to cultivating national identity.",
+          "solutionZh": "理解中國歷史與文化是培育國民身份認同的基石。"
+        },
+        {
+          "qId": "csd-3-q2",
+          "difficulty": "Medium",
+          "questionEn": "How does Hong Kong's cultural diversity manifest in daily life?",
+          "questionZh": "香港的文化多樣性如何在日常生活中體現？",
+          "options": [
+            "Through the complete exclusion of traditional Chinese festivals",
+            "Through the harmonious blending of traditional Chinese customs and international cultural influences",
+            "Through the strict prohibition of foreign languages",
+            "Through the isolation of local communities from global media"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Hong Kong combines traditional Chinese heritage with diverse international cultural elements.",
+          "solutionZh": "香港將傳統中華文化與多元國際文化元素互相結合。"
+        },
+        {
+          "qId": "csd-3-q3",
+          "difficulty": "Medium",
+          "questionEn": "Through which practical avenue can Hong Kong youth actively engage in national development?",
+          "questionZh": "香港青年可以透過哪種實踐途徑積極參與國家發展？",
+          "options": [
+            "Refusing all communication with mainland institutions",
+            "Participating in technological, educational, and cultural exchange programs in the mainland",
+            "Isolating local schools from national curricula",
+            "Avoiding involvement in civic affairs"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Exchange programs in technology and education enable Hong Kong youth to connect with national development.",
+          "solutionZh": "科技與教育交流計劃讓香港青年能與國家發展接軌。"
+        },
+        {
+          "qId": "csd-3-q4",
+          "difficulty": "Hard",
+          "questionEn": "Why is the study of Chinese history and national security education important within the school curriculum?",
+          "questionZh": "為什麼在學校課程中學習中國歷史與國家安全教育十分重要？",
+          "options": [
+            "To discourage students from participating in international affairs",
+            "To strengthen students' civic awareness, national consciousness, and understanding of constitutional responsibilities",
+            "To replace all science and mathematics subjects",
+            "To eliminate multicultural perspectives in society"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "History and national security education enhance civic awareness and national consciousness.",
+          "solutionZh": "歷史與國家安全教育有助加強學生的公民意識、國家意識及對憲制責任的理解。"
+        },
+        {
+          "qId": "csd-3-q5",
+          "difficulty": "Hard",
+          "questionEn": "When discussing Hong Kong's integration into national affairs, which perspective demonstrates balanced reasoning?",
+          "questionZh": "在討論香港融入國家事務時，哪種觀點體現了平衡的推理？",
+          "options": [
+            "Viewing integration solely as a threat to local autonomy while ignoring economic benefits.",
+            "Recognizing that integration leverages Hong Kong's unique strengths under One Country, Two Systems to contribute to national modernization while maintaining its distinct advantages.",
+            "Demanding the immediate cessation of all cross-boundary infrastructure projects.",
+            "Assuming national development has no impact on local livelihoods."
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Balanced reasoning recognizes both national contribution and the preservation of Hong Kong's unique advantages.",
+          "solutionZh": "平衡的推理既認可對國家的貢獻，亦肯定香港獨特優勢的保持。"
+        }
+      ]
+    },
+    {
+      "topicId": "csd-4",
+      "titleEn": "Our Country since Reform and Opening-up",
+      "titleZh": "改革開放以來的國家發展",
+      "notesEn": "Since the reform and opening-up period began in 1978, China has undergone major economic and social changes. Milestones commonly studied include the establishment of Special Economic Zones, China’s accession to the World Trade Organization in 2001, and later national development initiatives. Students should interpret economic and social indicators with attention to definitions, dates, sources and limitations. For example, a change in a measured poverty rate describes the indicator used; it should not be treated as a complete account of every household’s circumstances. Economic growth, infrastructure expansion, environmental conditions and access to services can vary across regions and over time. When analyzing charts or official reports, identify the period and units, describe the trend accurately, and distinguish association from causation. Use more than one suitable indicator when discussing living standards, and avoid undated superlatives such as “largest” unless the source, comparison and reference date are stated. This evidence-based approach helps students form balanced explanations of national development and assess both achievements and continuing challenges.",
+      "notesZh": "自一九七八年改革開放以來，中國經歷了重大的經濟與社會變化。課程常見的重要里程碑包括設立經濟特區、中國於二零零一年加入世界貿易組織，以及其後推出的國家發展倡議。學生應留意指標的定義、日期、來源與限制，審慎解讀經濟及社會數據。例如，貧困率的變化只反映所採用指標的變化，不能完整描述每個家庭的處境。經濟增長、基建擴展、環境狀況與服務可及性，均可能因地區及時期而異。分析圖表或官方報告時，應辨認時段與單位，準確描述趨勢，並區分相關與因果。討論生活狀況時宜使用多項合適指標；除非列明來源、比較範圍及參照日期，應避免使用「最大」等沒有日期的最高級描述。以證據為本的方法有助學生平衡地解釋國家發展，並評估成果與持續面對的挑戰。",
+      "formulas": [],
+      "examTipsEn": [
+        "Use official statistical data and charts carefully when discussing economic growth and poverty alleviation.",
+        "Distinguish between economic output indicators (like GDP) and social quality-of-life improvements.",
+        "Trace the chronological milestones from 1978 to modern high-tech innovations."
+      ],
+      "examTipsZh": [
+        "在討論經濟增長與扶貧時，小心運用官方統計數據與圖表。",
+        "區分經濟產出指標（如本地生產總值）與社會生活質素的改善。",
+        "梳理從一九七八年至現代高科技創新的時序里程碑。"
+      ],
+      "questions": [
+        {
+          "qId": "csd-4-q1",
+          "difficulty": "Easy",
+          "questionEn": "In which year did China officially initiate the policy of reform and opening-up?",
+          "questionZh": "中國在哪一年正式推行改革開放政策？",
+          "options": [
+            "1949",
+            "1978",
+            "1997",
+            "2001"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "The reform and opening-up policy was launched at the Third Plenary Session of the 11th CPC Central Committee in December 1978.",
+          "solutionZh": "改革開放政策於一九七八年十二月的中共十一屆三中全會上正式啟動。"
+        },
+        {
+          "qId": "csd-4-q2",
+          "difficulty": "Medium",
+          "questionEn": "Which of the following was a major milestone for China's integration into the global economy in 2001?",
+          "questionZh": "下列哪項是中國於二零零一年融入全球經濟的重要里程碑？",
+          "options": [
+            "Joining the United Nations Security Council",
+            "Accession to the World Trade Organization (WTO)",
+            "Hosting the Summer Olympic Games",
+            "Launching the Belt and Road Initiative"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "China officially became a member of the WTO in December 2001, marking a deeper integration into global trade.",
+          "solutionZh": "中國於二零零一年十二月正式成為世界貿易組織成員，標誌著更深入融入全球貿易。"
+        },
+        {
+          "qId": "csd-4-q3",
+          "difficulty": "Medium",
+          "questionEn": "What was a primary economic reform measure introduced in the early stages of reform and opening-up?",
+          "questionZh": "改革開放初期引入的主要經濟改革措施是什麼？",
+          "options": [
+            "Abolishing all private property worldwide",
+            "Establishing Special Economic Zones like Shenzhen to attract foreign investment and trial market reforms",
+            "Completely closing national borders to international shipping",
+            "Nationalizing all joint-venture enterprises"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Special Economic Zones were set up to experiment with market mechanisms and attract foreign capital.",
+          "solutionZh": "設立經濟特區以試驗市場機制並吸引外資。"
+        },
+        {
+          "qId": "csd-4-q4",
+          "difficulty": "Hard",
+          "questionEn": "When interpreting statistical data on China's poverty alleviation over the past four decades, what should students consider?",
+          "questionZh": "在解讀過去四十年中國扶貧統計數據時，學生應考慮什麼？",
+          "options": [
+            "That charts provide no useful information about living standards.",
+            "To consider quantitative measures alongside other evidence about education, healthcare and infrastructure, without assuming a direct causal link.",
+            "That poverty figures have no empirical basis.",
+            "That economic growth occurs uniformly in every village."
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Statistics can describe changes in a defined poverty measure, but assessing broader living conditions requires complementary evidence, such as data on education, healthcare and infrastructure. These indicators alone do not establish that one change caused another.",
+          "solutionZh": "統計數據可反映特定貧困指標的變化；評估更廣泛的生活狀況則需要教育、醫療及基建等補充證據。單憑這些指標，不能證明某項變化直接導致另一項變化。"
+        },
+        {
+          "qId": "csd-4-q5",
+          "difficulty": "Hard",
+          "questionEn": "Which of the following best characterizes China's recent development strategy regarding science and technology?",
+          "questionZh": "下列哪項最能體現中國近期在科學與技術方面的發展戰略？",
+          "options": [
+            "Relying solely on imported foreign machinery without domestic R&D.",
+            "Emphasizing innovation-driven development, leading to breakthroughs in quantum technology, artificial intelligence, and aerospace.",
+            "Restricting scientific research strictly to agricultural tools.",
+            "Abandoning industrial automation in favor of manual labor."
+          ],
+          "correctIndex": 1,
+          "solutionEn": "China has prioritized innovation-driven development, achieving notable advances in high-tech sectors.",
+          "solutionZh": "中國一直將創新驅動發展置於優先地位，在高新技術領域取得顯著進展。"
+        }
+      ]
+    },
+    {
+      "topicId": "csd-5",
+      "titleEn": "National Development and Hong Kong's Role",
+      "titleZh": "國家發展與香港的角色",
+      "notesEn": "As the People's Republic of China pursues high-quality national development, Hong Kong occupies a unique and irreplaceable strategic position. Capitalizing on its institutional advantages under One Country, Two Systems—such as a common law system, free flow of capital, tax arrangements established under local law, and extensive international networks—Hong Kong serves as a connector between the Mainland and international markets between the mainland and the global market. Key national strategies, notably the Guangdong-Hong Kong-Macao Greater Bay Area (GBA) development and the Belt and Road Initiative, provide potential areas for cooperation for Hong Kong's future prosperity. The GBA development aims to integrate Hong Kong, Macao, and nine cities in Guangdong Province into a world-class city cluster and innovation hub, facilitating the flow of talent, goods, capital, and information. Furthermore, Hong Kong is positioned under the national 14th Five-Year Plan to develop into roles identified in the National 14th Five-Year Plan (2021–2025), including an international financial center, an international innovation and technology center, and a center for international cultural exchange. Students must analyze data regarding economic integration, professional services, and infrastructural connectivity to evaluate how Hong Kong can leverage its strengths to serve national needs while fostering its own diversified economic growth and sustainable community development.",
+      "notesZh": "隨著中華人民共和國追求高質量國家發展，香港佔有獨特且不可替代的戰略地位。憑藉「一國兩制」下的制度優勢——如普通法制度、資金自由流通、簡單低稅制及廣泛的國際網絡——香港擔當內地與全球市場之間的連繫內地與國際市場的角色。多項國家重大戰略，特別是粵港澳大灣區建設及「一帶一路」倡議，為香港的未來繁榮提供了合作空間。大灣區建設旨在將香港、澳門及廣東省九市結合為世界級城市群與創新樞紐，促進人才、貨物、資金及信息的流通。此外，香港在國家「十四五」規劃下定位為相關發展角色，包括國際金融中心、國際創新科技中心及中外文化藝術交流中心。學生必須分析有關經濟融合、專業服務及基建互聯互通的數據，以評估香港如何發揮自身所長，服務國家所需，同時推動自身的多元經濟增長與可持續社區發展。",
+      "formulas": [],
+      "examTipsEn": [
+        "Describe Hong Kong’s connecting role using evidence and examples relevant to the question.",
+        "Connect Hong Kong's eight-center roles to specific national strategies like the Greater Bay Area.",
+        "Use concrete examples of professional services collaboration between Hong Kong and mainland cities."
+      ],
+      "examTipsZh": [
+        "按題目相關證據與例子，說明香港所發揮的聯繫作用。",
+        "將香港的「八大中心」角色與大灣區等特定國家戰略聯繫起來。",
+        "使用香港與內地城市專業服務協作的具體例子。"
+      ],
+      "questions": [
+        {
+          "qId": "csd-5-q1",
+          "difficulty": "Easy",
+          "questionEn": "What descriptive term is frequently used to highlight Hong Kong's intermediary function between mainland China and the international community?",
+          "questionZh": "哪一描述性詞彙經常被用以突顯香港在中國內地與國際社會之間的中介功能？",
+          "options": [
+            "Global manufacturing warehouse",
+            "Super-connector and super-value-adder",
+            "Agricultural production base",
+            "Isolated regulatory island"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Hong Kong acts as a super-connector and super-value-adder, linking mainland enterprises with global markets.",
+          "solutionZh": "香港擔當超級聯繫人與超級增值人，聯繫內地企業與全球市場。"
+        },
+        {
+          "qId": "csd-5-q2",
+          "difficulty": "Medium",
+          "questionEn": "Which national strategic development initiative links Hong Kong, Macao, and nine cities in Guangdong Province into a world-class cluster?",
+          "questionZh": "哪一國家戰略發展倡議將香港、澳門及廣東省九市連結成世界級城市群？",
+          "options": [
+            "The Beijing-Tianjin-Hebei Economic Zone",
+            "The Yangtze River Economic Belt",
+            "The Guangdong-Hong Kong-Macao Greater Bay Area (GBA)",
+            "The Western China Development Strategy"
+          ],
+          "correctIndex": 2,
+          "solutionEn": "The Greater Bay Area initiative integrates Hong Kong, Macao, and nine Pearl River Delta cities.",
+          "solutionZh": "大灣區倡議將香港、澳門及九個珠三角城市融合起來。"
+        },
+        {
+          "qId": "csd-5-q3",
+          "difficulty": "Medium",
+          "questionEn": "In the National 14th Five-Year Plan (2021–2025), which role is Hong Kong supported in developing?",
+          "questionZh": "在國家「十四五」規劃（2021–2025年）中，支持香港發展成為下列哪個角色？",
+          "options": [
+            "International Innovation and Technology Center",
+            "Global Heavy Industry Manufacturing Capital",
+            "National Agricultural Export Hub",
+            "Central Energy Extraction Zone"
+          ],
+          "correctIndex": 0,
+          "solutionEn": "The 14th Five-Year Plan (2021–2025) supports Hong Kong in enhancing its status as an international innovation and technology hub. The question refers to that plan period, not a claim about later plans.",
+          "solutionZh": "國家「十四五」規劃（2021至2025年）支持香港提升國際創新科技樞紐地位。本題所指為該規劃期，並非對其後規劃的描述。"
+        },
+        {
+          "qId": "csd-5-q4",
+          "difficulty": "Hard",
+          "questionEn": "How do Hong Kong's institutional advantages under 'One Country, Two Systems' benefit its participation in national development?",
+          "questionZh": "「一國兩制」下香港的制度優勢如何惠及其實施國家發展？",
+          "options": [
+            "By replacing all mainland legal codes with foreign statutes.",
+            "By maintaining a common law system, free flow of capital, and international professional standards that attract global investments into national projects.",
+            "By exempting Hong Kong from all international trade agreements.",
+            "By restricting local enterprises from operating outside the territory."
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Hong Kong’s common-law system, international connections and other institutional features can help facilitate exchanges and business links. Their actual contribution depends on the activity and evidence; the presence of these features alone does not prove a particular investment outcome.",
+          "solutionZh": "香港的普通法制度、國際聯繫及其他制度特點可有助促進交流與商業聯繫。其實際作用須視乎活動及證據；單憑這些特點，不能證明某項投資結果。"
+        },
+        {
+          "qId": "csd-5-q5",
+          "difficulty": "Hard",
+          "questionEn": "When evaluating the impact of cross-boundary infrastructural projects like high-speed rail on Hong Kong's economy, what method should be applied?",
+          "questionZh": "在評估高鐵等跨境基建項目對香港經濟的影響時，應採用什麼方法？",
+          "options": [
+            "Relying solely on emotional anecdotes without reviewing passenger and trade statistics.",
+            "Analyzing empirical transport data, economic spillover effects, and time-saving benefits while weighing potential regional competition.",
+            "Assuming infrastructure has zero effect on regional integration.",
+            "Dismissing all quantitative metrics in favor of personal speculation."
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Evaluating infrastructure requires examining empirical transport and economic data alongside multi-faceted impacts.",
+          "solutionZh": "評估基建需要檢視實證運輸與經濟數據，並權衡多面向的影響。"
+        }
+      ]
+    },
+    {
+      "topicId": "csd-6",
+      "titleEn": "Interconnectedness and Interdependence of the Contemporary World",
+      "titleZh": "當代世界的互聯與相互依存",
+      "notesEn": "Globalization has transformed the contemporary world into an intensely interconnected and interdependent global village. Advances in telecommunications, transport, and digital technology have accelerated the cross-border movement of goods, services, capital, information, and people. While economic globalization promotes international trade, market expansion, and technological diffusion, it also presents complex global challenges. Key areas of concern include international trade frictions, global supply chain vulnerabilities, transboundary environmental issues such as climate change and biodiversity loss, and public health crises like pandemics. Furthermore, the digital divide and wealth disparities between developed and developing nations highlight the uneven distribution of globalization's benefits. Students must analyze maps, economic charts, and international reports to examine how countries cooperate through multilateral organizations—such as the World Health Organization, the World Trade Organization, and the United Nations—to address shared crises. Developing a reasoned judgement on global issues requires balancing national interests with international cooperation, assessing scientific evidence regarding environmental sustainability, and understanding that global challenges demand collective multilateral action. Interdependence means that changes in one place can affect others through identifiable links such as supply chains, travel, data or shared environmental systems. Trace the mechanism from cause to effect, then consider who is affected and over what timescale. Do not assume all groups experience the impact equally; qualify conclusions with evidence.",
+      "notesZh": "全球化已將當代世界轉化為一個聯繫緊密且相互依存的地球村。電信、運輸與數碼科技的進步，加速了貨物、服務、資金、信息及人員的跨境流動。經濟全球化雖然促進了國際貿易、市場擴張與技術擴散，但也帶來了複雜的全球挑戰。核心關注領域包括國際貿易摩擦、全球供應鏈脆弱性、氣候變化與生物多樣性喪失等跨國環境問題，以及如大流行病等公共衛生危機。此外，發達國家與發展中國家之間的數碼鴻溝與財富差距，突顯了全球化利益分佈不均的問題。學生必須分析地圖、經濟圖表與國際報告，以審視各國如何透過多邊組織（如世界衛生組織、世界貿易組織及聯合國）合作應對共同危機。對全球議題作出理性判斷，需要在國家利益與國際合作之間取得平衡，評估有關環境可持續發展的科學證據，並理解全球挑戰需要集體的多邊行動。 相互依存是指一地的變化可透過供應鏈、交通、數據或共同環境系統等具體聯繫影響其他地方。應追蹤由原因到結果的機制，再考慮受影響者及時間範圍。不同群體的影響未必相同；結論須根據證據作出限定。",
+      "formulas": [],
+      "examTipsEn": [
+        "Use international organization reports and global maps to analyze trade and environmental data.",
+        "Discuss both positive economic integration and negative externalities like supply chain risks.",
+        "Emphasize the importance of multilateral cooperation in solving transnational health and climate crises."
+      ],
+      "examTipsZh": [
+        "利用國際組織報告與全球地圖分析貿易與環境數據。",
+        "既要討論正面的經濟融合，也要探討供應鏈風險等負面外部性。",
+        "強調多邊合作在解決跨國衛生與氣候危機中的重要性。"
+      ],
+      "questions": [
+        {
+          "qId": "csd-6-q1",
+          "difficulty": "Easy",
+          "questionEn": "Which factor has been the primary driver of intense global interconnectedness in the contemporary world?",
+          "questionZh": "下列哪項因素是當代世界強烈全球互聯的主要驅動力？",
+          "options": [
+            "Decline in international shipping",
+            "Rapid advancements in information technology, telecommunications, and transport",
+            "Complete cessation of cross-border trade",
+            "Elimination of global supply chains"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Technological advancements in transport and telecommunications have accelerated global integration.",
+          "solutionZh": "運輸與電信領域的科技進步加速了全球一體化。"
+        },
+        {
+          "qId": "csd-6-q2",
+          "difficulty": "Medium",
+          "questionEn": "Which of the following is an example of a transboundary environmental challenge requiring global cooperation?",
+          "questionZh": "下列哪項是需要全球合作的跨國環境挑戰例子？",
+          "options": [
+            "Municipal waste collection in a single neighborhood",
+            "Global climate change and greenhouse gas emissions",
+            "Paving a local district road",
+            "Building a private residential garden"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Climate change is a global issue transcending national borders, requiring multilateral action.",
+          "solutionZh": "氣候變化是超越國界的全球議題，需要多邊行動。"
+        },
+        {
+          "qId": "csd-6-q3",
+          "difficulty": "Medium",
+          "questionEn": "What is a major function of multilateral organizations such as the World Health Organization (WHO) during a global health crisis?",
+          "questionZh": "在環球衛生危機期間，世界衛生組織（WHO）等多邊組織的主要功能是什麼？",
+          "options": [
+            "To impose domestic tariffs on all member states",
+            "To support international health coordination, share guidance and promote cooperation among countries",
+            "To manage national police forces",
+            "To regulate local housing markets worldwide"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "The WHO Constitution sets the Organization’s objective as attaining the highest possible level of health for all peoples and provides for international cooperation. In a health emergency, coordination and sharing public-health guidance are relevant roles; national authorities retain their own responsibilities.",
+          "solutionZh": "《世界衛生組織組織法》訂明其目標為促進全人類達致盡可能高的健康水平，並確立國際合作。在公共衛生危機中，協調及分享公共衛生指引是相關工作；各國仍須履行本身的責任。"
+        },
+        {
+          "qId": "csd-6-q4",
+          "difficulty": "Hard",
+          "questionEn": "When evaluating global economic interdependence, what does the phenomenon of 'supply chain vulnerability' signify?",
+          "questionZh": "在評估全球經濟相互依存時，「供應鏈脆弱性」這一現象意味著什麼？",
+          "options": [
+            "That every country is completely self-sufficient in all goods.",
+            "That a disruption in one part of the world (due to pandemics or trade disputes) can cascade globally, affecting manufacturing and prices everywhere.",
+            "That international trade has zero impact on consumer prices.",
+            "That maritime transport is no longer utilized."
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Interdependence means localized disruptions can cause widespread ripple effects across global supply chains.",
+          "solutionZh": "相互依存意味著局部地區的干擾會在全球供應鏈引發廣泛的連鎖反應。"
+        },
+        {
+          "qId": "csd-6-q5",
+          "difficulty": "Hard",
+          "questionEn": "Which approach represents evidence-based reasoning when addressing global climate change commitments?",
+          "questionZh": "在應對全球氣候變化承諾時，哪種方法體現了實證推理？",
+          "options": [
+            "Ignoring scientific climate data and relying purely on emotional claims.",
+            "Analyzing scientific emissions data, assessing technological feasibility of renewable energy, and balancing economic costs with ecological preservation.",
+            "Stopping all industrial production immediately without alternative plans.",
+            "Assuming environmental degradation corrects itself without human intervention."
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Evidence-based reasoning integrates scientific data, technological feasibility, and socioeconomic impacts.",
+          "solutionZh": "實證推理綜合了科學數據、技術可行性及社會經濟影響。"
+        }
+      ]
+    },
+    {
+      "topicId": "csd-7",
+      "titleEn": "Reading and Interpreting Data",
+      "titleZh": "閱讀與詮釋數據",
+      "notesEn": "Data literacy is an essential competency in Citizenship and Social Development, enabling students to critically read, interpret, and analyze various forms of information, including written texts, statistical charts, tables, maps, and images. In data-response assessments, students must accurately extract quantitative trends, compare variables, and synthesize qualitative information to answer complex questions. Interpreting data requires a rigorous methodology: first, identifying the source, author, date, and context of the data; second, observing patterns, anomalies, or correlations in graphs and tables; third, evaluating the credibility and potential bias of textual or visual sources; and fourth, connecting data findings to broader socio-political or economic concepts. Students must learn to distinguish between correlation and causation, recognizing that two variables moving together do not necessarily mean one causes the other. Furthermore, learners should be cautious when examining distorted map projections, truncated chart axes, or misleading percentages. By mastering data interpretation, students cultivate critical thinking, avoiding unverified assertions and developing evidence-based conclusions essential for informed civic participation. Start by checking a chart’s title, units, categories, time period and source. Describe a pattern with accurate comparisons, then distinguish observation from explanation: data may show a change without establishing its cause. Quote values only as shown, note missing context, and use evidence to support rather than replace reasoning.",
+      "notesZh": "數據素養是公民與社會發展科的核心能力，使學生能夠批判性地閱讀、詮釋及分析各種形式的信息，包括文本、統計圖表、表格、地圖及圖像。在數據應答評估中，學生必須準確提取量化趨勢、比較變量並綜合質性信息以回答複雜問題。詮釋數據需要嚴謹的方法：首先，識別數據的來源、作者、日期及背景；其次，觀察圖表中的規律、異常或相關性；第三，評估文本或視覺來源的可信度與潛在偏見；第四，將數據發現與更廣泛的社會政治或經濟概念聯繫起來。學生必須學會區分相關性與因果關係，體認到兩個共同變動的變量並不必然構成因果關係。此外，學習者在檢視變形的地圖投影、截斷的圖表軸線或具誤導性的百分比時應保持謹慎。透過掌握數據詮釋，學生能培養批判性思維，避免未經證實的斷言，並建立知情公民參與不可或缺的基於證據的結論。 閱讀圖表前先核對標題、單位、分類、時段和來源。準確比較並描述趨勢後，要分辨觀察與解釋：數據顯示變化，未必能證明其成因。引用數值時須按資料呈現，留意欠缺的背景，並以證據支持而非取代推理。",
+      "formulas": [],
+      "examTipsEn": [
+        "Always check chart axes, units, and source notes before drawing conclusions.",
+        "Distinguish clearly between correlation and causation in statistical data.",
+        "Synthesize both visual/statistical data and textual information in your answers."
+      ],
+      "examTipsZh": [
+        "在得出結論之前，務必檢查圖表坐標軸、單位及來源備註。",
+        "在統計數據中清晰區分相關性與因果關係。",
+        "在答案中綜合視覺/統計數據與文本信息。"
+      ],
+      "questions": [
+        {
+          "qId": "csd-7-q1",
+          "difficulty": "Easy",
+          "questionEn": "When first examining a statistical chart in a data-response question, what should a student check immediately?",
+          "questionZh": "在數據應答題中初次檢視統計圖表時，學生應立即檢查什麼？",
+          "options": [
+            "The artistic decoration of the page",
+            "The chart title, axis labels, units of measurement, and data source",
+            "The personal opinions of the test designer",
+            "The color scheme used for the background"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Checking titles, labels, units, and sources is essential for accurate data comprehension.",
+          "solutionZh": "檢查標題、標籤、單位及來源對準確理解數據至關重要。"
+        },
+        {
+          "qId": "csd-7-q2",
+          "difficulty": "Medium",
+          "questionEn": "What does it mean when two variables show a strong statistical correlation in a scatter plot?",
+          "questionZh": "當散點圖中的兩個變量顯示出強烈的統計相關性時，這代表什麼？",
+          "options": [
+            "That variable A definitely causes variable B in every case.",
+            "That the variables tend to vary together in the observed data; this association alone does not establish causation.",
+            "That the data collection was flawed and must be discarded.",
+            "That no association exists between the variables."
+          ],
+          "correctIndex": 1,
+          "solutionEn": "A strong correlation indicates that the two variables tend to vary together in the observed data. It does not, by itself, show that one causes the other; further evidence and analysis are needed.",
+          "solutionZh": "強相關表示在觀察數據中兩個變數傾向共同變動；單憑相關性不能證明一者造成另一者，仍須進一步證據與分析。"
+        },
+        {
+          "qId": "csd-7-q3",
+          "difficulty": "Medium",
+          "questionEn": "Which of the following practices represents a potential distortion in data presentation?",
+          "questionZh": "下列哪項做法體現了數據呈現在潛在上的扭曲？",
+          "options": [
+            "Using a standard linear scale with fully labeled axes",
+            "Truncating the vertical axis of a bar chart to exaggerate minor differences",
+            "Citing official government census data",
+            "Providing a clear data source citation"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Truncating axes can visually exaggerate small changes, misleading the reader.",
+          "solutionZh": "截斷坐標軸會在視覺上誇大微小的變化，誤導讀者。"
+        },
+        {
+          "qId": "csd-7-q4",
+          "difficulty": "Hard",
+          "questionEn": "When evaluating a political cartoon or image source, what is the correct analytical approach?",
+          "questionZh": "在評估政治漫畫或圖像來源時，正確的分析方法是什麼？",
+          "options": [
+            "Accepting the cartoon's exaggerated message as absolute historical fact.",
+            "Analyzing symbols, context, author perspective, and intended message while distinguishing satire from verifiable data.",
+            "Ignoring the visual details entirely.",
+            "Treating all cartoons as neutral, unbiased statistical summaries."
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Cartoons use satire and symbolism, requiring analysis of context and perspective rather than literal factual acceptance.",
+          "solutionZh": "漫畫運用諷刺與象徵手法，需要分析其背景與視角，而非照字面接受為事實。"
+        },
+        {
+          "qId": "csd-7-q5",
+          "difficulty": "Hard",
+          "questionEn": "How should a student synthesize conflicting information from two different text sources in an exam task?",
+          "questionZh": "學生在考試任務中應如何綜合來自兩個不同文本來源的衝突信息？",
+          "options": [
+            "Randomly pick one source and ignore the other.",
+            "Examine the credibility, evidence, and underlying assumptions of both sources, identify points of divergence, and construct a balanced conclusion.",
+            "Conclude that all written text is entirely false.",
+            "Assume the longer text is always correct."
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Synthesizing conflicting sources involves evaluating credibility and evidence to build a balanced, reasoned analysis.",
+          "solutionZh": "綜合衝突來源涉及評估可信度與證據，以建立平衡且具理據的分析。"
+        }
+      ]
+    },
+    {
+      "topicId": "csd-8",
+      "titleEn": "Multiple Perspectives, Values and Reasoned Judgement",
+      "titleZh": "多角度思考、價值觀與理性判斷",
+      "notesEn": "Complex social, economic, and political issues rarely have simple, single-answer solutions. Developing multiple perspectives is a core objective of Citizenship and Social Development, encouraging students to examine issues from various viewpoints—such as economic, social, environmental, historical, and ethical dimensions. Formulating a reasoned judgement requires more than expressing personal opinions; it demands a structured, evidence-based process. Students must first identify the core issue, gather verifiable facts, analyze arguments from different stakeholders, weigh competing values (such as economic development versus environmental conservation), and construct a coherent, logical conclusion supported by reliable evidence. In this process, learners must distinguish clearly between factual statements, which can be verified empirically, and value judgements, which are based on personal beliefs, ethics, or societal norms. Furthermore, students are expected to offer constructive, realistic, and evidence-based suggestions when proposing solutions to public policy problems. By avoiding bias, emotional rhetoric, and unsupported generalizations, students cultivate intellectual maturity and civic responsibility. A balanced judgement need not treat every claim as equally supported. Identify stakeholders, compare their interests, test claims against evidence, and state the criteria used. A suggestion should be feasible, linked to the issue, and identify who could act. Explain limitations or trade-offs so the conclusion is reasoned rather than one-sided.",
+      "notesZh": "複雜的社會、經濟及政治議題很少只有簡單或單一的答案。培養多角度思考是公民與社會發展科的核心目標，鼓勵學生從經濟、社會、環境、歷史及倫理等多個維度審視議題。作出理性判斷不僅需要表達個人意見，更需要一個結構化且建基於證據的過程。學生必須首先識別核心議題、收集可信事實、分析不同持份者的論點、權衡相互競逐的價值觀（例如經濟發展與環境保育），並建構出得到可靠證據支持的連貫邏輯結論。在此過程中，學習者必須清楚區分可透過實證核實的事實陳述，以及基於個人信念、倫理或社會規範的價值觀判斷。此外，學生在提出公共政策問題的解決方案時，預期須提供建設性、切實可行且建基於證據的建議。透過避免偏見、情緒化修辭及毫無根據的概括，學生得以培養思想成熟度與公民責任感。 持平判斷不代表所有主張都同樣有根據。先辨認持份者和比較其利益，再用證據檢驗主張，並說明判斷準則。建議應切實可行、針對問題，亦要指出誰可採取行動。交代限制或取捨，結論才有理據而非流於片面。",
+      "formulas": [],
+      "examTipsEn": [
+        "Structure long answers by addressing multiple perspectives (e.g., economic vs. social impacts).",
+        "Clearly separate facts from value judgements in your line of argument.",
+        "Ensure proposed suggestions are practical, realistic, and supported by evidence."
+      ],
+      "examTipsZh": [
+        "透過涵蓋多個視角（例如經濟與社會影響）來組織長答題的結構。",
+        "在論證過程中清晰劃分事實與價值判斷。",
+        "確保提出的建議切實可行並有證據支持。"
+      ],
+      "questions": [
+        {
+          "qId": "csd-8-q1",
+          "difficulty": "Easy",
+          "questionEn": "What does 'multiple perspectives' mean when analyzing a social issue?",
+          "questionZh": "在分析社會議題時，「多角度思考」代表什麼？",
+          "options": [
+            "Looking at the issue from only one preferred political viewpoint",
+            "Examining the issue from various dimensions such as economic, social, environmental, and ethical aspects",
+            "Ignoring all expert opinions in favor of guesswork",
+            "Accepting the first headline read in the media"
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Multiple perspectives involve examining an issue across different dimensions and stakeholder viewpoints.",
+          "solutionZh": "多角度思考涉及從不同維度及持份者觀點審視議題。"
+        },
+        {
+          "qId": "csd-8-q2",
+          "difficulty": "Medium",
+          "questionEn": "Which of the following best distinguishes a factual statement from a value judgement?",
+          "questionZh": "下列哪項最能區分事實陳述與價值判斷？",
+          "options": [
+            "Factual statements express personal feelings, while value judgements can be verified empirically.",
+            "Factual statements can be verified objectively by empirical evidence, whereas value judgements reflect subjective beliefs, ethics, or opinions.",
+            "Factual statements are always biased, while value judgements are scientifically proven.",
+            "There is no difference between facts and values in social science."
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Facts are verifiable empirical statements, while value judgements are subjective evaluations or beliefs.",
+          "solutionZh": "事實是可核實的實證陳述，而價值判斷則是主觀的評價或信念。"
+        },
+        {
+          "qId": "csd-8-q3",
+          "difficulty": "Medium",
+          "questionEn": "When evaluating a policy proposal regarding land reclamation for housing, what does a balanced reasoned judgement require?",
+          "questionZh": "在評估一項有關填海造地以興建房屋的政策建議時，平衡的理性判斷需要什麼？",
+          "options": [
+            "Focusing solely on housing construction speed while ignoring marine ecology.",
+            "Weighing housing supply benefits against ecological impacts, financial costs, and community needs.",
+            "Rejecting all housing development projects completely.",
+            "Relying exclusively on emotional slogans."
+          ],
+          "correctIndex": 1,
+          "solutionEn": "A reasoned judgement weighs competing interests such as housing needs and environmental conservation.",
+          "solutionZh": "理性判斷權衡了諸如房屋需求與環境保育等互相競逐的利益。"
+        },
+        {
+          "qId": "csd-8-q4",
+          "difficulty": "Hard",
+          "questionEn": "Why is it important to avoid unsupported generalizations when writing an essay in Citizenship and Social Development?",
+          "questionZh": "為什麼在公民與社會發展科的論述題中避免毫無根據的概括十分重要？",
+          "options": [
+            "Because generalizations make essays longer without adding content.",
+            "Because unsupported generalizations undermine the credibility of arguments and lack logical or empirical backing.",
+            "Because examiners prefer essays with zero arguments.",
+            "Because generalizations are prohibited by law."
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Unsupported generalizations weaken arguments due to a lack of logical and empirical evidence.",
+          "solutionZh": "毫無根據的概括因缺乏邏輯與實證支持而削弱了論點。"
+        },
+        {
+          "qId": "csd-8-q5",
+          "difficulty": "Hard",
+          "questionEn": "When proposing suggestions to solve a public health crisis, what criteria should the recommendations meet?",
+          "questionZh": "在提出解決公共衛生危機的建議時，建議應符合什麼標準？",
+          "options": [
+            "They should be completely unrealistic and impossible to implement.",
+            "They must be constructive, feasible, cost-effective, and supported by empirical public health data.",
+            "They should rely purely on unverified rumors.",
+            "They must ignore government guidelines entirely."
+          ],
+          "correctIndex": 1,
+          "solutionEn": "Good policy suggestions must be practical, feasible, and backed by empirical evidence.",
+          "solutionZh": "良好的政策建議必須具切實可行性並獲得實證支持。"
+        }
+      ]
+    }
+  ]
+}
