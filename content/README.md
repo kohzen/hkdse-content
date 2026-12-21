@@ -1,6 +1,6 @@
 # DSE Arena question data, version 1
 
-`content_v1/` is an additive, reviewable question-data layout. The app consumes it through the Base44 Admin manifest and subject URLs after the repository change lands on `main`; no app code is changed here. Legacy `content/` files remain intact for rollback.
+`content/` is the active versioned question-data layout used by DSE Arena through the Base44 Admin manifest and subject URLs. The former legacy `content/` directory is preserved unchanged as `content_old/` for rollback; those files were moved, not edited.
 
 ## Separate authored questions from generation blueprints
 
@@ -12,7 +12,7 @@
 - `index.json` follows the subject-manifest shape required by Base44 Admin and points to the v1 bank copies.
 - `scripts/validate_content_v1.py` checks JSON, schema conformance, manifest entries, IDs, topic links, bank copy fidelity, and bilingual fields.
 
-The current bank is retained at its original `content/` paths as well as copied here. All nine subject files were copied without transformation. Their total is 448 question records when counting the consolidated M2 file and the overlapping Form 4/Form 5 files. M2 has 104 question IDs repeated across files: 103 are object-identical, while `m2-12-q7` has differing answer-index and solution fields in the Form 5 and consolidated legacy records. The validator reports this unchanged source discrepancy as a warning; see `migrations/v1.md`. Do not deduplicate or re-key these records as part of this migration.
+The legacy bank is preserved at its new `content_old/` paths. All nine active bank files are byte-for-byte identical to those legacy sources. Their total is 448 question records when counting the consolidated M2 file and the overlapping Form 4/Form 5 files. M2 has 104 question IDs repeated across files: 103 are object-identical, while `m2-12-q7` has differing answer-index and solution fields in the Form 5 and consolidated legacy records. The validator reports this unchanged source discrepancy as a warning; see `migrations/v1.md`. Do not deduplicate or re-key these records as part of this migration.
 
 The legacy combined file has eight blueprint records. Seven are represented as active v1 blueprints: one Chemistry, two Physics, two compulsory Mathematics and two M2. The legacy Chemistry atomic-radius objective is withheld because the cited official guide does not support the stated trend and mechanism; see `migrations/atomic-radius-review.md`. Other source topics remain unmapped. A topic is not covered by a blueprint merely because its title appears in the bank. Add coverage only after review against the cited official curriculum guide.
 
@@ -41,8 +41,8 @@ For any prompt that uses a blueprint, require the generator to:
 From the repository root:
 
 ```sh
-python3 -m pip install -r content_v1/requirements-dev.txt
-python3 content_v1/scripts/validate_content_v1.py
+python3 -m pip install -r content/requirements-dev.txt
+python3 content/scripts/validate_content_v1.py
 ```
 
 The validator is intentionally read-only. It reports failures and any documented legacy-data warning; it never edits files. A warning is not a bank correction or semantic review.
@@ -57,10 +57,9 @@ Review stable IDs and topic links first. Then verify the cited curriculum sectio
 
 ## Compatibility and legacy references
 
-`content_v1/index.json` uses the Admin-required `{ "subjects": [{ "id", "nameEn", "nameZh", "category", "cdnUrl" }] }` shape and points at all nine v1 bank files. As part of rollout, set the Base44 Admin master manifest URL to this file and switch each existing subject source to its matching URL in the manifest. The old `content/index.json` remains unchanged with its legacy shape and absent-file references; it is retained only as a rollback source and is no longer the intended live manifest.
+`content/index.json` is the live Admin-compatible manifest with `{ "subjects": [{ "id", "nameEn", "nameZh", "category", "cdnUrl" }] }` and points at all nine active bank files. Base44 Admin now uses this manifest and the corresponding URLs. `content_old/index.json` and the other legacy files are retained byte-for-byte as rollback/archive data; the old manifest shape is not the live manifest.
 
-The repository uses `subjectId: "phys"` in the Physics bank, while the Admin subject ID is `"phy"`. The manifest preserves both values exactly as expected by the existing app. Do not normalize them without a separately reviewed compatibility decision.
-
+The Physics bank uses `subjectId: "phys"`, while the Admin subject ID is `"phy"`. The manifest preserves both values as expected by the existing app. Do not normalize them without a separately reviewed compatibility decision.
 ## Official curriculum guides used for mapped blueprints
 
 - Chemistry: Education Bureau, *Chemistry Curriculum and Assessment Guide (Secondary 4–6)*, 2007, updated June 2018: <https://www.edb.gov.hk/attachment/en/curriculum-development/kla/science-edu/Chem_C_and_A_Guide_updated_Eng_22082018.pdf>

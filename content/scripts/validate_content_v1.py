@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Read-only checks for the additive DSE Arena content_v1 tree."""
+"""Read-only checks for the additive DSE Arena content tree."""
 from __future__ import annotations
 
 import collections
@@ -12,34 +12,34 @@ from urllib.parse import urlparse
 try:
     from jsonschema import Draft202012Validator
 except ImportError as exc:
-    raise SystemExit("Missing dependency. Install with: python3 -m pip install -r content_v1/requirements-dev.txt") from exc
+    raise SystemExit("Missing dependency. Install with: python3 -m pip install -r content/requirements-dev.txt") from exc
 
 ROOT = Path(__file__).resolve().parents[2]
-V1 = ROOT / "content_v1"
-BLUEPRINT_SCHEMA_PATH = V1 / "schema/question-blueprint.schema.json"
-GENERATED_SCHEMA_PATH = V1 / "schema/generated-question.schema.json"
+CONTENT = ROOT / "content"
+BLUEPRINT_SCHEMA_PATH = CONTENT / "schema/question-blueprint.schema.json"
+GENERATED_SCHEMA_PATH = CONTENT / "schema/generated-question.schema.json"
 
 BANK_COPY_MAP = {
-    "content/chemistry_f4.json": "content_v1/bank/chemistry/form-4.json",
-    "content/physics_f4.json": "content_v1/bank/physics/form-4.json",
-    "content/biology_f4.json": "content_v1/bank/biology/form-4.json",
-    "content/math_f4.json": "content_v1/bank/mathematics-compulsory/form-4.json",
-    "content/chi_f4.json": "content_v1/bank/chinese-language/form-4.json",
-    "content/csd_f4.json": "content_v1/bank/citizenship-social-development/form-4.json",
-    "content/m2_f4.json": "content_v1/bank/m2/form-4.json",
-    "content/m2_f5.json": "content_v1/bank/m2/form-5.json",
-    "content/M2.json": "content_v1/bank/m2/form-6.json",
+    "content_old/chemistry_f4.json": "content/bank/chemistry/form-4.json",
+    "content_old/physics_f4.json": "content/bank/physics/form-4.json",
+    "content_old/biology_f4.json": "content/bank/biology/form-4.json",
+    "content_old/math_f4.json": "content/bank/mathematics-compulsory/form-4.json",
+    "content_old/chi_f4.json": "content/bank/chinese-language/form-4.json",
+    "content_old/csd_f4.json": "content/bank/citizenship-social-development/form-4.json",
+    "content_old/m2_f4.json": "content/bank/m2/form-4.json",
+    "content_old/m2_f5.json": "content/bank/m2/form-5.json",
+    "content_old/M2.json": "content/bank/m2/form-6.json",
 }
 MANIFEST_BANK_PATHS = {
-    "chem": ("content_v1/bank/chemistry/form-4.json", "chem", "elective"),
-    "phy": ("content_v1/bank/physics/form-4.json", "phys", "elective"),
-    "bio": ("content_v1/bank/biology/form-4.json", "bio", "elective"),
-    "math": ("content_v1/bank/mathematics-compulsory/form-4.json", "math", "core"),
-    "m2": ("content_v1/bank/m2/form-4.json", "m2", "elective"),
-    "chi": ("content_v1/bank/chinese-language/form-4.json", "chi", "core"),
-    "csd": ("content_v1/bank/citizenship-social-development/form-4.json", "csd", "core"),
-    "m2f5": ("content_v1/bank/m2/form-5.json", "m2", "elective"),
-    "m2f6": ("content_v1/bank/m2/form-6.json", "m2", "elective"),
+    "chem": ("content/bank/chemistry/form-4.json", "chem", "elective"),
+    "phy": ("content/bank/physics/form-4.json", "phys", "elective"),
+    "bio": ("content/bank/biology/form-4.json", "bio", "elective"),
+    "math": ("content/bank/mathematics-compulsory/form-4.json", "math", "core"),
+    "m2": ("content/bank/m2/form-4.json", "m2", "elective"),
+    "chi": ("content/bank/chinese-language/form-4.json", "chi", "core"),
+    "csd": ("content/bank/citizenship-social-development/form-4.json", "csd", "core"),
+    "m2f5": ("content/bank/m2/form-5.json", "m2", "elective"),
+    "m2f6": ("content/bank/m2/form-6.json", "m2", "elective"),
 }
 SUBJECT_DIRS = {
     "chem": "chemistry",
@@ -51,7 +51,7 @@ SUBJECT_DIRS = {
     "m2": "m2",
 }
 
-# Known source discrepancy retained byte-for-byte in both bank copies; see migrations/v1.md.
+# Known source discrepancy retained byte-for-byte in legacy and active bank copies; see migrations/v1.md.
 KNOWN_CROSS_FILE_DISCREPANCIES = {
     "m2-12-q7": {"correctIndex", "solutionEn", "solutionZh"},
 }
@@ -88,13 +88,13 @@ blueprint_schema = schema_at(BLUEPRINT_SCHEMA_PATH)
 generated_schema = schema_at(GENERATED_SCHEMA_PATH)
 
 # Validate the Base44 Admin manifest shape and every app-facing URL against the new bank.
-manifest = load_json(V1 / "index.json")
+manifest = load_json(CONTENT / "index.json")
 if not isinstance(manifest, dict) or set(manifest) != {"subjects"} or not isinstance(manifest.get("subjects"), list):
-    fail("content_v1/index.json: expected an object with only a subjects array")
+    fail("content/index.json: expected an object with only a subjects array")
 else:
     manifest_ids: list[str] = []
     for index, entry in enumerate(manifest["subjects"]):
-        where = f"content_v1/index.json:subjects[{index}]"
+        where = f"content/index.json:subjects[{index}]"
         if not isinstance(entry, dict) or set(entry) != {"id", "nameEn", "nameZh", "category", "cdnUrl"}:
             fail(f"{where}: expected exactly id, nameEn, nameZh, category, and cdnUrl")
             continue
@@ -119,11 +119,11 @@ else:
         elif bank_data.get("subjectId") != bank_subject_id:
             fail(f"{where}: bank subjectId {bank_data.get('subjectId')!r} does not match expected {bank_subject_id!r}")
     if manifest_ids != list(MANIFEST_BANK_PATHS):
-        fail("content_v1/index.json: subject IDs or order differ from the current Admin configuration")
+        fail("content/index.json: subject IDs or order differ from the current Admin configuration")
     if len(manifest["subjects"]) == len(MANIFEST_BANK_PATHS):
         checks["manifest subject entries"] += len(manifest["subjects"])
     if len(manifest_ids) != len(set(manifest_ids)):
-        fail("content_v1/index.json: duplicate subject IDs")
+        fail("content/index.json: duplicate subject IDs")
 
 # Preserve every legacy file byte-for-byte in the new bank.
 legacy_qids: dict[str, list[tuple[str, dict]]] = collections.defaultdict(list)
@@ -195,7 +195,7 @@ for qid, records in legacy_qids.items():
         elif KNOWN_CROSS_FILE_DISCREPANCIES.get(qid) == differing_fields:
             warnings.append(
                 f"Known legacy duplicate discrepancy {qid}: differing fields {', '.join(sorted(differing_fields))}; "
-                "preserved unchanged in source and v1 copies; see migrations/v1.md"
+                "preserved unchanged in legacy and active copies; see migrations/v1.md"
             )
         else:
             fail(f"Repeated question ID has unexpected conflicting topic/content: {qid} ({', '.join(sorted(differing_fields))})")
@@ -203,7 +203,7 @@ checks["cross-file repeated question IDs"] = repeated_qids
 checks["exact cross-file duplicate question objects"] = exact_duplicate_objects
 
 # Validate the per-topic blueprint objects and their bank path references.
-blueprint_paths = sorted((V1 / "blueprints/v1").rglob("*.json"))
+blueprint_paths = sorted((CONTENT / "blueprints/v1").rglob("*.json"))
 blueprint_ids: list[str] = []
 for path in blueprint_paths:
     data = load_json(path)
@@ -224,12 +224,12 @@ for path in blueprint_paths:
         fail(f"{path.relative_to(ROOT)}: unsupported subjectId {subject_id!r}")
         continue
     expected_parent = Path(SUBJECT_DIRS[subject_id]) / f"form-{form}"
-    if not path.parent.relative_to(V1 / "blueprints/v1").as_posix() == expected_parent.as_posix():
+    if not path.parent.relative_to(CONTENT / "blueprints/v1").as_posix() == expected_parent.as_posix():
         fail(f"{path.relative_to(ROOT)}: path does not agree with subjectId/form {subject_id}/{form}")
     if subject_id == "m2":
-        bank_rel = f"content_v1/bank/m2/form-{form}.json"
+        bank_rel = f"content/bank/m2/form-{form}.json"
     else:
-        bank_rel = f"content_v1/bank/{SUBJECT_DIRS[subject_id]}/form-{form}.json"
+        bank_rel = f"content/bank/{SUBJECT_DIRS[subject_id]}/form-{form}.json"
     bank_path = ROOT / bank_rel
     bank = load_json(bank_path) if bank_path.is_file() else None
     if bank is None:
