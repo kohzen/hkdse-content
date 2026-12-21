@@ -1,6 +1,6 @@
 # DSE Arena question data, version 1
 
-`content_v1/` is an additive, reviewable question-data layout. The live app still reads the legacy files under `content/`. This directory is not wired into the app, and these changes do not alter app configuration or deployment.
+`content_v1/` is an additive, reviewable question-data layout. The app consumes it through the Base44 Admin manifest and subject URLs after the repository change lands on `main`; no app code is changed here. Legacy `content/` files remain intact for rollback.
 
 ## Separate authored questions from generation blueprints
 
@@ -9,7 +9,8 @@
 - `schema/question-blueprint.schema.json` validates blueprints.
 - `schema/generated-question.schema.json` validates a generated-question payload. It does not identify the model or provider that produced an item. Runtime provenance belongs in server-side logs, not repository fields.
 - `migrations/v1.md` records old-to-new paths, field mappings, compatibility notes and unresolved coverage.
-- `scripts/validate_content_v1.py` checks JSON, schema conformance, IDs, topic links, bank copy fidelity, and bilingual fields.
+- `index.json` follows the subject-manifest shape required by Base44 Admin and points to the v1 bank copies.
+- `scripts/validate_content_v1.py` checks JSON, schema conformance, manifest entries, IDs, topic links, bank copy fidelity, and bilingual fields.
 
 The current bank is retained at its original `content/` paths as well as copied here. All nine subject files were copied without transformation. Their total is 448 question records when counting the consolidated M2 file and the overlapping Form 4/Form 5 files. M2 has 104 question IDs repeated across files: 103 are object-identical, while `m2-12-q7` has differing answer-index and solution fields in the Form 5 and consolidated legacy records. The validator reports this unchanged source discrepancy as a warning; see `migrations/v1.md`. Do not deduplicate or re-key these records as part of this migration.
 
@@ -56,9 +57,9 @@ Review stable IDs and topic links first. Then verify the cited curriculum sectio
 
 ## Compatibility and legacy references
 
-The configured app continues to reference `content/index.json` and legacy subject file URLs. `content_v1/` is not a replacement manifest and does not change those URLs. The current `content/index.json` has a different field shape from the manifest shape described by the Admin page and points at several filenames not present in `content/`. This remains an existing compatibility risk, documented in `migrations/v1.md`; fixing it requires a separate app-side review and is outside this change.
+`content_v1/index.json` uses the Admin-required `{ "subjects": [{ "id", "nameEn", "nameZh", "category", "cdnUrl" }] }` shape and points at all nine v1 bank files. As part of rollout, set the Base44 Admin master manifest URL to this file and switch each existing subject source to its matching URL in the manifest. The old `content/index.json` remains unchanged with its legacy shape and absent-file references; it is retained only as a rollback source and is no longer the intended live manifest.
 
-The repository uses `subjectId: "phys"` in `content/physics_f4.json`, while the Admin subject configuration displayed during inspection uses `"phy"`. Both spellings are preserved here. Do not normalize them without a separately reviewed compatibility decision.
+The repository uses `subjectId: "phys"` in the Physics bank, while the Admin subject ID is `"phy"`. The manifest preserves both values exactly as expected by the existing app. Do not normalize them without a separately reviewed compatibility decision.
 
 ## Official curriculum guides used for mapped blueprints
 

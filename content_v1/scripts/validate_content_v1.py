@@ -30,6 +30,17 @@ BANK_COPY_MAP = {
     "content/m2_f5.json": "content_v1/bank/m2/form-5.json",
     "content/M2.json": "content_v1/bank/m2/form-6.json",
 }
+MANIFEST_BANK_PATHS = {
+    "chem": ("content_v1/bank/chemistry/form-4.json", "chem", "elective"),
+    "phy": ("content_v1/bank/physics/form-4.json", "phys", "elective"),
+    "bio": ("content_v1/bank/biology/form-4.json", "bio", "elective"),
+    "math": ("content_v1/bank/mathematics-compulsory/form-4.json", "math", "core"),
+    "m2": ("content_v1/bank/m2/form-4.json", "m2", "elective"),
+    "chi": ("content_v1/bank/chinese-language/form-4.json", "chi", "core"),
+    "csd": ("content_v1/bank/citizenship-social-development/form-4.json", "csd", "core"),
+    "m2f5": ("content_v1/bank/m2/form-5.json", "m2", "elective"),
+    "m2f6": ("content_v1/bank/m2/form-6.json", "m2", "elective"),
+}
 SUBJECT_DIRS = {
     "chem": "chemistry",
     "phys": "physics",
@@ -75,6 +86,44 @@ def schema_at(path: Path):
 
 blueprint_schema = schema_at(BLUEPRINT_SCHEMA_PATH)
 generated_schema = schema_at(GENERATED_SCHEMA_PATH)
+
+# Validate the Base44 Admin manifest shape and every app-facing URL against the new bank.
+manifest = load_json(V1 / "index.json")
+if not isinstance(manifest, dict) or set(manifest) != {"subjects"} or not isinstance(manifest.get("subjects"), list):
+    fail("content_v1/index.json: expected an object with only a subjects array")
+else:
+    manifest_ids: list[str] = []
+    for index, entry in enumerate(manifest["subjects"]):
+        where = f"content_v1/index.json:subjects[{index}]"
+        if not isinstance(entry, dict) or set(entry) != {"id", "nameEn", "nameZh", "category", "cdnUrl"}:
+            fail(f"{where}: expected exactly id, nameEn, nameZh, category, and cdnUrl")
+            continue
+        subject_id = entry.get("id")
+        if not isinstance(subject_id, str) or subject_id not in MANIFEST_BANK_PATHS:
+            fail(f"{where}: unsupported subject id {subject_id!r}")
+            continue
+        manifest_ids.append(subject_id)
+        for name_field in ("nameEn", "nameZh"):
+            if not isinstance(entry.get(name_field), str) or not entry[name_field].strip():
+                fail(f"{where}: {name_field} must be a non-empty string")
+        bank_rel, bank_subject_id, category = MANIFEST_BANK_PATHS[subject_id]
+        if entry.get("category") != category:
+            fail(f"{where}: category must remain {category!r} for current app subject {subject_id!r}")
+        url = entry.get("cdnUrl", "")
+        parsed = urlparse(url) if isinstance(url, str) else None
+        if parsed is None or parsed.hostname != "cdn.jsdelivr.net" or not parsed.path.endswith("/" + bank_rel):
+            fail(f"{where}: cdnUrl must point to {bank_rel} on cdn.jsdelivr.net")
+        bank_data = load_json(ROOT / bank_rel) if (ROOT / bank_rel).is_file() else None
+        if bank_data is None:
+            fail(f"{where}: referenced bank file is missing: {bank_rel}")
+        elif bank_data.get("subjectId") != bank_subject_id:
+            fail(f"{where}: bank subjectId {bank_data.get('subjectId')!r} does not match expected {bank_subject_id!r}")
+    if manifest_ids != list(MANIFEST_BANK_PATHS):
+        fail("content_v1/index.json: subject IDs or order differ from the current Admin configuration")
+    if len(manifest["subjects"]) == len(MANIFEST_BANK_PATHS):
+        checks["manifest subject entries"] += len(manifest["subjects"])
+    if len(manifest_ids) != len(set(manifest_ids)):
+        fail("content_v1/index.json: duplicate subject IDs")
 
 # Preserve every legacy file byte-for-byte in the new bank.
 legacy_qids: dict[str, list[tuple[str, dict]]] = collections.defaultdict(list)
