@@ -1,42 +1,67 @@
-# DSE Arena question data, version 1
+# DSE Arena blueprint expansion guide
 
-`content/` is the active versioned question-data layout used by DSE Arena through the Base44 Admin manifest and subject URLs. The former legacy `content/` directory is preserved unchanged as `content_old/` for rollback; those files were moved, not edited.
+This guide explains how to add a question-generation blueprint to the active content repository. A blueprint is a specification for generating a family of questions; it is not a question, a bank record, or a generated output.
 
-## Separate authored questions from generation blueprints
+## Active layout
 
-- `bank/` holds byte-for-byte copies of human-authored question source files. Preserve their question IDs and content. Do not put generated outputs here.
-- `blueprints/v1/` holds instructions for generating a family of questions. A blueprint describes learning goals, constraints and variation dimensions. It is not a fixed question or question bank.
-- `schema/question-blueprint.schema.json` validates blueprints.
-- `schema/generated-question.schema.json` validates a generated-question payload. It does not identify the model or provider that produced an item. Runtime provenance belongs in server-side logs, not repository fields.
-- `migrations/v1.md` records old-to-new paths, field mappings, compatibility notes and unresolved coverage.
-- `index.json` follows the subject-manifest shape required by Base44 Admin and points to the v1 bank copies.
-- `scripts/validate_content_v1.py` checks JSON, schema conformance, manifest entries, IDs, topic links, bank copy fidelity, and bilingual fields.
+Keep new blueprints under the versioned active tree:
 
-The legacy bank is preserved at its new `content_old/` paths. All nine active bank files are byte-for-byte identical to those legacy sources. Their total is 448 question records when counting the consolidated M2 file and the overlapping Form 4/Form 5 files. M2 has 104 question IDs repeated across files: 103 are object-identical, while `m2-12-q7` has differing answer-index and solution fields in the Form 5 and consolidated legacy records. The validator reports this unchanged source discrepancy as a warning; see `migrations/v1.md`. Do not deduplicate or re-key these records as part of this migration.
+```text
+content/blueprints/v1/<subject-folder>/form-<4|5|6>/<topicId>.json
+```
 
-The legacy combined file has eight blueprint records. Seven are represented as active v1 blueprints: one Chemistry, two Physics, two compulsory Mathematics and two M2. The legacy Chemistry atomic-radius objective is withheld because the cited official guide does not support the stated trend and mechanism; see `migrations/atomic-radius-review.md`. Other source topics remain unmapped. A topic is not covered by a blueprint merely because its title appears in the bank. Add coverage only after review against the cited official curriculum guide.
+Use one JSON file per topic. The filename must exactly match the topic ID, including punctuation and hyphens. Examples already in the repository:
 
-## Generation guidance
+```text
+content/blueprints/v1/chemistry/form-4/chem-5.json
+content/blueprints/v1/physics/form-4/phys-3.json
+content/blueprints/v1/physics/form-4/phys-5.json
+content/blueprints/v1/mathematics-compulsory/form-4/math-1.json
+content/blueprints/v1/mathematics-compulsory/form-4/math-7.json
+content/blueprints/v1/m2/form-4/m2-1.json
+content/blueprints/v1/m2/form-4/m2-5.json
+```
 
-For any prompt that uses a blueprint, require the generator to:
+Do not add blueprints under `content/bank/` or `content_old/`. `content/bank/` contains authored questions; `content_old/` is the legacy archive. The active `content/index.json` manifest lists subject bank URLs, not blueprint URLs. Do not add a blueprint to the bank manifest as if it were a subject bank.
 
-1. Stay within the cited syllabus reference and measurable learning objective.
-2. Produce one defensible correct answer and a worked explanation.
-3. Use distractors tied to likely misconceptions, not arbitrary wrong answers.
-4. Vary context, values, representation or reasoning steps without changing the assessed objective.
-5. Produce English and Traditional Chinese with matching meaning, and preserve mathematical and scientific notation.
-6. Avoid copying blueprint examples or near-duplicate stems. Examples, if added, must be labelled human-reviewed and must never be copied verbatim.
-7. Return only fields in the generated-question schema. Do not add claims about Gemini or another provider; record model provenance in runtime logs.
+## Subject IDs and folders
 
-## Add a bank subject or topic
+App IDs, bank IDs, and directory names are not always identical. Keep the blueprint's `subjectId` consistent with the corresponding bank's `subjectId`, and use the repository folder convention:
 
-1. Add the authored source file under `bank/<subject-slug>/form-<n>.json` using the existing bank field names and stable IDs.
-2. Add the subject and topic identifiers to the migration inventory. Keep source IDs unchanged.
-3. Add a topic-specific blueprint only after confirming its subject ID, topic ID, form grouping and official syllabus section. Do not infer topics from a textbook title alone.
-4. Keep all files for that subject in the same folder. Do not combine a large subject into one blueprint file; use one JSON file per topic.
-5. Run the validation command and have a human review the syllabus mapping, bilingual meaning and pedagogical rules.
+| App/manifest ID | Bank/blueprint `subjectId` | Blueprint folder |
+| --- | --- | --- |
+| `chem` | `chem` | `chemistry` |
+| `phy` | `phys` | `physics` |
+| `bio` | `bio` | `biology` |
+| `math` | `math` | `mathematics-compulsory` |
+| `m2` | `m2` | `m2` |
 
-## Validate files
+Some manifest entries such as `m2f5` and `m2f6` refer to separate bank groupings, not new M2 subjects. Do not infer a blueprint's subject ID, form, or path from a manifest ID alone. Check the bank topic IDs, existing blueprint conventions, and the approved syllabus mapping. In particular, do not assume an M2 blueprint belongs under `form-5` merely because a bank URL is the Form 5 file.
+
+## Before writing a blueprint
+
+1. Confirm that the topic ID exists in the relevant active bank and record the canonical subject ID and intended form grouping.
+2. Verify the learning objective against the cited official Hong Kong curriculum guide and cite the exact unit/objective/page, not just the guide title. Do not infer curriculum coverage from a bank filename or topic title.
+3. Define the learning objective, concepts, cognitive demand, question format, and difficulty range precisely. Keep the task within the cited syllabus scope.
+4. Specify how a generated question should be varied without changing the assessed objective. Do not copy an existing bank stem or solution into the blueprint.
+5. Design plausible distractors around identifiable misconceptions and state how to check that exactly one option is correct.
+6. Require equivalent English and Traditional Chinese content (`en` and `zh-Hant`); preserve mathematical/scientific notation, units, signs, and indices.
+7. Do not put fixed generated questions or provider claims in a blueprint. Add examples only if they are genuinely human-reviewed and explicitly labelled as such.
+
+## Required schema and fields
+
+Every file must validate against `content/schema/question-blueprint.schema.json` (schema version `1.0.0`). The required top-level fields are:
+
+- `schemaVersion`, `blueprintId`, `subjectId`, `form`, `topicId`, `syllabusReference`
+- `learningObjectives`, `concepts`, `cognitiveDemand`, `formats`, `difficultyRange`
+- `stemRules`, `answerRequirements`, `distractorStrategies`, `variationDimensions`
+- `bilingualRequirements`, `validationRules`, `avoidPatterns`, `examples`
+
+The required bilingual settings are `requiredLanguages: ["en", "zh-Hant"]`, `meaningMustMatch: true`, and `preserveScientificNotation: true`. Keep `examples` as an empty array unless every example has been human-reviewed and includes the schema-required review label/status.
+
+The separate `content/schema/generated-question.schema.json` validates the payload returned by the question generator. Do not merge the generated-question shape into the blueprint or modify either schema casually. Schema changes require coordinated versioning and updates to the validator and migration notes.
+
+## Add and validate
 
 From the repository root:
 
@@ -45,25 +70,20 @@ python3 -m pip install -r content/requirements-dev.txt
 python3 content/scripts/validate_content_v1.py
 ```
 
-The validator is intentionally read-only. It reports failures and any documented legacy-data warning; it never edits files. A warning is not a bank correction or semantic review.
+Before considering a new blueprint complete, confirm that:
 
-## Version schema changes
+- JSON parses and the blueprint schema passes;
+- `blueprintId` is unique;
+- `subjectId`, `form`, and `topicId` match the intended bank topic and its grouping;
+- the official syllabus reference supports every objective and constraint;
+- both languages communicate the same task and preserve notation;
+- answer requirements, distractors, and validation rules make one defensible correct answer possible;
+- the app's blueprint resolver can discover this exact path for both a single-topic request and an all-topics request.
 
-Schema versions use semantic versioning. Use a patch version for clarifications that do not change valid data, a minor version for backward-compatible optional additions, and a major version when required fields or field meaning change. Keep old schema files available when old blueprints still use them. Update blueprint `schemaVersion`, migration notes and validators together.
+The validator is read-only; it reports results and does not edit files. Do not treat a validation pass as a substitute for subject-matter review.
 
-## Review a blueprint
+## How the app should discover blueprints
 
-Review stable IDs and topic links first. Then verify the cited curriculum section, objective scope, cognitive demand, question format and difficulty range. Check whether distractors reflect genuine misconceptions and whether variation preserves the objective. Review English and Traditional Chinese independently for equivalent meaning, including units, signs, symbols and scientific notation. Confirm that the record contains no fixed generated question and makes no unsupported provider-provenance claim.
+The Base44 app must read blueprint files from `content/blueprints/v1/`, not from the subject-bank manifest and not from the legacy flat `content_old/question_blueprints.json`. For a topic request, match the canonical subject ID, form grouping, and exact topic ID. For an all-topics request, enumerate the matching subject/form blueprint files and pass only validated matching blueprints to the generator. Cache repository tree metadata rather than fetching the full tree for every student request.
 
-## Compatibility and legacy references
-
-`content/index.json` is the live Admin-compatible manifest with `{ "subjects": [{ "id", "nameEn", "nameZh", "category", "cdnUrl" }] }` and points at all nine active bank files. Base44 Admin now uses this manifest and the corresponding URLs. `content_old/index.json` and the other legacy files are retained byte-for-byte as rollback/archive data; the old manifest shape is not the live manifest.
-
-The Physics bank uses `subjectId: "phys"`, while the Admin subject ID is `"phy"`. The manifest preserves both values as expected by the existing app. Do not normalize them without a separately reviewed compatibility decision.
-## Official curriculum guides used for mapped blueprints
-
-- Chemistry: Education Bureau, *Chemistry Curriculum and Assessment Guide (Secondary 4–6)*, 2007, updated June 2018: <https://www.edb.gov.hk/attachment/en/curriculum-development/kla/science-edu/Chem_C_and_A_Guide_updated_Eng_22082018.pdf>
-- Physics: Education Bureau, *Physics Curriculum and Assessment Guide (Secondary 4–6)*, 2007, updated November 2015: <https://www.edb.gov.hk/attachment/en/curriculum-development/kla/science-edu/Phy_C_and_A_Guide_updated_e_20151126.pdf>
-- Mathematics, including Extended Part Module 2: Education Bureau, *Mathematics Curriculum and Assessment Guide (Secondary 4–6)*, 2007, updated November 2026: <https://www.edb.gov.hk/attachment/en/curriculum-development/kla/ma/curr/CA_2017_e_202611.pdf>
-
-The official guides describe the senior-secondary curriculum. The `form` value in each blueprint follows the source bank’s app grouping; it does not claim the cited guide assigns a topic exclusively to that form.
+If no matching blueprint exists, report that state accurately and use the app's explicitly defined authored-bank fallback. Never log a Gemini generation when the blueprint was not found or no Gemini request was made. The current blueprint inventory is intentionally partial: absence of a blueprint is not evidence that a topic is out of syllabus, and new coverage must be reviewed rather than guessed.
