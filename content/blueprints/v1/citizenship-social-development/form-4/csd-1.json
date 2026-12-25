@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "1.0.0",
+  "blueprintId": "csd-csd-1-f4-blueprint",
+  "subjectId": "csd",
+  "form": 4,
+  "topicId": "csd-1",
+  "syllabusReference": "2.4.1 Theme 1 “Hong Kong under ‘One Country, Two Systems’”, learning focus “The meaning and implementation of ‘one country, two systems’”, p. 15. https://cs.edb.edcity.hk/file/C_and_A_guide/202106/CS_CAG_S4-6_Eng_2021.pdf",
+  "learningObjectives": [
+    "Identify the constitutional relationship between the country and the HKSAR and the legal basis of “one country, two systems” as set out in the guide’s Theme 1 learning focus."
+  ],
+  "concepts": [
+    "constitutional relationship",
+    "legal basis of “one country, two systems”",
+    "Basic Law",
+    "HKSAR political structure"
+  ],
+  "cognitiveDemand": [
+    "application",
+    "reasoning"
+  ],
+  "formats": [
+    "single-answer-mcq"
+  ],
+  "difficultyRange": [
+    2,
+    4
+  ],
+  "stemRules": [
+    "Use a short, self-contained civic scenario or a factual excerpt relevant to the constitutional framework.",
+    "Ask learners to distinguish an applicable constitutional provision or institutional relationship from an unsupported interpretation.",
+    "Keep the task within the guide-listed Theme 1 learning focus."
+  ],
+  "answerRequirements": [
+    "Exactly one option must be supported by the stated source or guide-aligned principle.",
+    "Provide four options and a concise rationale explaining why the keyed option follows from the stated material.",
+    "Use exactly four options and one keyed answer; do not place fixed questions or answer keys in this blueprint."
+  ],
+  "distractorStrategies": [
+    "Conflate the country-HKSAR relationship with a federal or independent-state arrangement.",
+    "Treat high degree of autonomy as absence of constitutional authority.",
+    "Confuse a Basic Law provision with an evaluative opinion."
+  ],
+  "variationDimensions": [
+    "Vary the constitutional concept tested and use a new, brief scenario or paraphrased factual excerpt."
+  ],
+  "bilingualRequirements": {
+    "requiredLanguages": [
+      "en",
+      "zh-Hant"
+    ],
+    "meaningMustMatch": true,
+    "preserveScientificNotation": true
+  },
+  "validationRules": [
+    "Check the key against the precise scenario and cited constitutional concept.",
+    "Confirm distractors each express a distinct misconception and none can also fit.",
+    "Check English and Traditional Chinese carry equivalent legal relationships and qualifications.",
+    "Verify bilingual equivalence and ensure no existing bank stem or solution is copied."
+  ],
+  "avoidPatterns": [
+    "Do not make claims beyond the cited learning focus or require unlisted legal detail.",
+    "Do not copy bank question stems or solutions."
+  ],
+  "examples": []
+}
