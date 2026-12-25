@@ -1,0 +1,68 @@
+{
+  "schemaVersion": "1.0.0",
+  "blueprintId": "chem-chem-6-f4-01",
+  "subjectId": "chem",
+  "form": 4,
+  "topicId": "chem-6",
+  "syllabusReference": "Education Bureau, Chemistry Curriculum and Assessment Guide (Secondary 4–6), 2018, Topic III “Metals”, learning objectives on reacting masses and corrosion, p. 25. https://www.edb.gov.hk/attachment/en/curriculum-development/kla/science-edu/Chem_C_and_A_Guide_updated_Eng_22082018.pdf",
+  "learningObjectives": [
+    "Apply balanced equations and relative masses to reacting-mass questions in the Metals topic, and explain corrosion or its prevention using the guide’s corrosion objectives."
+  ],
+  "concepts": [
+    "Metals: Reacting Masses and Corrosion",
+    "Topic-specific principles and vocabulary stated in the active bank notes",
+    "Chemical symbols/equations and observable evidence only where relevant to this topic"
+  ],
+  "cognitiveDemand": [
+    "recall",
+    "application",
+    "reasoning"
+  ],
+  "formats": [
+    "single-answer-mcq"
+  ],
+  "difficultyRange": [
+    1,
+    5
+  ],
+  "stemRules": [
+    "Assess only the listed objective for “Metals: Reacting Masses and Corrosion”; provide all conditions, data, units and representations needed to solve it.",
+    "Keep every tested fact within the active bank notes and Topic III “Metals”, learning objectives on reacting masses and corrosion; do not infer extra syllabus coverage from the topic title.",
+    "Use an unambiguous prompt that has exactly four answer options and one defensible keyed answer."
+  ],
+  "answerRequirements": [
+    "Provide exactly four options and one keyed answer; the key must follow from the given evidence and cited objective without unstated assumptions.",
+    "Include a concise rationale establishing the key and identifying why each alternative fails, without reproducing bank solutions.",
+    "Check the keyed answer independently using the topic’s governing definition, equation, evidence or biological mechanism."
+  ],
+  "distractorStrategies": [
+    "Build plausible alternatives from topic-specific misconceptions in “Metals: Reacting Masses and Corrosion”, such as reversing a direction/relationship, confusing adjacent terms or misapplying a relevant equation.",
+    "Use a unit, sign, sequence, structure–function or evidence interpretation error only when relevant to the tested concept; each distractor must be demonstrably wrong under the stem conditions.",
+    "Do not use ambiguous near-synonyms, multiple correct options or distractors that require knowledge outside the cited unit."
+  ],
+  "variationDimensions": [
+    "Vary the representation (short scenario, diagram description, data or symbolic form) while retaining the Metals: Reacting Masses and Corrosion objective and required information.",
+    "Vary values, named examples or context only when consistent with the cited guide and bank notes; keep difficulty controlled by the reasoning steps, not obscure recall."
+  ],
+  "bilingualRequirements": {
+    "requiredLanguages": [
+      "en",
+      "zh-Hant"
+    ],
+    "meaningMustMatch": true,
+    "preserveScientificNotation": true
+  },
+  "validationRules": [
+    "Confirm the prompt tests only the stated learning objective and the cited guide supports it.",
+    "Check one and only one option is defensible; verify calculations, units, signs, diagrams or biological reasoning as applicable and audit each distractor.",
+    "Ensure English and Traditional Chinese stems/options/rationales convey equivalent meaning and preserve symbols, subscripts, charges, units and scientific notation.",
+    "Do not reuse or closely paraphrase any existing bank question stem or solution."
+  ],
+  "avoidPatterns": [
+    "Do not copy existing bank question stems, option sets or solutions.",
+    "Do not include fixed questions, answer keys or provider/model claims in this specification.",
+    "Do not test facts, processes or extensions beyond the cited official unit/objective and bank topic notes.",
+    "Avoid wording that permits two scientifically defensible answers or depends on unstated conventions."
+  ],
+  "examples": []
+}
