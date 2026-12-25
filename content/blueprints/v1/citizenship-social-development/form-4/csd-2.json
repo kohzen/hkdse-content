@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "1.0.0",
+  "blueprintId": "csd-csd-2-f4-blueprint",
+  "subjectId": "csd",
+  "form": 4,
+  "topicId": "csd-2",
+  "syllabusReference": "2.4.1 Theme 1 “Hong Kong under ‘One Country, Two Systems’”, learning focus “Significance of rule of law” and “Fundamental rights and duties of Hong Kong residents as stipulated in the Basic Law”, p. 15. https://cs.edb.edcity.hk/file/C_and_A_guide/202106/CS_CAG_S4-6_Eng_2021.pdf",
+  "learningObjectives": [
+    "Explain a guide-listed feature of the rule of law or identify a fundamental right or duty of Hong Kong residents stipulated in the Basic Law."
+  ],
+  "concepts": [
+    "law-abidingness",
+    "judicial independence",
+    "equality before the law",
+    "fundamental rights and duties"
+  ],
+  "cognitiveDemand": [
+    "application",
+    "reasoning"
+  ],
+  "formats": [
+    "single-answer-mcq"
+  ],
+  "difficultyRange": [
+    2,
+    4
+  ],
+  "stemRules": [
+    "Present a compact civic or legal scenario that isolates a guide-listed rule-of-law concept, right or duty.",
+    "Ask for interpretation of the stated principle rather than a personal political preference."
+  ],
+  "answerRequirements": [
+    "Exactly one option must best apply the stated guide-listed principle to the scenario.",
+    "Provide four options and a rationale tied to the given facts.",
+    "Use exactly four options and one keyed answer; do not place fixed questions or answer keys in this blueprint."
+  ],
+  "distractorStrategies": [
+    "Treat a right as unlimited or a legal duty as optional.",
+    "Confuse judicial independence with exemption from law or policy-making power.",
+    "Substitute a value preference for the legal principle described."
+  ],
+  "variationDimensions": [
+    "Vary the specific guide-listed principle, the civic context and whether the item asks for a right, duty or rule-of-law feature."
+  ],
+  "bilingualRequirements": {
+    "requiredLanguages": [
+      "en",
+      "zh-Hant"
+    ],
+    "meaningMustMatch": true,
+    "preserveScientificNotation": true
+  },
+  "validationRules": [
+    "Verify the selected principle is among the cited learning focuses.",
+    "Check four options, one defensible key and distinct misconception-based distractors.",
+    "Check bilingual equivalence for legal terms and qualifiers.",
+    "Verify bilingual equivalence and ensure no existing bank stem or solution is copied."
+  ],
+  "avoidPatterns": [
+    "Do not test detailed statutory provisions not stated in the stem or learning focus.",
+    "Do not copy bank question stems or solutions."
+  ],
+  "examples": []
+}
