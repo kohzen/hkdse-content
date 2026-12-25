@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "1.0.0",
+  "blueprintId": "math-math-6-form4-blueprint-01",
+  "subjectId": "math",
+  "form": 4,
+  "topicId": "math-6",
+  "syllabusReference": "Education Bureau, Mathematics Curriculum and Assessment Guide (Secondary 4–6), 2007 (updates November 2026), Mathematics Compulsory Part, Learning Unit 6 “Variations”, Learning Objectives 6.1–6.3, p. 24. https://www.edb.gov.hk/attachment/en/curriculum-development/kla/ma/curr/CA_2017_e_202611.pdf",
+  "learningObjectives": [
+    "Understand direct and inverse variations, their graphs, and joint and partial variations and their applications to real-life problems."
+  ],
+  "concepts": [
+    "Direct and inverse variation",
+    "Joint and partial variation",
+    "Variation constants and graphs"
+  ],
+  "cognitiveDemand": [
+    "application",
+    "reasoning"
+  ],
+  "formats": [
+    "single-answer-mcq"
+  ],
+  "difficultyRange": [
+    1,
+    5
+  ],
+  "stemRules": [
+    "Assess only the stated objective: Understand direct and inverse variations, their graphs, and joint and partial variations and their applications to real-life problems.",
+    "Present all quantities, domains, units, and conventions needed to solve the task; ask one focused question."
+  ],
+  "answerRequirements": [
+    "Provide exactly four options and one defensible keyed answer; include a concise derivation or justification sufficient to verify it.",
+    "Independently calculate or reason through the keyed response and verify that it satisfies every stated condition."
+  ],
+  "distractorStrategies": [
+    "Use topic-specific misconception errors such as an incorrect index/domain restriction, theorem condition, sign, identity, or boundary treatment appropriate to the item.",
+    "Check every distractor against the stem so none is also correct under an unstated convention."
+  ],
+  "variationDimensions": [
+    "Vary numerical parameters, representation, and context only when the assessed objective and syllabus restrictions remain unchanged."
+  ],
+  "bilingualRequirements": {
+    "requiredLanguages": [
+      "en",
+      "zh-Hant"
+    ],
+    "meaningMustMatch": true,
+    "preserveScientificNotation": true
+  },
+  "validationRules": [
+    "Confirm exactly four options and exactly one defensible correct answer; verify the key independently and check misconception-based distractors.",
+    "Check English and Traditional Chinese versions convey equivalent mathematical conditions and preserve signs, indices, units, and notation.",
+    "Do not copy any existing bank question stem or solution."
+  ],
+  "avoidPatterns": [
+    "Do not assume a physical law or constant unless stated in the stem.",
+    "Do not copy or paraphrase existing question stems or solutions.",
+    "Do not introduce fixed questions or answer keys into this blueprint."
+  ],
+  "examples": []
+}
