@@ -1,0 +1,63 @@
+{
+  "schemaVersion": "1.0.0",
+  "blueprintId": "csd-csd-5-f4-blueprint",
+  "subjectId": "csd",
+  "form": 4,
+  "topicId": "csd-5",
+  "syllabusReference": "2.4.1 Theme 1 “Hong Kong under ‘One Country, Two Systems’”, learning focus “Situation of the country and sense of national identity”, subfocus “Benefits and contributions of the HKSAR’s participation in national affairs”, p. 16. https://cs.edb.edcity.hk/file/C_and_A_guide/202106/CS_CAG_S4-6_Eng_2021.pdf",
+  "learningObjectives": [
+    "Identify a benefit or contribution of the HKSAR’s participation in national affairs from the guide-listed learning focus."
+  ],
+  "concepts": [
+    "benefits of participation for Hong Kong",
+    "Hong Kong’s contributions to the country",
+    "examples supplied in source material"
+  ],
+  "cognitiveDemand": [
+    "application",
+    "reasoning"
+  ],
+  "formats": [
+    "single-answer-mcq"
+  ],
+  "difficultyRange": [
+    2,
+    4
+  ],
+  "stemRules": [
+    "Provide a brief evidence excerpt describing an HKSAR participation activity.",
+    "Ask learners to distinguish a benefit to Hong Kong from a contribution by Hong Kong where relevant."
+  ],
+  "answerRequirements": [
+    "Exactly one choice must accurately classify or interpret the stated evidence.",
+    "Provide four choices with a rationale grounded in the evidence and cited focus.",
+    "Use exactly four options and one keyed answer; do not place fixed questions or answer keys in this blueprint."
+  ],
+  "distractorStrategies": [
+    "Reverse the direction of benefit and contribution.",
+    "Attribute an unrelated outcome to the activity.",
+    "Choose a plausible but unsupported generalization."
+  ],
+  "variationDimensions": [
+    "Vary the participation example and whether the item asks about benefit or contribution."
+  ],
+  "bilingualRequirements": {
+    "requiredLanguages": [
+      "en",
+      "zh-Hant"
+    ],
+    "meaningMustMatch": true,
+    "preserveScientificNotation": true
+  },
+  "validationRules": [
+    "Check that the key matches the evidence and the guide’s benefit/contribution distinction.",
+    "Check one defensible answer, four options and misconception-based distractors.",
+    "Check bilingual equivalence of directional relations.",
+    "Verify bilingual equivalence and ensure no existing bank stem or solution is copied."
+  ],
+  "avoidPatterns": [
+    "Do not add a particular national strategy or event unless supplied in the stem.",
+    "Do not copy bank question stems or solutions."
+  ],
+  "examples": []
+}
