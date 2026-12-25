@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "1.0.0",
+  "blueprintId": "csd-csd-6-f4-blueprint",
+  "subjectId": "csd",
+  "form": 4,
+  "topicId": "csd-6",
+  "syllabusReference": "2.4.3 Theme 3 “Interconnectedness and Interdependence of the Contemporary World”, p. 24. https://cs.edb.edcity.hk/file/C_and_A_guide/202106/CS_CAG_S4-6_Eng_2021.pdf",
+  "learningObjectives": [
+    "Explain an interconnection or interdependence evident in a provided contemporary-world case within Theme 3."
+  ],
+  "concepts": [
+    "interconnectedness",
+    "interdependence",
+    "economy",
+    "technology",
+    "sustainable development",
+    "public health"
+  ],
+  "cognitiveDemand": [
+    "application",
+    "reasoning"
+  ],
+  "formats": [
+    "single-answer-mcq"
+  ],
+  "difficultyRange": [
+    2,
+    4
+  ],
+  "stemRules": [
+    "Present a concise case with enough information to identify links among people, places or systems.",
+    "Ask about the relationship shown, not an unsupported current-affairs fact."
+  ],
+  "answerRequirements": [
+    "Exactly one option must accurately describe the supported connection.",
+    "Provide four options and explain which evidence establishes the link.",
+    "Use exactly four options and one keyed answer; do not place fixed questions or answer keys in this blueprint."
+  ],
+  "distractorStrategies": [
+    "Treat two simultaneous events as causally linked without evidence.",
+    "Describe a one-way effect as mutual dependence.",
+    "Ignore a stated social, economic, environmental or health dimension."
+  ],
+  "variationDimensions": [
+    "Vary the Theme 3 area and scale of the case while keeping all needed facts in the stem."
+  ],
+  "bilingualRequirements": {
+    "requiredLanguages": [
+      "en",
+      "zh-Hant"
+    ],
+    "meaningMustMatch": true,
+    "preserveScientificNotation": true
+  },
+  "validationRules": [
+    "Check the key against explicit case details and the broad Theme 3 remit.",
+    "Check four options and a unique defensible answer.",
+    "Check bilingual equivalence of causal and reciprocal language.",
+    "Verify bilingual equivalence and ensure no existing bank stem or solution is copied."
+  ],
+  "avoidPatterns": [
+    "Do not require unstated contemporary facts or claim that the guide mandates a particular current example.",
+    "Do not copy bank question stems or solutions."
+  ],
+  "examples": []
+}
