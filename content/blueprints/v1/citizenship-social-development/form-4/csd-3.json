@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "1.0.0",
+  "blueprintId": "csd-csd-3-f4-blueprint",
+  "subjectId": "csd",
+  "form": 4,
+  "topicId": "csd-3",
+  "syllabusReference": "2.4.1 Theme 1 “Hong Kong under ‘One Country, Two Systems’”, learning focus “Situation of the country and sense of national identity” and “Characteristics of cultural diversity of the Hong Kong society”, pp. 16–17. https://cs.edb.edcity.hk/file/C_and_A_guide/202106/CS_CAG_S4-6_Eng_2021.pdf",
+  "learningObjectives": [
+    "Use evidence about national development, national identity or Hong Kong cultural diversity to identify what it supports, within the relevant Theme 1 learning focuses."
+  ],
+  "concepts": [
+    "factors related to national identity",
+    "national development",
+    "Chinese culture as the mainstay of Hong Kong cultural diversity",
+    "cultural inclusion"
+  ],
+  "cognitiveDemand": [
+    "application",
+    "reasoning"
+  ],
+  "formats": [
+    "single-answer-mcq"
+  ],
+  "difficultyRange": [
+    2,
+    4
+  ],
+  "stemRules": [
+    "Provide a short evidence-based extract or situation about national affairs, identity or cultural diversity.",
+    "Require the respondent to interpret evidence or connect it to the relevant learning focus without assuming uniform personal feelings."
+  ],
+  "answerRequirements": [
+    "Exactly one option must be the best evidence-based interpretation of the supplied material.",
+    "Give four options and explain the link between evidence and the keyed interpretation.",
+    "Use exactly four options and one keyed answer; do not place fixed questions or answer keys in this blueprint."
+  ],
+  "distractorStrategies": [
+    "Overgeneralize one person’s experience to all residents.",
+    "Confuse cultural diversity with rejection of local or Chinese cultural elements.",
+    "Select a claim that goes beyond the supplied evidence."
+  ],
+  "variationDimensions": [
+    "Vary the evidence form and whether the focus is national identity, national development or cultural diversity."
+  ],
+  "bilingualRequirements": {
+    "requiredLanguages": [
+      "en",
+      "zh-Hant"
+    ],
+    "meaningMustMatch": true,
+    "preserveScientificNotation": true
+  },
+  "validationRules": [
+    "Ensure all interpretation is supported by the supplied evidence and cited learning focus.",
+    "Check four options and one defensible answer.",
+    "Ensure bilingual wording preserves nuance and does not imply a single required personal feeling.",
+    "Verify bilingual equivalence and ensure no existing bank stem or solution is copied."
+  ],
+  "avoidPatterns": [
+    "Do not require facts or examples beyond the cited pages unless provided in the stem.",
+    "Do not copy bank question stems or solutions."
+  ],
+  "examples": []
+}
