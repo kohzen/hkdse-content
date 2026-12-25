@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "1.0.0",
+  "blueprintId": "csd-csd-8-f4-blueprint",
+  "subjectId": "csd",
+  "form": 4,
+  "topicId": "csd-8",
+  "syllabusReference": "5.3 “Assessment Objectives”: explore topics from multiple perspectives and make reasonable judgements based on facts and evidence, p. 58. https://cs.edb.edcity.hk/file/C_and_A_guide/202106/CS_CAG_S4-6_Eng_2021.pdf",
+  "learningObjectives": [
+    "Compare relevant perspectives and select a reasoned judgement supported by facts and evidence supplied in the question, as stated in the assessment objectives."
+  ],
+  "concepts": [
+    "multiple perspectives",
+    "stakeholder views",
+    "facts and evidence",
+    "values",
+    "reasoned judgement"
+  ],
+  "cognitiveDemand": [
+    "application",
+    "reasoning"
+  ],
+  "formats": [
+    "single-answer-mcq"
+  ],
+  "difficultyRange": [
+    2,
+    4
+  ],
+  "stemRules": [
+    "Supply concise evidence and at least two materially distinct perspectives or interests.",
+    "Ask which conclusion is best supported, making the evaluation criterion clear.",
+    "Represent the perspectives fairly without implying that all claims are equally evidenced."
+  ],
+  "answerRequirements": [
+    "Exactly one option must provide a reasoned judgement consistent with the evidence and stated criterion.",
+    "Provide four options and a rationale that identifies evidence weighed and any relevant trade-off.",
+    "Use exactly four options and one keyed answer; do not place fixed questions or answer keys in this blueprint."
+  ],
+  "distractorStrategies": [
+    "Consider only one perspective.",
+    "Treat a value judgement as a verifiable fact.",
+    "Claim that all perspectives have equal evidential support.",
+    "Reach a conclusion unsupported by the supplied facts."
+  ],
+  "variationDimensions": [
+    "Vary stakeholders, issue context and competing considerations while keeping evidence self-contained."
+  ],
+  "bilingualRequirements": {
+    "requiredLanguages": [
+      "en",
+      "zh-Hant"
+    ],
+    "meaningMustMatch": true,
+    "preserveScientificNotation": true
+  },
+  "validationRules": [
+    "Check whether the selected conclusion follows from evidence and criterion.",
+    "Ensure each distractor fails for a distinct reasoning error and exactly one answer is defensible.",
+    "Check English and Traditional Chinese preserve perspective, evidence and value distinctions.",
+    "Verify bilingual equivalence and ensure no existing bank stem or solution is copied."
+  ],
+  "avoidPatterns": [
+    "Do not reward unsupported opinions or require an unstated preferred policy position.",
+    "Do not copy bank question stems or solutions."
+  ],
+  "examples": []
+}
