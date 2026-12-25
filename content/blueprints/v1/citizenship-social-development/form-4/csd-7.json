@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "1.0.0",
+  "blueprintId": "csd-csd-7-f4-blueprint",
+  "subjectId": "csd",
+  "form": 4,
+  "topicId": "csd-7",
+  "syllabusReference": "5.3 “Assessment Objectives”: apply appropriate thinking skills to analyse contemporary topics on an evidence-driven basis; discern views and attitudes in given information, p. 58. https://cs.edb.edcity.hk/file/C_and_A_guide/202106/CS_CAG_S4-6_Eng_2021.pdf",
+  "learningObjectives": [
+    "Interpret data supplied in a question and use it as evidence when analysing a contemporary topic, consistent with the guide’s assessment objectives."
+  ],
+  "concepts": [
+    "data reading",
+    "evidence-driven analysis",
+    "comparison",
+    "trend and proportion where shown"
+  ],
+  "cognitiveDemand": [
+    "application",
+    "reasoning"
+  ],
+  "formats": [
+    "single-answer-mcq"
+  ],
+  "difficultyRange": [
+    2,
+    4
+  ],
+  "stemRules": [
+    "Include a legible table, chart or short data display and state units, time period and categories.",
+    "Ask for an interpretation limited to what the displayed data support."
+  ],
+  "answerRequirements": [
+    "Exactly one option must accurately read the data and avoid unsupported inference.",
+    "Provide four options and a rationale citing the relevant values or comparison.",
+    "Use exactly four options and one keyed answer; do not place fixed questions or answer keys in this blueprint."
+  ],
+  "distractorStrategies": [
+    "Reverse a trend or misread an axis.",
+    "Confuse absolute change with proportion or percentage where applicable.",
+    "Infer causation or a population-wide claim from limited data."
+  ],
+  "variationDimensions": [
+    "Vary display type, variables and analytical operation while including all required definitions and units."
+  ],
+  "bilingualRequirements": {
+    "requiredLanguages": [
+      "en",
+      "zh-Hant"
+    ],
+    "meaningMustMatch": true,
+    "preserveScientificNotation": true
+  },
+  "validationRules": [
+    "Recalculate or independently verify all readings and comparisons.",
+    "Check that only one option matches the data and other options map to identifiable reading errors.",
+    "Check bilingual equivalence of units, labels and qualifiers.",
+    "Verify bilingual equivalence and ensure no existing bank stem or solution is copied."
+  ],
+  "avoidPatterns": [
+    "Do not require external data or infer causal relationships absent from the display.",
+    "Do not copy bank question stems or solutions."
+  ],
+  "examples": []
+}
