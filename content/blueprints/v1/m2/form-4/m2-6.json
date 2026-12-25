@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "1.0.0",
+  "blueprintId": "m2-m2-6-form4-blueprint-01",
+  "subjectId": "m2",
+  "form": 4,
+  "topicId": "m2-6",
+  "syllabusReference": "Education Bureau, Mathematics Curriculum and Assessment Guide (Secondary 4–6), 2007 (updates November 2026), Module 2, Learning Unit 8 “Applications of differentiation”, Learning Objectives 8.1–8.4, pp. 67–68. https://www.edb.gov.hk/attachment/en/curriculum-development/kla/ma/curr/CA_2017_e_202611.pdf",
+  "learningObjectives": [
+    "Find equations of tangents to curves; find maximum and minimum values; sketch polynomial and rational-function curves; solve problems relating to rates of change and extrema."
+  ],
+  "concepts": [
+    "Tangent gradient and equation",
+    "Local and global extrema",
+    "Curve sketching features",
+    "Rate of change and optimisation"
+  ],
+  "cognitiveDemand": [
+    "application",
+    "reasoning"
+  ],
+  "formats": [
+    "single-answer-mcq"
+  ],
+  "difficultyRange": [
+    1,
+    5
+  ],
+  "stemRules": [
+    "Assess only the stated objective: Find equations of tangents to curves; find maximum and minimum values; sketch polynomial and rational-function curves; solve problems relating to rates of change and extrema.",
+    "Present all quantities, domains, units, and conventions needed to solve the task; ask one focused question."
+  ],
+  "answerRequirements": [
+    "Provide exactly four options and one defensible keyed answer; include a concise derivation or justification sufficient to verify it.",
+    "Independently calculate or reason through the keyed response and verify that it satisfies every stated condition."
+  ],
+  "distractorStrategies": [
+    "Use topic-specific misconception errors such as an incorrect index/domain restriction, theorem condition, sign, identity, or boundary treatment appropriate to the item.",
+    "Check every distractor against the stem so none is also correct under an unstated convention."
+  ],
+  "variationDimensions": [
+    "Vary numerical parameters, representation, and context only when the assessed objective and syllabus restrictions remain unchanged."
+  ],
+  "bilingualRequirements": {
+    "requiredLanguages": [
+      "en",
+      "zh-Hant"
+    ],
+    "meaningMustMatch": true,
+    "preserveScientificNotation": true
+  },
+  "validationRules": [
+    "Confirm exactly four options and exactly one defensible correct answer; verify the key independently and check misconception-based distractors.",
+    "Check English and Traditional Chinese versions convey equivalent mathematical conditions and preserve signs, indices, units, and notation.",
+    "Do not copy any existing bank question stem or solution."
+  ],
+  "avoidPatterns": [
+    "Do not go beyond polynomial/rational curve-sketch requirements or state that a stationary point alone proves an extremum.",
+    "Do not copy or paraphrase existing question stems or solutions.",
+    "Do not introduce fixed questions or answer keys into this blueprint."
+  ],
+  "examples": []
+}
