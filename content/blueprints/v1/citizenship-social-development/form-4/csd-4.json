@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "1.0.0",
+  "blueprintId": "csd-csd-4-f4-blueprint",
+  "subjectId": "csd",
+  "form": 4,
+  "topicId": "csd-4",
+  "syllabusReference": "2.4.2 Theme 2 “Our Country since Reform and Opening-up”, p. 20. https://cs.edb.edcity.hk/file/C_and_A_guide/202106/CS_CAG_S4-6_Eng_2021.pdf",
+  "learningObjectives": [
+    "Interpret a provided account of the country’s development since reform and opening-up in relation to the Theme 2 scope stated in the guide."
+  ],
+  "concepts": [
+    "development process of the country",
+    "domestic and international aspects of development"
+  ],
+  "cognitiveDemand": [
+    "application",
+    "reasoning"
+  ],
+  "formats": [
+    "single-answer-mcq"
+  ],
+  "difficultyRange": [
+    2,
+    4
+  ],
+  "stemRules": [
+    "Supply all specific historical or statistical facts needed in the question.",
+    "Ask learners to connect the provided evidence to development within Theme 2, not to recall uncited details."
+  ],
+  "answerRequirements": [
+    "Exactly one interpretation must follow from the provided evidence and guide scope.",
+    "Provide four options and an evidence-linked explanation.",
+    "Use exactly four options and one keyed answer; do not place fixed questions or answer keys in this blueprint."
+  ],
+  "distractorStrategies": [
+    "Treat correlation as proof of a single cause.",
+    "Confuse a domestic development with an international dimension.",
+    "Overstate the evidence or reverse chronology."
+  ],
+  "variationDimensions": [
+    "Vary evidence type, period stated in the stem and whether the question concerns domestic or international development."
+  ],
+  "bilingualRequirements": {
+    "requiredLanguages": [
+      "en",
+      "zh-Hant"
+    ],
+    "meaningMustMatch": true,
+    "preserveScientificNotation": true
+  },
+  "validationRules": [
+    "Verify evidence sufficiency and that the key stays within Theme 2.",
+    "Check all three distractors are plausible but contradicted or unsupported.",
+    "Check bilingual equivalence of chronology and scope.",
+    "Verify bilingual equivalence and ensure no existing bank stem or solution is copied."
+  ],
+  "avoidPatterns": [
+    "Do not require particular statistics, events or causal claims not supplied or cited.",
+    "Do not copy bank question stems or solutions."
+  ],
+  "examples": []
+}
